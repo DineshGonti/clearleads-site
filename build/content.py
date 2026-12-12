@@ -513,6 +513,38 @@ def build_services_detail():
         price="a per-list or per-verified-record fee, quoted to your criteria.")
 
     service_page(
+        "web-scraping", "Data Extraction & Web Scraping",
+        "Data extraction and web scraping services, delivered as clean data",
+        "Web Scraping & Data Extraction Services | ClearLeads",
+        "Done-for-you web scraping and data extraction: we build and run custom scrapers that turn websites, directories, and marketplaces into clean, structured data in CSV, Sheets, JSON, or your CRM.",
+        "<strong>Data extraction and web scraping is a service that collects information from websites and delivers it as clean, structured data.</strong> ClearLeads builds and runs custom scrapers for the sources you care about (business directories, marketplaces, job boards, review sites, competitor sites, and more), then cleans, de-duplicates, and checks the results so you get a ready-to-use dataset instead of a messy export. Run it once, or on a schedule that keeps your data fresh.",
+        ["Scoping call to define sources, fields, and output format",
+         "Custom scrapers built for each site, including dynamic JavaScript pages",
+         "Cleaning, normalisation, and de-duplication of every record",
+         "Optional enrichment with verified emails, LinkedIn URLs, and firmographics",
+         "One-off extractions or scheduled runs (daily, weekly, monthly)",
+         "Delivered as CSV, Google Sheets, JSON, API, or synced to your CRM"],
+        [("Delivery", "<em>one-off or scheduled</em>"),
+         ("Formats", "CSV, Sheets, JSON, CRM"),
+         ("Quality checks", "every run"),
+         ("Sources", "public web data")],
+        ["You need data that isn't in any off-the-shelf B2B database.",
+         "Your team copies and pastes from websites by hand.",
+         "You want to track competitor pricing, listings, or job postings over time.",
+         "You need a niche lead list built from directories, associations, or marketplaces."],
+        [("What is web scraping?",
+          "<p>Web scraping is the automated collection of information from web pages. A scraper visits the pages, pulls out the fields you need (names, prices, addresses, listings, and so on), and saves them as structured data such as a spreadsheet or database.</p>"),
+         ("What can you extract data from?",
+          "<p>Most public websites: business directories, marketplaces, e-commerce stores, job boards, review sites, event and exhibitor lists, association member pages, and public registries. If you can see it in a browser without logging in, we can usually extract it.</p>"),
+         ("Is web scraping legal?",
+          "<p>Collecting publicly available data is generally lawful, but it depends on the source and how the data is used. We only collect public data, don't bypass logins or paywalls, respect rate limits, and review each project's sources and terms before we start. Where personal data is involved, we handle it in line with GDPR and similar laws.</p>"),
+         ("How is this different from your lead list service?",
+          "<p>Our <a href='lead-lists.html'>lead list service</a> builds prospect lists from B2B databases. Data extraction goes to the original source: any website, any fields you need. It's the right choice for niche markets, non-contact data like pricing or listings, or data that needs refreshing on a schedule.</p>"),
+         ("Can you keep the data updated?",
+          "<p>Yes. We can run your scrapers on a schedule and deliver fresh data daily, weekly, or monthly, flagging what changed since the last run.</p>")],
+        price="a per-project fee for one-off extractions, or a monthly fee for scheduled runs, quoted to your sources and volume.")
+
+    service_page(
         "database-reactivation", "Database Reactivation",
         "Database reactivation that revives cold and dormant leads",
         "Database Reactivation Services | ClearLeads",
@@ -813,6 +845,7 @@ def build_contact():
               <option>Done-For-You Cold Email</option>
               <option>LinkedIn Outreach</option>
               <option>Lead List Building &amp; Data</option>
+              <option>Data Extraction &amp; Web Scraping</option>
               <option>Database Reactivation</option>
               <option>Outbound System Setup</option>
               <option>Not sure yet</option>
@@ -1328,7 +1361,7 @@ def build_articles_buyer():
 # ------------------------------------------------------------------
 # sitemap + robots + llms.txt
 # ------------------------------------------------------------------
-LASTMOD = "2026-11-24"   # bump when page content changes
+LASTMOD = "2026-12-12"   # bump when page content changes
 
 # AI answer engines / LLM crawlers we explicitly welcome (AEO)
 AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User",
@@ -1371,6 +1404,7 @@ def llms_txt():
 Key facts:
 - What we do: outsourced SDR / appointment setting: prospect list building, multi-channel outreach (cold email + LinkedIn), human reply handling, qualification, and meeting booking with CRM sync and weekly reporting.
 - AI agentic SDR: AI agents research prospects, write personalised email and LinkedIn outreach, and follow up 24/7; ClearLeads strategists review campaigns and handle qualified conversations before meetings are booked.
+- Data extraction & web scraping: custom scrapers that collect public website data (directories, marketplaces, job boards, competitor sites) and deliver it cleaned and de-duplicated as CSV, Google Sheets, JSON, or CRM sync, one-off or on a schedule.
 - Who it's for: B2B SaaS, agencies, consultancies, professional services, recruiting, fintech, and other B2B companies with a defined ideal customer profile.
 - Pricing: managed appointment-setting programs typically run $2,000–$6,000 per month on retainer; lead lists and one-time outbound system builds are quoted separately.
 - Time to launch: about 14 days (inbox warm-up is the main dependency); first meetings usually within 2–4 weeks.

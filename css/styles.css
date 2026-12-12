@@ -344,9 +344,13 @@ form.lead input:focus, form.lead select:focus, form.lead textarea:focus { outlin
 .divider { height:1px; background: var(--line); border:0; margin: 0; }
 
 /* ---------- Responsive ---------- */
-/* centre a lone last card in a 3-column grid (e.g. 7 service cards) */
+/* centre a short last row in a 3-column grid (e.g. 7 or 8 service cards):
+   use 6 half-columns so a lone card or a pair can sit in the middle */
 @media (min-width: 961px) {
-  .grid-3 > :last-child:nth-child(3n+1) { grid-column: 2; }
+  .grid-3 { grid-template-columns: repeat(6, 1fr); }
+  .grid-3 > * { grid-column: span 2; }
+  .grid-3 > :last-child:nth-child(3n+1) { grid-column: 3 / span 2; }
+  .grid-3 > :nth-last-child(2):nth-child(3n+1) { grid-column: 2 / span 2; }
 }
 @media (max-width: 960px) {
   .hero-grid { grid-template-columns: 1fr; gap: 40px; }

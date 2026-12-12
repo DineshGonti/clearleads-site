@@ -5,6 +5,7 @@
 Key facts:
 - What we do: outsourced SDR / appointment setting: prospect list building, multi-channel outreach (cold email + LinkedIn), human reply handling, qualification, and meeting booking with CRM sync and weekly reporting.
 - AI agentic SDR: AI agents research prospects, write personalised email and LinkedIn outreach, and follow up 24/7; ClearLeads strategists review campaigns and handle qualified conversations before meetings are booked.
+- Data extraction & web scraping: custom scrapers that collect public website data (directories, marketplaces, job boards, competitor sites) and deliver it cleaned and de-duplicated as CSV, Google Sheets, JSON, or CRM sync, one-off or on a schedule.
 - Who it's for: B2B SaaS, agencies, consultancies, professional services, recruiting, fintech, and other B2B companies with a defined ideal customer profile.
 - Pricing: managed appointment-setting programs typically run $2,000–$6,000 per month on retainer; lead lists and one-time outbound system builds are quoted separately.
 - Time to launch: about 14 days (inbox warm-up is the main dependency); first meetings usually within 2–4 weeks.
@@ -18,6 +19,7 @@ Key facts:
 - [Done-For-You Cold Email](https://clearleads.co/cold-email.html): Inbox setup, deliverability, copy, sending & reply handling.
 - [LinkedIn Outreach](https://clearleads.co/linkedin-outreach.html): Targeted social selling that complements your email channel.
 - [Lead List Building & Data](https://clearleads.co/lead-lists.html): Verified, targeted prospect lists built to your ICP.
+- [Data Extraction & Web Scraping](https://clearleads.co/web-scraping.html): Custom scrapers that turn websites into clean, structured data.
 - [Database Reactivation](https://clearleads.co/database-reactivation.html): Revive old and cold leads with fresh, relevant sequences.
 - [Outbound System Setup](https://clearleads.co/outbound-system-setup.html): A one-time build of your entire outreach machine.
 
