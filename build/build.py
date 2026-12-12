@@ -92,7 +92,7 @@ def footer(prefix=""):
     <div class="foot-grid">
       <div class="foot-brand">
         <a class="brand" href="{prefix or './'}">{LOGO_SVG}ClearLeads</a>
-        <p>Outbound lead generation and appointment setting for B2B teams. We book qualified sales meetings straight to your calendar. You close the deals.</p>
+        <p>Agentic lead generation and data services for B2B teams. We book qualified sales meetings and deliver clean data. You close the deals.</p>
       </div>
       <div><h2 class="foot-h">Services</h2><ul>{svc}</ul></div>
       <div><h2 class="foot-h">Company</h2><ul>
@@ -167,9 +167,9 @@ ORG_SCHEMA = {
     "@context":"https://schema.org","@type":"Organization","@id":f"{SITE}/#org",
     "name":NAME,"url":f"{SITE}/","logo":f"{SITE}/assets/logo.png","image":OG_IMAGE,
     "email":EMAIL,"slogan":"Qualified B2B sales meetings, booked on your calendar.",
-    "description":"ClearLeads is a B2B lead generation and appointment setting agency. We book qualified sales meetings for B2B companies through done-for-you cold email and LinkedIn outreach, AI agentic SDRs, verified lead lists, custom data extraction and web scraping, and database reactivation.",
+    "description":"ClearLeads is an agentic lead generation and data services company. We book qualified sales meetings and deliver clean data for B2B companies through done-for-you cold email and LinkedIn outreach, AI agentic SDRs, verified lead lists, custom data extraction and web scraping, and database reactivation.",
     "areaServed":"Worldwide",
-    "knowsAbout":["B2B lead generation","Appointment setting","Outsourced SDR","AI SDR","Agentic AI for sales","Cold email outreach",
+    "knowsAbout":["Agentic lead generation","B2B data services","B2B lead generation","Appointment setting","Outsourced SDR","AI SDR","Agentic AI for sales","Cold email outreach",
                   "Email deliverability","LinkedIn outreach","Sales prospecting","Lead list building",
                   "Data extraction","Web scraping","Database reactivation","Outbound sales"],
     "contactPoint":{"@type":"ContactPoint","contactType":"sales","email":EMAIL,

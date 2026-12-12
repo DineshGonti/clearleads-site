@@ -1,6 +1,6 @@
 # ClearLeads
 
-> ClearLeads (https://clearleads.co) is a B2B lead generation and appointment setting agency. We book qualified sales meetings directly onto B2B companies' calendars using done-for-you cold email and LinkedIn outreach, verified lead lists, and database reactivation. Clients are typically live within about 14 days and work month-to-month after an initial ramp.
+> ClearLeads (https://clearleads.co) is an agentic lead generation and data services company for B2B teams. We combine AI agents with human strategists to book qualified sales meetings directly onto B2B companies' calendars and to deliver clean business data, using done-for-you cold email and LinkedIn outreach, AI SDRs, verified lead lists, custom data extraction and web scraping, and database reactivation. Clients are typically live within about 14 days and work month-to-month after an initial ramp.
 
 Key facts:
 - What we do: outsourced SDR / appointment setting: prospect list building, multi-channel outreach (cold email + LinkedIn), human reply handling, qualification, and meeting booking with CRM sync and weekly reporting.

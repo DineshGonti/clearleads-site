@@ -139,6 +139,8 @@ def build_home():
          "<p>Most clients are live within 14 days and see their first booked meetings inside the first 2–4 weeks, once inbox warm-up and sequencing hit full volume. Pipeline compounds from there as we optimise messaging and lists.</p>"),
         ("Do I need long-term contracts?",
          "<p>No. After an initial ramp period we operate month-to-month. We'd rather keep your business by booking meetings than by locking you into a contract.</p>"),
+        ("Do you offer data services as well as lead generation?",
+         "<p>Yes. Alongside outreach, we deliver data on its own: <a href='lead-lists.html'>verified lead lists</a> built to your ICP, and <a href='web-scraping.html'>custom data extraction and web scraping</a> that turns any public website into clean, structured data, delivered once or on a schedule.</p>"),
         ("Do you use AI in your outreach?",
          "<p>Yes. Our <a href='ai-sdr.html'>AI agentic SDR</a> service uses AI agents to research prospects, personalise messages, and follow up around the clock, while our team reviews every campaign and handles the real conversations. You get AI scale with human judgment where it counts.</p>"),
         ("Which industries do you work with?",
@@ -149,9 +151,9 @@ def build_home():
   <div class="container hero-inner">
     <div class="hero-grid">
       <div>
-        <span class="eyebrow on-dark">B2B Lead Generation Agency</span>
+        <span class="eyebrow on-dark">Agentic Lead Generation &amp; Data Services</span>
         <h1>Book more qualified sales meetings <span class="grad">without hiring an SDR team</span></h1>
-        <p class="hero-sub">ClearLeads is a done-for-you outbound agency. We build the system, run cold email and LinkedIn outreach, and drop qualified meetings straight onto your calendar. You just show up and close.</p>
+        <p class="hero-sub">ClearLeads is an agentic lead generation and data services company. AI agents and our team find your buyers, extract the data you need, run cold email and LinkedIn outreach, and drop qualified meetings straight onto your calendar. You just show up and close.</p>
         <div class="hero-cta">
           <a href="{BOOK}" class="btn btn-primary btn-lg">Book a call {A}</a>
           <a href="results.html" class="btn btn-ghost on-dark btn-lg">See the results</a>
@@ -173,8 +175,8 @@ def build_home():
 
 <section>
   <div class="container narrow">
-    <div class="section-head left"><span class="eyebrow">What we do</span><h2>Qualified meetings, booked for you</h2></div>
-    <p class="answer"><strong>ClearLeads is a B2B lead generation agency that books qualified sales meetings for you.</strong> We build targeted prospect lists, run cold email and LinkedIn outreach from your brand, handle every reply, and schedule interested decision-makers directly onto your calendar, so your team can focus entirely on closing revenue.</p>
+    <div class="section-head left"><span class="eyebrow">What we do</span><h2>Qualified meetings and clean data, delivered for you</h2></div>
+    <p class="answer"><strong>ClearLeads is an agentic lead generation and data services company for B2B teams.</strong> We combine AI agents with human strategists to build targeted prospect lists, extract and clean data from any website, run cold email and LinkedIn outreach from your brand, handle every reply, and schedule interested decision-makers directly onto your calendar, so your team can focus entirely on closing revenue.</p>
   </div>
 </section>
 
@@ -216,8 +218,8 @@ def build_home():
 {cta_band()}
 '''
     page("index.html",
-         "ClearLeads | B2B Lead Generation Agency & Appointment Setting",
-         "B2B lead generation agency that books qualified sales meetings on your calendar via done-for-you cold email and LinkedIn outreach. Live in ~14 days.",
+         "ClearLeads | Agentic Lead Generation & Data Services for B2B",
+         "Agentic lead generation and data services: AI agents and human strategists book qualified sales meetings and deliver clean B2B data, from lead lists to custom web scraping.",
          body, schemas=[faq_schema(faqs)], canonical=f"{SITE}/")
 
 # ------------------------------------------------------------------
@@ -246,8 +248,8 @@ def build_services():
   <div class="container hero-inner" style="padding-top:48px">
     <div class="narrow">
       <span class="eyebrow">Services</span>
-      <h1>Outbound lead generation & sales development services</h1>
-      <p class="lede mt-1">Outsourced SDR services for B2B teams. Pick the flagship appointment-setting offer, or assemble the exact outbound system your pipeline needs. Every service is built to book qualified meetings.</p>
+      <h1>Agentic lead generation &amp; data services</h1>
+      <p class="lede mt-1">AI-powered outbound and data services for B2B teams. Pick the flagship appointment-setting offer, add AI SDRs, lead lists, or custom data extraction, and assemble the exact system your pipeline needs.</p>
       <div class="hero-cta mt-2"><a href="{BOOK}" class="btn btn-primary btn-lg">Book a call {A}</a>
         <a href="how-it-works.html" class="btn btn-ghost btn-lg">How it works</a></div>
     </div>
@@ -267,8 +269,8 @@ def build_services():
 {cta_band()}
 '''
     page("services.html",
-         "B2B Lead Generation & SDR Services | ClearLeads",
-         "Outsourced SDR and lead generation services: appointment setting, cold email, LinkedIn outreach, lead lists, and database reactivation. Book qualified B2B meetings.",
+         "Agentic Lead Generation & Data Services | ClearLeads",
+         "Agentic lead generation and data services: appointment setting, AI SDRs, cold email, LinkedIn outreach, lead lists, data extraction and web scraping, and database reactivation.",
          body, schemas=[faq_schema(faqs)], crumbs=[("Services", "services.html")])
 
 # ------------------------------------------------------------------
@@ -766,7 +768,7 @@ def build_about():
 </section>
 <section>
   <div class="container narrow">
-    <p class="answer"><strong>ClearLeads is a B2B lead generation agency specialising in appointment setting and outbound outreach.</strong> We help B2B companies book qualified sales meetings through done-for-you cold email and LinkedIn campaigns, combining verified data, strong messaging, and honest weekly reporting so clients get pipeline they can trust.</p>
+    <p class="answer"><strong>ClearLeads is an agentic lead generation and data services company.</strong> We help B2B companies book qualified sales meetings and get the data they need, combining AI agents, human strategists, done-for-you cold email and LinkedIn campaigns, verified lead lists, and custom data extraction, with honest weekly reporting so clients get pipeline and data they can trust.</p>
     <h2 class="mt-3">Our story</h2>
     <p>ClearLeads started with a simple frustration: talented sales teams stuck doing their own prospecting, and outbound "experts" hiding behind vanity metrics. We'd seen how much pipeline a well-built outbound system could produce, and how rarely it was actually built well.</p>
     <p>So we assembled a team obsessed with two things: landing in the primary inbox, and booking meetings worth taking. No black boxes, no meaningless dashboards. Just clear targeting, clear messaging, and a weekly call where we show you exactly what happened and what's next.</p>
@@ -1399,7 +1401,7 @@ def llms_txt():
     arts = "\n".join(f"- [{t}]({SITE}/blog/{s}.html): {e}" for s, t, e, *_ in ARTICLES)
     return f"""# {NAME}
 
-> {NAME} ({SITE}) is a B2B lead generation and appointment setting agency. We book qualified sales meetings directly onto B2B companies' calendars using done-for-you cold email and LinkedIn outreach, verified lead lists, and database reactivation. Clients are typically live within about 14 days and work month-to-month after an initial ramp.
+> {NAME} ({SITE}) is an agentic lead generation and data services company for B2B teams. We combine AI agents with human strategists to book qualified sales meetings directly onto B2B companies' calendars and to deliver clean business data, using done-for-you cold email and LinkedIn outreach, AI SDRs, verified lead lists, custom data extraction and web scraping, and database reactivation. Clients are typically live within about 14 days and work month-to-month after an initial ramp.
 
 Key facts:
 - What we do: outsourced SDR / appointment setting: prospect list building, multi-channel outreach (cold email + LinkedIn), human reply handling, qualification, and meeting booking with CRM sync and weekly reporting.
