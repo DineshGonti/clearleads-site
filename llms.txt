@@ -25,7 +25,7 @@ Key facts:
 
 ## Company
 - [How it works](https://clearleads.co/how-it-works.html): The four-stage process: discovery & ICP, infrastructure build, launch & booking, weekly optimisation.
-- [Results](https://clearleads.co/results.html): Case studies and representative outcomes.
+- [Results](https://clearleads.co/results.html): How results are measured and reported each week.
 - [About](https://clearleads.co/about.html): Who we are and how we work.
 - [Book a call](https://clearleads.co/contact.html): Free 30-minute strategy call with a meeting forecast and fixed quote.
 

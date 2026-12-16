@@ -20,33 +20,36 @@ def gradient(w, h, a, b):
     return img
 
 def logo(size):
-    """Rounded gradient square with a white check mark (matches the SVG logo)."""
-    s = size * 4  # supersample for smooth edges
-    g = gradient(s, s, BLUE, CYAN).convert("RGBA")
-    mask = Image.new("L", (s, s), 0)
-    ImageDraw.Draw(mask).rounded_rectangle([0, 0, s, s], radius=s // 4, fill=255)
-    g.putalpha(mask)
-    d = ImageDraw.Draw(g)
+    """Lime tile with a black "cl" monogram and dot (matches the SVG logo)."""
+    s = size * 4
     k = s / 32
-    d.line([(9 * k, 16.5 * k), (13 * k, 20.5 * k), (23 * k, 10.5 * k)],
-           fill="white", width=int(2.6 * k), joint="curve")
-    for x, y in [(9, 16.5), (23, 10.5)]:
-        r = 1.3 * k
-        d.ellipse([x * k - r, y * k - r, x * k + r, y * k + r], fill="white")
-    return g.resize((size, size), Image.LANCZOS)
+    BLACK = (11, 11, 11, 255)
+    tile = Image.new("RGBA", (s, s), (0, 0, 0, 0))
+    d = ImageDraw.Draw(tile)
+    d.rounded_rectangle([0, 0, s - 1, s - 1], radius=int(8 * k), fill=(198, 244, 50, 255))
+    import math
+    r, cx, cy, w = 5 * k, 11.5 * k, 18 * k, int(3.4 * k)
+    d.arc([cx - r - w / 2, cy - r - w / 2, cx + r + w / 2, cy + r + w / 2], start=40, end=320, fill=BLACK, width=w)
+    for a in (40, 320):
+        x, y = cx + r * math.cos(math.radians(a)), cy + r * math.sin(math.radians(a))
+        d.ellipse([x - w / 2, y - w / 2, x + w / 2, y + w / 2], fill=BLACK)
+    d.rounded_rectangle([18.3 * k, 8 * k, 21.7 * k, 23 * k], radius=int(1.7 * k), fill=BLACK)
+    dr = 2.2 * k
+    d.ellipse([25.5 * k - dr, 21.3 * k - dr, 25.5 * k + dr, 21.3 * k + dr], fill=BLACK)
+    return tile.resize((size, size), Image.LANCZOS)
 
 def og_image():
     w, h = 1200, 630
-    img = gradient(w, h, (10, 27, 61), (14, 35, 80)).convert("RGBA")
+    img = gradient(w, h, (11, 11, 11), (24, 24, 22)).convert("RGBA")
     img.alpha_composite(logo(96), (80, 80))
     d = ImageDraw.Draw(img)
     d.text((196, 98), "ClearLeads", font=ImageFont.truetype(FONT_BOLD, 54), fill="white")
     title = ImageFont.truetype(FONT_BOLD, 66)
     d.text((80, 240), "Qualified B2B sales meetings,", font=title, fill="white")
-    d.text((80, 322), "booked on your calendar.", font=title, fill=(95, 200, 255))
+    d.text((80, 322), "booked on your calendar.", font=title, fill=(198, 244, 50))
     d.text((80, 440), "Appointment setting · Cold email · LinkedIn outreach",
-           font=ImageFont.truetype(FONT_REG, 34), fill=(183, 196, 220))
-    d.text((80, 520), "clearleads.co", font=ImageFont.truetype(FONT_BOLD, 32), fill=(127, 176, 255))
+           font=ImageFont.truetype(FONT_REG, 34), fill=(181, 181, 176))
+    d.text((80, 520), "clearleads.co", font=ImageFont.truetype(FONT_BOLD, 32), fill=(198, 244, 50))
     img.convert("RGB").save(OUT / "og-image.png", optimize=True)
 
 if __name__ == "__main__":

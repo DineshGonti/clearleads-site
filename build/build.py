@@ -5,16 +5,16 @@ import os, json, html, pathlib
 
 SITE = "https://clearleads.co"
 NAME = "ClearLeads"
-CSS_VER = "9"   # bump to bust the stylesheet cache on deploy
+CSS_VER = "15"   # bump to bust the stylesheet cache on deploy
 OUT = pathlib.Path(__file__).resolve().parents[1]
 BOOK = "contact.html"      # book-a-call conversion page
 
 LOGO_SVG = (
     '<svg class="logo" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">'
-    '<rect width="32" height="32" rx="8" fill="url(#lg)"/>'
-    '<path d="M9 16.5l4 4 10-10" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>'
-    '<defs><linearGradient id="lg" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">'
-    '<stop stop-color="#2563EB"/><stop offset="1" stop-color="#06B6D4"/></linearGradient></defs></svg>'
+    '<rect width="32" height="32" rx="8" fill="#C6F432"/>'
+    '<path d="M15.3 14.8A5 5 0 1 0 15.3 21.2" stroke="#0B0B0B" stroke-width="3.4" stroke-linecap="round"/>'
+    '<rect x="18.3" y="8" width="3.4" height="15" rx="1.7" fill="#0B0B0B"/>'
+    '<circle cx="25.5" cy="21.3" r="2.2" fill="#0B0B0B"/></svg>'
 )
 
 # ---- service catalog (drives nav dropdown, home cards, sitemap) ----
@@ -64,9 +64,9 @@ def header(prefix=""):
     )
     return f'''<header class="site-header">
   <div class="container nav">
-    <a class="brand" href="{prefix or './'}">{LOGO_SVG}ClearLeads</a>
+    <a class="brand" href="{prefix or './'}">{LOGO_SVG}<span class="wm">Clear<span>Leads</span></span></a>
     <button class="menu-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">
-      <svg viewBox="0 0 24 24" fill="none" stroke="#0B1220" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="#0B0B0B" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
     </button>
     <nav class="nav-links" id="nav">
       <div class="has-dd"><a href="{prefix}services.html">Services ▾</a>
@@ -91,7 +91,7 @@ def footer(prefix=""):
   <div class="container">
     <div class="foot-grid">
       <div class="foot-brand">
-        <a class="brand" href="{prefix or './'}">{LOGO_SVG}ClearLeads</a>
+        <a class="brand" href="{prefix or './'}">{LOGO_SVG}<span class="wm">Clear<span>Leads</span></span></a>
         <p>Agentic lead generation and data services for B2B teams. We book qualified sales meetings and deliver clean data. You close the deals.</p>
       </div>
       <div><h2 class="foot-h">Services</h2><ul>{svc}</ul></div>
@@ -104,8 +104,7 @@ def footer(prefix=""):
       </ul></div>
       <div><h2 class="foot-h">Get started</h2><ul>
         <li><a href="{prefix}{BOOK}">Book a call</a></li>
-        <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
-        <li><a href="{prefix}results.html">Case studies</a></li>
+        <li><a href="{prefix}results.html">How we report</a></li>
       </ul></div>
     </div>
     <div class="foot-bottom">
@@ -209,7 +208,7 @@ def page(slug, title, desc, body, schemas=None, active="", prefix="", canonical=
 <title>{title}</title>
 <meta name="description" content="{desc}">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-<meta name="theme-color" content="#0A1B3D">
+<meta name="theme-color" content="#0B0B0B">
 <link rel="canonical" href="{canon}">
 <link rel="alternate" type="text/plain" title="LLM summary" href="{SITE}/llms.txt">
 <meta property="og:type" content="{og_type}">
@@ -228,9 +227,9 @@ def page(slug, title, desc, body, schemas=None, active="", prefix="", canonical=
 <meta name="twitter:image" content="{OG_IMAGE}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{prefix}css/styles.css?v={CSS_VER}">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563EB'/%3E%3Cpath d='M9 16.5l4 4 10-10' stroke='white' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23C6F432'/%3E%3Cpath d='M15.3 14.8A5 5 0 1 0 15.3 21.2' stroke='%230B0B0B' stroke-width='3.4' fill='none' stroke-linecap='round'/%3E%3Crect x='18.3' y='8' width='3.4' height='15' rx='1.7' fill='%230B0B0B'/%3E%3Ccircle cx='25.5' cy='21.3' r='2.2' fill='%230B0B0B'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="{prefix}assets/apple-touch-icon.png">
 {schema_html}
 </head>
@@ -241,6 +240,36 @@ def page(slug, title, desc, body, schemas=None, active="", prefix="", canonical=
 </main>
 {footer(prefix)}
 <script>
+// motion: scroll reveal + number count-up (skipped for reduced-motion users)
+(function(){{
+  if(!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.documentElement.classList.add('js-anim');
+  var sel='.fit,.goal-chips,.goal-box,.section-head,.answer,.card,.step,.stat,.quote,.panel,.plan,.faq details,.split .txt,.logos,.cta-band .box';
+  var els=document.querySelectorAll(sel);
+  els.forEach(function(el){{
+    el.classList.add('reveal');
+    var sib=Array.prototype.indexOf.call(el.parentNode.children,el);
+    el.style.transitionDelay=(Math.min(sib,5)*70)+'ms';
+  }});
+  function countUp(el){{
+    var t=el.textContent, m=t.match(/^([^0-9]*)([0-9][0-9,]*\\.?[0-9]*)(.*)$/);
+    if(!m || /\\//.test(m[3])) return;
+    var raw=m[2].replace(/,/g,''), target=parseFloat(raw), dec=(raw.split('.')[1]||'').length, comma=m[2].indexOf(',')>-1, t0=null;
+    function fmt(v){{var s=v.toFixed(dec); if(comma) s=Number(s).toLocaleString('en-US',{{minimumFractionDigits:dec,maximumFractionDigits:dec}}); return m[1]+s+m[3];}}
+    function step(ts){{ if(!t0) t0=ts; var p=Math.min((ts-t0)/1200,1), e=1-Math.pow(1-p,3); el.textContent=fmt(target*e); if(p<1) requestAnimationFrame(step); }}
+    requestAnimationFrame(step);
+  }}
+  var io=new IntersectionObserver(function(es){{
+    es.forEach(function(e){{
+      if(!e.isIntersecting) return;
+      e.target.classList.add('in'); io.unobserve(e.target);
+      e.target.querySelectorAll('.num,.metric-row .v,.metric-row .v em').forEach(function(n){{ if(!n.children.length) countUp(n); }});
+    }});
+  }},{{threshold:.12,rootMargin:'0px 0px -40px 0px'}});
+  els.forEach(function(el){{io.observe(el);}});
+}})();
+// header shadow once scrolled
+(function(){{var h=document.querySelector('.site-header');function f(){{h.classList.toggle('scrolled',window.scrollY>8);}}f();window.addEventListener('scroll',f,{{passive:true}});}})();
 // mobile menu auto-close on resize
 window.addEventListener('resize',function(){{if(window.innerWidth>720){{document.getElementById('nav').classList.remove('open');}}}});
 </script>

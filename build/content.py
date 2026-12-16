@@ -20,20 +20,19 @@ BOOKING_EMBED = ("https://calendar.google.com/calendar/appointments/schedules/"
 # Reusable sections
 # ------------------------------------------------------------------
 def logos_strip():
-    names = ["Northwind", "Vertex SaaS", "BluePeak", "Ledgerly", "Orbit HR", "Cascade"]
-    return f'''<section class="section-tight bg-soft">
-  <div class="container center">
-    <p class="eyebrow" style="margin-bottom:22px">Trusted by revenue teams at growing B2B companies</p>
-    <div class="logos">{''.join(f'<span>{n}</span>' for n in names)}</div>
-  </div>
+    items = ["Appointment setting", "AI agentic SDRs", "Cold email", "LinkedIn outreach",
+             "Lead lists", "Web scraping", "Data extraction", "Database reactivation", "Outbound setup"]
+    run = "".join(f'<span>{t}</span><i aria-hidden="true">✱</i>' for t in items)
+    return f'''<section class="ticker" aria-label="What we do">
+  <div class="ticker-track"><div class="ticker-run">{run}</div><div class="ticker-run" aria-hidden="true">{run}</div></div>
 </section>'''
 
 def stat_band(dark=True, items=None):
     items = items or [
-        ("12,000+", "Meetings booked for clients"),
-        ("38%", "Average positive reply lift"),
-        ("14 days", "To first booked meetings"),
-        ("4.9/5", "Client satisfaction rating"),
+        ("~14 days", "From kickoff to live outreach"),
+        ("Every reply", "Read and handled by our team"),
+        ("Weekly", "Numbers call and written report"),
+        ("No lock-in", "Month-to-month after the ramp"),
     ]
     cls = "bg-navy" if dark else "bg-soft"
     cells = "".join(
@@ -51,7 +50,7 @@ def process_steps(prefix=""):
     ]
     cells = ""
     for i, (t, d) in enumerate(steps, 1):
-        cells += f'<div class="step"><div class="n">{i}</div><h3>{t}</h3><p>{d}</p></div>'
+        cells += f'<div class="step"><div class="n">{i:02d} /</div><h3>{t}</h3><p>{d}</p></div>'
     return f'''<section>
   <div class="container">
     <div class="section-head"><span class="eyebrow">How it works</span>
@@ -63,24 +62,45 @@ def process_steps(prefix=""):
 </section>'''
 
 def testimonial_row():
-    quotes = [
-        ("ClearLeads booked 22 qualified meetings in our first month. Two are already in procurement. It paid for itself before the first invoice cleared.",
-         "SM", "Sarah Mitchell", "VP Sales, Vertex SaaS"),
-        ("We tried building outbound in-house for a year and stalled. ClearLeads had us live in two weeks and our reply rate tripled.",
-         "DR", "David Reyes", "Founder, BluePeak"),
-        ("The reporting is refreshingly honest: real numbers every week, no vanity metrics. Our SDR cost per meeting dropped by half.",
-         "AK", "Aisha Khan", "Head of Growth, Ledgerly"),
-    ]
-    cells = ""
-    for txt, ini, name, role in quotes:
-        cells += f'''<div class="quote">
-          <div class="stars">★★★★★</div>
-          <p>“{txt}”</p>
-          <div class="who"><div class="avatar">{ini}</div><div><b>{name}</b><small>{role}</small></div></div>
-        </div>'''
+    fit = ["You sell to other businesses and can name your buyer: title, company size, industry.",
+           "You have a proven offer and someone who can run and close sales calls.",
+           "Your deal size makes a few extra qualified meetings a month worth real money.",
+           "You want pipeline or clean data without hiring and ramping an SDR team."]
+    nofit = ["You sell to consumers (B2C) rather than businesses.",
+             "You can't yet describe who your ideal customer is.",
+             "You want guaranteed results in week one, with no ramp or testing.",
+             "Your product is very low-ticket and sold without a sales conversation."]
+    li = lambda xs: "".join(f"<li>{x}</li>" for x in xs)
     return f'''<section class="bg-soft">
   <div class="container">
-    <div class="section-head"><span class="eyebrow">Client results</span><h2>Teams that stopped chasing and started closing</h2></div>
+    <div class="section-head"><span class="eyebrow">Fit</span><h2>Who we're a fit for, and who we're not</h2>
+      <p>Outbound works brilliantly for some businesses and poorly for others. We'd rather tell you up front.</p></div>
+    <div class="fit-grid">
+      <div class="fit yes"><h3>A strong fit if</h3><ul class="checks">{li(fit)}</ul></div>
+      <div class="fit no"><h3>Probably not a fit if</h3><ul class="xs">{li(nofit)}</ul></div>
+    </div>
+  </div>
+</section>'''
+
+def engagement_models(prefix=""):
+    models = [
+        ("01", "Managed outbound", "Monthly",
+         "We run the whole engine: data, AI agents, email and LinkedIn outreach, reply handling and booking. Month-to-month after the initial ramp.",
+         "appointment-setting.html", "Appointment setting"),
+        ("02", "Data project", "One-off or scheduled",
+         "Verified lead lists built to your ICP, or custom scrapers that turn websites into clean, structured data. Delivered to your CRM or sheets.",
+         "lead-lists.html", "Lead lists & data"),
+        ("03", "System setup", "One-time build",
+         "We build your outbound machine (domains, inboxes, warm-up, lists, sequences) and hand it over with docs and training.",
+         "outbound-system-setup.html", "Outbound system setup"),
+    ]
+    cells = "".join(f'''<a class="model card" href="{prefix}{href}" style="text-decoration:none">
+        <span class="idx">{n} /</span><span class="when">{when}</span><h3>{t}</h3><p>{d}</p>
+        <span class="learn">{link} {A}</span></a>''' for n, t, when, d, href, link in models)
+    return f'''<section>
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">Working together</span><h2>Three ways to work with us</h2>
+      <p>Every engagement is scoped on a call. You get a fixed quote and a realistic forecast before anything starts.</p></div>
     <div class="grid grid-3">{cells}</div>
   </div>
 </section>'''
@@ -117,18 +137,88 @@ def related_services(current):
   </div>
 </section>'''
 
+def svc_grid():
+    """All service cards plus a closing call-to-action card, so the 3-column grid is always full."""
+    cards = ""
+    for n, (slug, title, desc, flag) in enumerate(SERVICES, 1):
+        tag = ('<span class="flag-tag">Flagship</span>' if flag else
+               '<span class="flag-tag">New</span>' if slug in b.NEW_SERVICES else '')
+        cls = "card svc flag" if flag else "card svc"
+        cards += f'''<a class="{cls}" href="{slug}.html" style="text-decoration:none">
+          <div class="svc-top">{svc_icon_html(slug)}<span class="svc-n">{n:02d} /</span></div>
+          {tag}<h3>{title}</h3><p>{desc}</p>
+          <span class="learn">Learn more {A}</span></a>'''
+    cards += f'''<a class="card svc svc-cta" href="{BOOK}" style="text-decoration:none">
+          <span class="svc-n">30-min call</span>
+          <h3>Not sure where to start?</h3>
+          <p>Tell us your goal on a 30-minute call. We'll recommend the right mix of services and give you a realistic forecast.</p>
+          <span class="btn btn-primary">Book a call {A}</span></a>'''
+    return cards
+
+def goal_explorer():
+    goals = [
+        ("calendar", "Book more sales meetings", "appointment-setting", "Appointment Setting",
+         "We find decision-makers that match your ICP, run email and LinkedIn outreach, handle every reply and put qualified meetings on your calendar.",
+         [("Live in", "~14 days"), ("Channels", "Email + LinkedIn"), ("No-shows", "Replaced free")]),
+        ("bot", "Scale outreach with AI", "ai-sdr", "AI Agentic SDR",
+         "AI agents research each prospect, write personalised messages and follow up around the clock, with our team reviewing campaigns and handling real conversations.",
+         [("Works", "24/7"), ("Personalised", "Per prospect"), ("Oversight", "Human-reviewed")]),
+        ("list", "Get a clean lead list", "lead-lists", "Lead List Building & Data",
+         "Verified, targeted prospect lists built to your ICP, with the fields your team needs, ready to load into your CRM or sequencer.",
+         [("Built to", "Your ICP"), ("Emails", "Verified"), ("Format", "CRM-ready")]),
+        ("database", "Pull data from websites", "web-scraping", "Data Extraction & Web Scraping",
+         "Custom scrapers that turn public websites into clean, structured data, delivered once or on a schedule.",
+         [("Output", "Clean, structured"), ("Delivery", "One-off or scheduled"), ("Sources", "Public websites")]),
+        ("refresh", "Revive old leads", "database-reactivation", "Database Reactivation",
+         "Fresh, relevant sequences that turn the cold and forgotten contacts already in your CRM back into conversations.",
+         [("Starts from", "Your CRM"), ("New data", "Not needed"), ("Goal", "Warm replies")]),
+    ]
+    chips, panels = "", ""
+    for i, (ico, goal, slug, svc, desc, facts) in enumerate(goals):
+        sel = "true" if i == 0 else "false"
+        chips += (f'<button type="button" class="goal-chip" role="tab" id="goal-tab-{i}" aria-controls="goal-panel-{i}" '
+                  f'aria-selected="{sel}" tabindex="{0 if i == 0 else -1}">'
+                  f'<span class="gi">{ICONS[ico]}</span>{goal}</button>')
+        fx = "".join(f'<div class="gf"><span>{k}</span><b>{v}</b></div>' for k, v in facts)
+        hidden = "" if i == 0 else " hidden"
+        panels += (f'<div class="goal-panel" role="tabpanel" id="goal-panel-{i}" aria-labelledby="goal-tab-{i}"{hidden}>'
+                   f'<div class="goal-main"><div class="ico">{ICONS[ico]}</div><div>'
+                   f'<span class="eyebrow">Recommended service</span>'
+                   f'<h3>{svc}</h3><p>{desc}</p>'
+                   f'<a class="btn btn-primary" href="{slug}.html">Explore {svc} {A}</a></div></div>'
+                   f'<div class="goal-facts">{fx}</div></div>')
+    script = """<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.goal-chip'));
+  function pick(t,focus){
+    tabs.forEach(function(x){
+      var on=x===t; x.setAttribute('aria-selected',on); x.tabIndex=on?0:-1;
+      var p=document.getElementById(x.getAttribute('aria-controls')); p.hidden=!on;
+      if(on){p.classList.remove('swap'); void p.offsetWidth; p.classList.add('swap');}
+    });
+    if(focus) t.focus();
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){pick(t);});
+    t.addEventListener('keydown',function(e){
+      var d=(e.key==='ArrowRight'||e.key==='ArrowDown')?1:(e.key==='ArrowLeft'||e.key==='ArrowUp')?-1:0;
+      if(d){e.preventDefault(); pick(tabs[(i+d+tabs.length)%tabs.length],true);}
+    });
+  });
+})();
+</script>"""
+    return (f'<section class="goal-sec"><div class="container">'
+            f'<div class="section-head"><span class="eyebrow">Find your fit</span><h2>What do you need right now?</h2>'
+            f'<p>Pick a goal and see the service built for it.</p></div>'
+            f'<div class="goal-chips" role="tablist" aria-label="Goals">{chips}</div>'
+            f'<div class="goal-box">{panels}</div></div></section>\n' + script)
+
+
 # ------------------------------------------------------------------
 # HOME
 # ------------------------------------------------------------------
 def build_home():
-    svc_cards = ""
-    for slug, title, desc, flag in SERVICES:
-        tag = ('<span class="flag-tag">Flagship</span>' if flag else
-               '<span class="flag-tag">New</span>' if slug in b.NEW_SERVICES else '')
-        cls = "card flag" if flag else "card"
-        svc_cards += f'''<a class="{cls}" href="{slug}.html" style="text-decoration:none">
-          {tag}{svc_icon_html(slug)}<h3>{title}</h3><p>{desc}</p>
-          <span class="learn">Learn more {A}</span></a>'''
+    svc_cards = svc_grid()
 
     faqs = [
         ("What does a B2B lead generation agency actually do?",
@@ -153,7 +243,7 @@ def build_home():
       <div>
         <span class="eyebrow on-dark">Agentic Lead Generation &amp; Data Services</span>
         <h1>Book more qualified sales meetings <span class="grad">without hiring an SDR team</span></h1>
-        <p class="hero-sub">ClearLeads is an agentic lead generation and data services company. AI agents and our team find your buyers, extract the data you need, run cold email and LinkedIn outreach, and drop qualified meetings straight onto your calendar. You just show up and close.</p>
+        <p class="hero-sub">One outbound system: clean data, AI agents that research and write, and people who handle every reply. ClearLeads finds your buyers, reaches them on email and LinkedIn, and puts qualified meetings on your calendar. You show up and close.</p>
         <div class="hero-cta">
           <a href="{BOOK}" class="btn btn-primary btn-lg">Book a call {A}</a>
           <a href="results.html" class="btn btn-ghost on-dark btn-lg">See the results</a>
@@ -161,11 +251,42 @@ def build_home():
         <div class="hero-trust"><span class="dot"></span> Live in ~14 days <span class="dot"></span> No long lock-in <span class="dot"></span> No-shows replaced free</div>
       </div>
       <div class="hero-card">
-        <div class="cap">This week · booked meetings</div>
-        <div class="row"><div class="who"><div class="avatar">RT</div><div><b>R. Tanaka, CFO</b><small>Northwind · SaaS</small></div></div><span class="pill booked">Booked</span></div>
-        <div class="row"><div class="who"><div class="avatar">JM</div><div><b>J. Miller, VP Ops</b><small>Cascade · Logistics</small></div></div><span class="pill booked">Booked</span></div>
-        <div class="row"><div class="who"><div class="avatar">EP</div><div><b>E. Park, Head of IT</b><small>Orbit HR · HR Tech</small></div></div><span class="pill booked">Booked</span></div>
-        <div class="row"><div class="who"><div class="avatar">LC</div><div><b>L. Chen, Director</b><small>Ledgerly · Fintech</small></div></div><span class="pill booked">Booked</span></div>
+        <svg class="hero-flow" role="img" aria-label="Prospects flow through AI agents and outreach onto your calendar" viewBox="0 0 340 150">
+          <defs>
+            <linearGradient id="cl-g" x1="0" x2="1"><stop offset="0" stop-color="#C6F432"/><stop offset="1" stop-color="#E8FF9A"/></linearGradient>
+          </defs>
+          <path id="cl-p1" d="M42 98 C 80 44, 122 34, 170 46" fill="none" stroke="url(#cl-g)" stroke-width="2.2" stroke-dasharray="5 7" class="flow-dash"/>
+          <path id="cl-p2" d="M170 46 C 218 34, 260 44, 298 98" fill="none" stroke="url(#cl-g)" stroke-width="2.2" stroke-dasharray="5 7" class="flow-dash"/>
+          <path d="M42 98 C 120 132, 220 132, 298 98" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="1.5"/>
+          <circle r="4.5" fill="#fff"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#cl-p1"/></animateMotion></circle>
+          <circle r="4.5" fill="#fff"><animateMotion dur="2.6s" begin="1.3s" repeatCount="indefinite"><mpath href="#cl-p1"/></animateMotion></circle>
+          <circle r="4.5" fill="#C6F432"><animateMotion dur="2.6s" begin=".6s" repeatCount="indefinite"><mpath href="#cl-p2"/></animateMotion></circle>
+          <circle r="4.5" fill="#C6F432"><animateMotion dur="2.6s" begin="1.9s" repeatCount="indefinite"><mpath href="#cl-p2"/></animateMotion></circle>
+          <!-- prospects -->
+          <circle cx="42" cy="98" r="17" fill="#1E1E1E" stroke="#C6F432" stroke-width="1.5"/>
+          <path d="M35 93h14M35 98h14M35 103h9" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+          <!-- AI agent (pulsing) -->
+          <circle cx="170" cy="46" r="20" fill="none" stroke="#E8FF9A" stroke-opacity=".5"><animate attributeName="r" values="20;32;20" dur="2.4s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".6;0;.6" dur="2.4s" repeatCount="indefinite"/></circle>
+          <circle cx="170" cy="46" r="20" fill="url(#cl-g)"/>
+          <rect x="161" y="40" width="18" height="13" rx="3.5" fill="none" stroke="#0B0B0B" stroke-width="2"/>
+          <path d="M170 40v-4" stroke="#0B0B0B" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="166" cy="46.5" r="1.6" fill="#0B0B0B"/><circle cx="174" cy="46.5" r="1.6" fill="#0B0B0B"/>
+          <!-- calendar -->
+          <circle cx="298" cy="98" r="17" fill="#1E1E1E" stroke="#C6F432" stroke-width="1.5"/>
+          <path d="M291 99l5 5 10-10" stroke="#C6F432" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="42" y="134" text-anchor="middle" font-size="12" font-family="Inter, sans-serif" fill="#B5B5B0">Prospects</text>
+          <text x="170" y="88" text-anchor="middle" font-size="12" font-family="Inter, sans-serif" fill="#B5B5B0">AI agents + team</text>
+          <text x="298" y="134" text-anchor="middle" font-size="12" font-family="Inter, sans-serif" fill="#B5B5B0">Your calendar</text>
+          <rect x="226" y="6" width="96" height="24" rx="12" fill="rgba(198,244,50,.16)" stroke="rgba(198,244,50,.45)"/>
+          <text x="274" y="22" text-anchor="middle" font-size="11.5" font-weight="700" font-family="Inter, sans-serif" fill="#C6F432">Reply handled</text>
+          <text x="8" y="20" font-size="8.5" letter-spacing="1" font-family="'JetBrains Mono', monospace" fill="#7A7A75">LIST · VERIFIED</text>
+          <text x="170" y="104" text-anchor="middle" font-size="8.5" letter-spacing="1" font-family="'JetBrains Mono', monospace" fill="#7A7A75" class="hud-blink">AGENT 03 · RESEARCHING</text>
+        </svg>
+        <div class="cap">Example · how booked meetings land</div>
+        <div class="row"><div class="who"><div class="avatar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div><div><b>VP Sales</b><small>B2B SaaS · 50–200 staff</small></div></div><span class="pill booked">Booked</span></div>
+        <div class="row"><div class="who"><div class="avatar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div><div><b>Head of Operations</b><small>Logistics · Mid-market</small></div></div><span class="pill booked">Booked</span></div>
+        <div class="row"><div class="who"><div class="avatar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div><div><b>CFO</b><small>Fintech · Series B</small></div></div><span class="pill booked">Booked</span></div>
+        <div class="row"><div class="who"><div class="avatar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div><div><b>IT Director</b><small>HR Tech · Enterprise</small></div></div><span class="pill booked">Booked</span></div>
       </div>
     </div>
   </div>
@@ -182,7 +303,9 @@ def build_home():
 
 {stat_band()}
 
-<section>
+{goal_explorer()}
+
+<section class="bg-soft">
   <div class="container">
     <div class="section-head"><span class="eyebrow">Services</span><h2>Everything you need to fill the pipeline</h2>
       <p>Start with appointment setting, or plug in individual services to strengthen the outbound system you already run.</p></div>
@@ -196,23 +319,25 @@ def build_home():
   <div class="container">
     <div class="split">
       <div class="txt">
-        <span class="eyebrow on-dark">Proof, not promises</span>
+        <span class="eyebrow on-dark">Reporting</span>
         <h2>We report the numbers that actually matter</h2>
-        <p>No vanity metrics. Every week you get a live view of sends, reply rates, and meetings booked (the only number that pays the bills). Here's a snapshot from a typical SaaS engagement.</p>
-        <a href="results.html" class="btn btn-primary mt-1">Read the case studies {A}</a>
+        <p>No vanity metrics. Every week you get the real sends, replies and meetings, plus what we're changing next. You see everything we see.</p>
+        <a href="results.html" class="btn btn-primary mt-1">See how we report {A}</a>
       </div>
       <div class="panel">
-        <div class="metric-row"><span class="k">Prospects contacted / mo</span><span class="v">3,200</span></div>
-        <div class="metric-row"><span class="k">Positive reply rate</span><span class="v"><em>7.4%</em></span></div>
-        <div class="metric-row"><span class="k">Qualified meetings booked / mo</span><span class="v"><em>24</em></span></div>
-        <div class="metric-row"><span class="k">Cost per qualified meeting</span><span class="v">↓ 51%</span></div>
-        <div class="metric-row"><span class="k">Pipeline influenced (Q1)</span><span class="v">$740k</span></div>
+        <div class="cap rep-cap">Your weekly report includes</div>
+        <div class="metric-row"><span class="k">Prospects contacted</span><span class="v sm">By channel</span></div>
+        <div class="metric-row"><span class="k">Replies and positive replies</span><span class="v sm">With examples</span></div>
+        <div class="metric-row"><span class="k">Meetings booked and held</span><span class="v sm">With notes</span></div>
+        <div class="metric-row"><span class="k">Inbox and deliverability health</span><span class="v sm">Checked weekly</span></div>
+        <div class="metric-row"><span class="k">Tests running and next steps</span><span class="v sm">Agreed on the call</span></div>
       </div>
     </div>
   </div>
 </section>
 
 {why_us()}
+{engagement_models()}
 {testimonial_row()}
 {faq_block(faqs)}
 {cta_band()}
@@ -226,14 +351,7 @@ def build_home():
 # SERVICES OVERVIEW
 # ------------------------------------------------------------------
 def build_services():
-    cards = ""
-    for slug, title, desc, flag in SERVICES:
-        tag = ('<span class="flag-tag">Flagship</span>' if flag else
-               '<span class="flag-tag">New</span>' if slug in b.NEW_SERVICES else '')
-        cls = "card flag" if flag else "card"
-        cards += f'''<a class="{cls}" href="{slug}.html" style="text-decoration:none">
-          {tag}{svc_icon_html(slug)}<h3>{title}</h3><p>{desc}</p>
-          <span class="learn">Learn more {A}</span></a>'''
+    cards = svc_grid()
     faqs = [
         ("What's the difference between appointment setting and lead generation?",
          "<p>Lead generation is the broad practice of finding and engaging potential buyers. Appointment setting is the outcome-focused end of it: qualifying those prospects and booking them as sales meetings. ClearLeads does both, but we're measured on meetings booked, not leads collected.</p>"),
@@ -243,8 +361,8 @@ def build_services():
          "<p>Either. Many clients use us as their entire outbound engine; others use us to add capacity, test new segments, or cover channels their SDRs don't run. We integrate with your CRM and calendar either way. See <a href='blog/outsourced-sdr-vs-in-house.html'>Outsourced SDR vs in-house SDR</a> for a cost comparison.</p>"),
     ]
     body = f'''
-<div class="container crumb"><a href="./">Home</a> / Services</div>
 <section class="hero">
+<div class="container crumb"><a href="./">Home</a> / Services</div>
   <div class="container hero-inner" style="padding-top:48px">
     <div class="narrow">
       <span class="eyebrow">Services</span>
@@ -299,8 +417,8 @@ def service_page(slug, title, h1, seo_title, meta, answer, included, metrics, wh
           <strong style="color:var(--ink)">Typical investment:</strong> {price}
           <a href="{BOOK}" style="margin-left:8px">Get a custom quote {A}</a></div>'''
     body = f'''
-<div class="container crumb"><a href="./">Home</a> / <a href="services.html">Services</a> / {title}</div>
 <section class="hero">
+<div class="container crumb"><a href="./">Home</a> / <a href="services.html">Services</a> / {title}</div>
   <div class="container hero-inner" style="padding-top:46px;padding-bottom:56px">
     <div class="narrow">
       {svc_icon_html(slug)}
@@ -329,7 +447,7 @@ def service_page(slug, title, h1, seo_title, meta, answer, included, metrics, wh
         {price_html}
       </div>
       <div class="panel">
-        <div class="cap" style="color:var(--muted);font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;font-weight:700;margin-bottom:8px">Representative results</div>
+        <div class="cap" style="color:var(--muted);font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;font-weight:700;margin-bottom:8px">At a glance</div>
         {met}
       </div>
     </div>
@@ -368,10 +486,10 @@ def build_services_detail():
          "Meetings booked straight to your calendar with full context notes",
          "No-show handling and automatic reschedules",
          "CRM sync and weekly reporting on meetings booked"],
-        [("Qualified meetings / mo", "<em>20–30</em>"),
-         ("Show-up rate", "82%"),
-         ("Cost per meeting", "↓ 51%"),
-         ("Time to first meeting", "2–4 wks")],
+        [("Channels", "Email + LinkedIn"),
+         ("Replies", "Handled by people"),
+         ("No-shows", "Replaced free"),
+         ("Go-live", "<em>~14 days</em>")],
         ["You have a proven offer and a sales team that can close but no time to prospect.",
          "Your average deal size justifies a per-meeting or retainer investment.",
          "You sell to a definable B2B buyer with real budget authority.",
@@ -403,9 +521,9 @@ def build_services_detail():
          "Deliverability guardrails: warmed domains, sending limits, and spam checks",
          "Meetings booked to your calendar, with CRM sync and weekly reporting"],
         [("Coverage", "<em>24/7</em>"),
-         ("Reply response time", "minutes"),
-         ("Prospects researched / mo", "thousands"),
-         ("Human review", "every campaign")],
+         ("Research", "Per prospect"),
+         ("Messages", "Personalised"),
+         ("Human review", "Every campaign")],
         ["You want SDR-level output without hiring, training, and managing reps.",
          "You need to reach far more accounts than a human team can personalise for.",
          "Leads go cold because nobody replies fast enough, evenings and weekends included.",
@@ -434,10 +552,10 @@ def build_services_detail():
          "Conversion-focused copy with ongoing A/B testing",
          "Sending, throttling, and inbox rotation managed for you",
          "Human reply handling that books the meeting"],
-        [("Deliverability (inbox rate)", "<em>95%+</em>"),
-         ("Positive reply rate", "4–8%"),
-         ("Emails sent / mo", "3,000+"),
-         ("Domains warmed", "included")],
+        [("Sending setup", "Dedicated domains"),
+         ("Warm-up", "Included"),
+         ("Copy", "Written and tested"),
+         ("Deliverability", "Monitored weekly")],
         ["You want a predictable outbound channel without managing tooling.",
          "You've been burned by low deliverability or spam-foldered campaigns.",
          "You're a SaaS or B2B startup that needs pipeline fast.",
@@ -466,10 +584,10 @@ def build_services_detail():
          "Safe daily sending limits that protect your account",
          "Reply handling and qualification by real people",
          "Meetings booked to your calendar with conversation context"],
-        [("Connection accept rate", "<em>30–45%</em>"),
-         ("Reply rate", "15–25%"),
-         ("Meetings / mo", "8–15"),
-         ("Account safety", "protected")],
+        [("Profile", "Optimised first"),
+         ("Messages", "Personalised"),
+         ("Daily limits", "Conservative"),
+         ("Pairs with", "Cold email")],
         ["Your buyers are active and reachable on LinkedIn.",
          "You want a warmer, relationship-led channel to complement email.",
          "Your founders or reps want to build authority while booking meetings.",
@@ -496,10 +614,10 @@ def build_services_detail():
          "Firmographic and role filters (industry, size, seniority, geo)",
          "Enrichment with LinkedIn URLs and key context fields",
          "Delivered as a clean CSV or synced to your CRM"],
-        [("Email deliverability", "<em>&lt;3% bounce</em>"),
-         ("Data accuracy", "97%+"),
-         ("Turnaround", "3–5 days"),
-         ("Fields per record", "10+")],
+        [("Built to", "Your ICP"),
+         ("Emails", "Verified first"),
+         ("Format", "CSV, Sheets, CRM"),
+         ("Fields", "Agreed with you")],
         ["You want to test outbound before committing to a full program.",
          "Your team can run outreach but needs reliable data to run it on.",
          "You're entering a new segment and need a targeted list fast.",
@@ -558,10 +676,10 @@ def build_services_detail():
          "New messaging angles that give a reason to re-engage",
          "Multi-channel re-engagement across email and LinkedIn",
          "Booked meetings and a re-scored, usable list"],
-        [("Dormant leads re-engaged", "<em>6–12%</em>"),
-         ("Cost vs new leads", "↓ 60%"),
-         ("Meetings from 'dead' list", "10–20"),
-         ("List re-verified", "included")],
+        [("Starts from", "Your CRM"),
+         ("Contacts", "Re-verified first"),
+         ("Messaging", "Fresh and relevant"),
+         ("Replies", "Handled by people")],
         ["You have thousands of old leads or trial users gathering dust.",
          "You've changed your offer, pricing, or ICP since you captured them.",
          "You want quick pipeline without paying for brand-new data.",
@@ -646,8 +764,8 @@ def build_how():
   </div>
 </section>'''
     body = f'''
-<div class="container crumb"><a href="./">Home</a> / How It Works</div>
 <section class="hero">
+<div class="container crumb"><a href="./">Home</a> / How It Works</div>
   <div class="container hero-inner" style="padding-top:48px">
     <div class="narrow">
       <span class="eyebrow">How it works</span>
@@ -676,51 +794,53 @@ def build_how():
 # RESULTS
 # ------------------------------------------------------------------
 def build_results():
-    cases = [
-        ("Vertex SaaS", "Series A · Sales SaaS",
-         "Stalled at flat pipeline with two reps spending half their week prospecting.",
-         "Full appointment-setting program across email + LinkedIn, targeting RevOps leaders.",
-         [("Qualified meetings in 90 days", "68"), ("Positive reply rate", "7.4%"), ("Pipeline influenced", "$740k")]),
-        ("BluePeak", "Boutique consultancy",
-         "A year of failed in-house outbound; deliverability in the gutter.",
-         "New sending infrastructure, re-warmed domains, and done-for-you cold email.",
-         [("Time to live", "12 days"), ("Reply rate vs before", "3×"), ("Meetings / month", "19")]),
-        ("Ledgerly", "Fintech · SMB",
-         "High SDR cost per meeting and no clear reporting on what worked.",
-         "Outsourced SDR service with weekly numbers calls and continuous testing.",
-         [("Cost per meeting", "↓ 51%"), ("Show-up rate", "84%"), ("Meetings / quarter", "57")]),
+    report = [
+        ("target", "Qualified meetings", "Booked and held meetings with decision-makers who match the criteria we agree with you before launch. This is the number we're measured on."),
+        ("mail", "Replies, not opens", "Total and positive replies, with real examples. We treat open rates with caution, since privacy features make them unreliable."),
+        ("shield", "Deliverability health", "Inbox placement, bounce and spam signals, checked weekly, with volume pulled back the moment anything dips."),
+        ("chart", "What we're testing", "Which lists, angles and messages are running, what won last week, and what changes next."),
     ]
-    cards = ""
-    for name, tag, prob, sol, mets in cases:
-        m = "".join(f'<div class="metric-row"><span class="k">{k}</span><span class="v"><em>{v}</em></span></div>' for k, v in mets)
-        cards += f'''<div class="card">
-          <div class="tag-row"><span class="tag">{tag}</span></div>
-          <h3>{name}</h3>
-          <p><strong style="color:var(--ink)">Challenge:</strong> {prob}</p>
-          <p><strong style="color:var(--ink)">What we did:</strong> {sol}</p>
-          <div style="margin-top:auto">{m}</div>
-        </div>'''
+    cells = "".join(f'<div class="card"><div class="ico">{ICONS[i]}</div><h3>{t}</h3><p>{d}</p></div>' for i, t, d in report)
+    week = [("Prospects contacted", "By channel"), ("Replies / positive replies", "With examples"),
+            ("Meetings booked", "With context notes"), ("Meetings held", "No-shows rebooked"),
+            ("Deliverability", "Healthy / action taken"), ("Next week", "Tests and changes")]
+    rows = "".join(f'<div class="metric-row"><span class="k">{k}</span><span class="v sm">{v}</span></div>' for k, v in week)
     body = f'''
-<div class="container crumb"><a href="./">Home</a> / Results</div>
 <section class="hero">
+<div class="container crumb"><a href="./">Home</a> / Results</div>
   <div class="container hero-inner" style="padding-top:48px">
     <div class="narrow">
-      <span class="eyebrow">Results & case studies</span>
-      <h1>Real pipeline, real numbers</h1>
-      <p class="lede mt-1">We're measured on one thing: qualified meetings booked. Here's what that has looked like for B2B teams that stopped prospecting and started closing.</p>
-      <div class="hero-cta mt-2"><a href="{BOOK}" class="btn btn-primary btn-lg">Book a call {A}</a></div>
+      <span class="eyebrow">Results &amp; reporting</span>
+      <h1>How we measure results, and how you'll see them</h1>
+      <p class="lede mt-1">We're measured on one thing: qualified meetings booked. Here's exactly what we count, what we report every week, and how we set a forecast you can hold us to.</p>
+      <div class="hero-cta mt-2"><a href="{BOOK}" class="btn btn-primary btn-lg">Get your forecast {A}</a></div>
     </div>
   </div>
 </section>
-{stat_band()}
 <section>
-  <div class="container">
-    <div class="section-head"><span class="eyebrow">Case studies</span><h2>Selected client outcomes</h2>
-      <p>Representative results from B2B appointment-setting and cold email programs. Your forecast is set on the strategy call.</p></div>
-    <div class="grid grid-3">{cards}</div>
+  <div class="container narrow">
+    <p class="answer"><strong>ClearLeads measures results in qualified meetings booked and held.</strong> Before launch we agree what "qualified" means for you (title, company size, industry, intent). Every week you get a written report and a call covering prospects contacted, replies, meetings booked and held, deliverability health, and what we're testing next.</p>
   </div>
 </section>
-{testimonial_row()}
+<section class="section-tight">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">What we count</span><h2>Four numbers we report on, every week</h2></div>
+    <div class="grid grid-4">{cells}</div>
+  </div>
+</section>
+<section class="bg-soft">
+  <div class="container">
+    <div class="split">
+      <div class="txt">
+        <span class="eyebrow">Weekly report</span>
+        <h2>The same report, every Monday</h2>
+        <p>A short written summary plus a call with your strategist. No dashboards full of vanity metrics: just what happened, what it means, and what we're doing next.</p>
+        <ul class="checks mt-2"><li>Shared with everyone on your team you choose</li><li>Every booked meeting listed with context notes</li><li>Raw replies available on request</li></ul>
+      </div>
+      <div class="panel"><div class="cap rep-cap">Sample report layout</div>{rows}</div>
+    </div>
+  </div>
+</section>
 <section class="bg-navy">
   <div class="container narrow center">
     <span class="eyebrow on-dark">A note on numbers</span>
@@ -729,11 +849,12 @@ def build_results():
     <a href="{BOOK}" class="btn btn-primary btn-lg mt-1">Get your forecast {A}</a>
   </div>
 </section>
+{testimonial_row()}
 {cta_band()}
 '''
     page("results.html",
-         "Results & Case Studies | ClearLeads B2B Lead Generation",
-         "ClearLeads case studies: qualified meetings booked, reply-rate lifts, and lower cost per meeting for B2B SaaS, consulting, and fintech teams. See the numbers.",
+         "Results & Reporting | How ClearLeads Measures Outbound",
+         "How ClearLeads measures lead generation results: qualified meetings booked and held, replies, deliverability health, and a weekly report and call.",
          body, crumbs=[("Results", "results.html")])
 
 # ------------------------------------------------------------------
@@ -755,8 +876,8 @@ def build_about():
          "<p>Because outbound is usually a black box. We built the opposite: clear targeting, clear messaging, and clear reporting on the only metric that matters: booked meetings.</p>"),
     ]
     body = f'''
-<div class="container crumb"><a href="./">Home</a> / About</div>
 <section class="hero">
+<div class="container crumb"><a href="./">Home</a> / About</div>
   <div class="container hero-inner" style="padding-top:48px">
     <div class="narrow">
       <span class="eyebrow">About ClearLeads</span>
@@ -803,8 +924,8 @@ def build_contact():
          "<p>Onboarding usually begins within a few days of the call, and campaigns go live in about 14 days once inboxes are warmed.</p>"),
     ]
     body = f'''
-<div class="container crumb"><a href="./">Home</a> / Book a call</div>
 <section class="hero hero-dark">
+<div class="container crumb"><a href="./">Home</a> / Book a call</div>
   <div class="container hero-inner" style="padding-top:56px;padding-bottom:56px">
     <div class="narrow">
       <span class="eyebrow on-dark">Book a call</span>
@@ -890,7 +1011,7 @@ def build_contact():
 <section class="bg-soft">
   <div class="container center">
     <div class="grid grid-3" style="max-width:820px;margin:0 auto">
-      <div><div class="stat"><div class="num" style="font-size:1.4rem">{b.EMAIL}</div><div class="lbl">Email us</div></div></div>
+      <div><div class="stat"><div class="num" style="font-size:1.4rem">30 min</div><div class="lbl">Strategy call, no pressure</div></div></div>
       <div><div class="stat"><div class="num" style="font-size:1.4rem">Mon–Fri</div><div class="lbl">We reply within 1 business day</div></div></div>
       <div><div class="stat"><div class="num" style="font-size:1.4rem">clearleads.co</div><div class="lbl">B2B Lead Generation</div></div></div>
     </div>
@@ -943,8 +1064,8 @@ def build_blog_index():
           <div class="tag-row"><span class="tag">{tag}</span></div>
           <h3>{title}</h3><p>{excerpt}</p><span class="learn">Read article {A}</span></a>'''
     body = f'''
-<div class="container crumb"><a href="../">Home</a> / Blog</div>
 <section class="hero">
+<div class="container crumb"><a href="../">Home</a> / Blog</div>
   <div class="container hero-inner" style="padding-top:48px">
     <div class="narrow">
       <span class="eyebrow">Resources</span>
@@ -990,9 +1111,9 @@ def article(slug, seo_title, meta, h1, tag, read, dek, answer, sections_html, fa
       <div class="grid grid-2" style="max-width:820px;margin:0 auto">{rel_cards}</div></div></section>''' if rel else ""
     faq_html = faq_block(faqs) if faqs else ""
     body = f'''
-<div class="container crumb"><a href="../">Home</a> / <a href="./">Blog</a> / {h1}</div>
 <article>
-<section style="padding-bottom:24px">
+<section class="article-head">
+<div class="container crumb"><a href="../">Home</a> / <a href="./">Blog</a> / {h1}</div>
   <div class="container article">
     <div class="tag-row"><span class="tag">{tag}</span></div>
     <h1>{h1}</h1>
@@ -1419,7 +1540,7 @@ Key facts:
 
 ## Company
 - [How it works]({SITE}/how-it-works.html): The four-stage process: discovery & ICP, infrastructure build, launch & booking, weekly optimisation.
-- [Results]({SITE}/results.html): Case studies and representative outcomes.
+- [Results]({SITE}/results.html): How results are measured and reported each week.
 - [About]({SITE}/about.html): Who we are and how we work.
 - [Book a call]({SITE}/{BOOK}): Free 30-minute strategy call with a meeting forecast and fixed quote.
 
@@ -1436,35 +1557,35 @@ def build_404():
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page not found | {NAME}</title>
 <meta name="robots" content="noindex">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563EB'/%3E%3Cpath d='M9 16.5l4 4 10-10' stroke='white' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23C6F432'/%3E%3Cpath d='M15.3 14.8A5 5 0 1 0 15.3 21.2' stroke='%230B0B0B' stroke-width='3.4' fill='none' stroke-linecap='round'/%3E%3Crect x='18.3' y='8' width='3.4' height='15' rx='1.7' fill='%230B0B0B'/%3E%3Ccircle cx='25.5' cy='21.3' r='2.2' fill='%230B0B0B'/%3E%3C/svg%3E">
 <style>
   *{{box-sizing:border-box}}
   body{{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#D9E2F2;padding:24px;
-    background:radial-gradient(1000px 500px at 80% -10%,rgba(6,182,212,.25),transparent 60%),
-      radial-gradient(800px 500px at 0% 110%,rgba(37,99,235,.35),transparent 55%),
-      linear-gradient(160deg,#0A1B3D,#0E2350);}}
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#E5E5E1;padding:24px;
+    background:radial-gradient(1000px 500px at 80% -10%,rgba(198,244,50,.10),transparent 60%),
+      radial-gradient(800px 500px at 0% 110%,rgba(198,244,50,.06),transparent 55%),
+      linear-gradient(160deg,#0B0B0B,#161616);}}
   .wrap{{max-width:520px}}
   .logo{{width:56px;height:56px;margin:0 auto 26px;display:block}}
   .code{{font-size:5rem;font-weight:800;letter-spacing:-.04em;line-height:1;margin:0;color:#fff;
-    background:linear-gradient(100deg,#5FA0FF,#22D3EE);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}}
+    background:linear-gradient(100deg,#C6F432,#E8FF9A);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}}
   h1{{color:#fff;font-size:1.6rem;margin:14px 0 8px;letter-spacing:-.02em}}
-  p{{color:#B7C4DC;font-size:1.05rem;margin:0 0 28px}}
-  a.btn{{display:inline-flex;align-items:center;gap:8px;background:#2563EB;color:#fff;text-decoration:none;
-    font-weight:600;padding:14px 28px;border-radius:999px;box-shadow:0 8px 20px rgba(37,99,235,.35)}}
-  a.btn:hover{{background:#1D4FD7}}
+  p{{color:#B5B5B0;font-size:1.05rem;margin:0 0 28px}}
+  a.btn{{display:inline-flex;align-items:center;gap:8px;background:#C6F432;color:#0B0B0B;text-decoration:none;
+    font-weight:600;padding:14px 28px;border-radius:999px;box-shadow:0 8px 20px rgba(198,244,50,.25)}}
+  a.btn:hover{{background:#D4FA5A}}
   .links{{margin-top:22px;font-size:.95rem}}
-  .links a{{color:#7FB0FF;text-decoration:none;margin:0 10px}}
+  .links a{{color:#C6F432;text-decoration:none;margin:0 10px}}
   .links a:hover{{text-decoration:underline}}
 </style>
 </head>
 <body>
   <div class="wrap">
-    <svg class="logo" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect width="32" height="32" rx="8" fill="url(#g)"/>
-      <path d="M9 16.5l4 4 10-10" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-      <defs><linearGradient id="g" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
-        <stop stop-color="#2563EB"/><stop offset="1" stop-color="#06B6D4"/></linearGradient></defs>
+    <svg class="logo" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect width="32" height="32" rx="8" fill="#C6F432"/>
+      <path d="M15.3 14.8A5 5 0 1 0 15.3 21.2" stroke="#0B0B0B" stroke-width="3.4" stroke-linecap="round"/>
+      <rect x="18.3" y="8" width="3.4" height="15" rx="1.7" fill="#0B0B0B"/>
+      <circle cx="25.5" cy="21.3" r="2.2" fill="#0B0B0B"/>
     </svg>
     <p class="code">404</p>
     <h1>This page took a wrong turn</h1>
