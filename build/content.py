@@ -7,6 +7,14 @@ from build import (page, cta_band, faq_block, faq_schema, arrow, ICONS,
 
 A = arrow()
 
+# Extra researched content merged into blog posts and service pages (build/extras/).
+import os as _os
+_EXTRAS = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "extras")
+def _extra(name):
+    f = _os.path.join(_EXTRAS, name)
+    return open(f, encoding="utf-8").read() if _os.path.exists(f) else ""
+SVC_EXTRA = json.loads(_extra("services.json") or "{}")
+
 # Google Calendar appointment-scheduling links
 BOOKING_SHORT = "https://calendar.app.google/ekFZtyoitgpTGzr76"          # share link (fallback / new tab)
 # Web3Forms access key (free; create at web3forms.com with dinesh@clearleads.co). Public by design.
@@ -344,7 +352,7 @@ def build_home():
 '''
     page("index.html",
          "ClearLeads | Agentic Lead Generation & Data Services for B2B",
-         "Agentic lead generation and data services: AI agents and human strategists book qualified sales meetings and deliver clean B2B data, from lead lists to custom web scraping.",
+         "Book qualified B2B sales meetings without hiring an SDR team. AI agents research and write, people handle every reply. Clean data too. Book a 30-minute call.",
          body, schemas=[faq_schema(faqs)], canonical=f"{SITE}/")
 
 # ------------------------------------------------------------------
@@ -388,13 +396,18 @@ def build_services():
 '''
     page("services.html",
          "Agentic Lead Generation & Data Services | ClearLeads",
-         "Agentic lead generation and data services: appointment setting, AI SDRs, cold email, LinkedIn outreach, lead lists, data extraction and web scraping, and database reactivation.",
+         "Appointment setting, AI SDRs, cold email, LinkedIn outreach, lead lists, web scraping and database reactivation for B2B teams. Pick a service or book a call.",
          body, schemas=[faq_schema(faqs)], crumbs=[("Services", "services.html")])
 
 # ------------------------------------------------------------------
 # SERVICE PAGE TEMPLATE
 # ------------------------------------------------------------------
 def service_page(slug, title, h1, seo_title, meta, answer, included, metrics, whofor, faqs, price=None):
+    ex = SVC_EXTRA.get(slug, {})
+    answer = ex.get("answer") or answer
+    faqs = list(faqs) + [tuple(q) for q in ex.get("faqs_add", [])]
+    extra_html = (f'<section><div class="container narrow prose">{ex["extra_html"]}</div></section>'
+                  if ex.get("extra_html") else "")
     inc = "".join(f'<li>{i}</li>' for i in included)
     met = "".join(
         f'<div class="metric-row"><span class="k">{k}</span><span class="v">{v}</span></div>' for k, v in metrics
@@ -464,6 +477,7 @@ def service_page(slug, title, h1, seo_title, meta, answer, included, metrics, wh
   </div>
 </section>
 
+{extra_html}
 {faq_block(faqs)}
 {related_services(slug)}
 {cta_band()}
@@ -478,7 +492,7 @@ def build_services_detail():
         "appointment-setting", "Appointment Setting",
         "Appointment setting services that book qualified B2B meetings",
         "Appointment Setting Services & Company | ClearLeads",
-        "Done-for-you appointment setting services. We book qualified B2B sales meetings straight to your calendar via email and LinkedIn outreach. No-shows replaced free.",
+        "Done-for-you appointment setting. We book qualified B2B sales meetings on your calendar through cold email and LinkedIn outreach. No-shows replaced free.",
         "<strong>Appointment setting is a done-for-you service where we book qualified sales meetings directly onto your calendar.</strong> ClearLeads identifies decision-makers who fit your ICP, reaches them across email and LinkedIn, handles every reply, qualifies interest against agreed criteria, and schedules the meeting, so your closers only ever talk to real prospects.",
         ["Ideal customer profile and target-account list built to spec",
          "Multi-channel outreach across cold email and LinkedIn",
@@ -503,7 +517,7 @@ def build_services_detail():
          ("Do the meetings appear on our own calendar?",
           "<p>Yes. We book directly into your calendar (Calendly, Google, or Outlook) with full context notes on the prospect and the conversation, so your rep walks in prepared.</p>"),
          ("Is it better to outsource appointment setting or hire SDRs?",
-          "<p>Outsourcing is usually faster and cheaper: a fully-loaded in-house SDR often costs $90k–$160k a year and takes about three months to ramp, while an agency is typically live in two to four weeks for a fraction of the cost. Read the full breakdown in <a href='blog/outsourced-sdr-vs-in-house.html'>Outsourced SDR vs in-house SDR</a>.</p>"),
+          "<p>Outsourcing is usually faster and cheaper: a fully-loaded in-house SDR often costs $100k–$175k a year and takes about three months to ramp, while an agency is typically live in two to four weeks for a fraction of the cost. Read the full breakdown in <a href='blog/outsourced-sdr-vs-in-house.html'>Outsourced SDR vs in-house SDR</a>.</p>"),
          ("Can you integrate with our CRM?",
           "<p>We sync activity and booked meetings to HubSpot, Salesforce, Pipedrive, and most major CRMs so your pipeline stays clean and attributable.</p>")],
         price="a monthly retainer, typically $2k–$6k depending on volume and channels.")
@@ -544,7 +558,7 @@ def build_services_detail():
         "cold-email", "Done-For-You Cold Email",
         "Done-for-you cold email agency that lands in the inbox",
         "Cold Email Agency | Done-For-You Cold Email | ClearLeads",
-        "Done-for-you cold email agency. We handle inbox setup, deliverability, copywriting, sending, and reply handling to book meetings. Cold email for SaaS and B2B startups.",
+        "Done-for-you cold email agency: inbox setup, deliverability, copywriting, sending and reply handling that book meetings for SaaS and B2B teams. Book a call.",
         "<strong>Done-for-you cold email is a managed service covering everything from infrastructure to booked meetings.</strong> ClearLeads sets up dedicated sending domains and inboxes, warms them, writes and tests the copy, sends at scale, and handles every reply, engineered to land in the primary inbox and turn cold prospects into booked calls.",
         ["Dedicated domains and inboxes, fully warmed for deliverability",
          "SPF, DKIM, and DMARC configured correctly from day one",
@@ -576,7 +590,7 @@ def build_services_detail():
         "linkedin-outreach", "LinkedIn Outreach",
         "LinkedIn outreach that turns connections into sales meetings",
         "LinkedIn Outreach & Social Selling Services | ClearLeads",
-        "Managed LinkedIn outreach for B2B. Targeted connection and message campaigns from your profile that book qualified meetings alongside cold email.",
+        "Managed LinkedIn outreach for B2B. Targeted connection and message campaigns from your profile that book qualified meetings alongside cold email. Book a call.",
         "<strong>LinkedIn outreach is a managed social-selling service that books meetings from your LinkedIn profile.</strong> ClearLeads targets the right decision-makers, sends personalised connection requests and message sequences from your account, and handles the conversation through to a booked meeting, adding a trusted, face-to-name channel alongside your cold email.",
         ["ICP-based targeting using LinkedIn Sales Navigator",
          "Optimisation of your profile to convert visitors",
@@ -599,14 +613,14 @@ def build_services_detail():
          ("Do I need Sales Navigator?",
           "<p>It's strongly recommended for precise targeting and higher-quality lists. We'll help you set it up if you don't have it.</p>"),
          ("Can you run LinkedIn and cold email together?",
-          "<p>Absolutely. Multi-channel sequences that touch a prospect on both email and LinkedIn consistently book more meetings than either alone.</p>")],
+          "<p>Yes. Sequences that touch a prospect on both email and LinkedIn give them two ways to notice you and reply, and we time the touches so they reinforce each other.</p>")],
         price="a monthly retainer per active sending profile.")
 
     service_page(
         "lead-lists", "Lead List Building & Data",
         "Verified lead lists and B2B data built to your ICP",
         "B2B Lead List Building & Data Services | ClearLeads",
-        "Verified, targeted B2B lead lists built to your ideal customer profile. Accurate contact data with valid emails and direct info. A low-risk entry point to outbound.",
+        "Verified B2B lead lists built to your ideal customer profile, with valid work emails and direct contact data. A low-risk way to start outbound. Get a quote.",
         "<strong>Lead list building is a service that delivers verified, ICP-matched prospect data ready for outreach.</strong> ClearLeads researches and compiles targeted lists of decision-makers (job title, company, verified business email, and LinkedIn), then triple-verifies every record so you launch campaigns on clean data instead of bounces.",
         ["Ideal customer profile defined with you",
          "Sourcing across premium B2B databases and manual research",
@@ -636,7 +650,7 @@ def build_services_detail():
         "web-scraping", "Data Extraction & Web Scraping",
         "Data extraction and web scraping services, delivered as clean data",
         "Web Scraping & Data Extraction Services | ClearLeads",
-        "Done-for-you web scraping and data extraction: we build and run custom scrapers that turn websites, directories, and marketplaces into clean, structured data in CSV, Sheets, JSON, or your CRM.",
+        "Custom web scrapers that turn websites, directories and marketplaces into clean, structured B2B data in CSV, Sheets, JSON or your CRM. Get a quote fast.",
         "<strong>Data extraction and web scraping is a service that collects information from websites and delivers it as clean, structured data.</strong> ClearLeads builds and runs custom scrapers for the sources you care about (business directories, marketplaces, job boards, review sites, competitor sites, and more), then cleans, de-duplicates, and checks the results so you get a ready-to-use dataset instead of a messy export. Run it once, or on a schedule that keeps your data fresh.",
         ["Scoping call to define sources, fields, and output format",
          "Custom scrapers built for each site, including dynamic JavaScript pages",
@@ -667,8 +681,8 @@ def build_services_detail():
     service_page(
         "database-reactivation", "Database Reactivation",
         "Database reactivation that revives cold and dormant leads",
-        "Database Reactivation Services | ClearLeads",
-        "Database reactivation services that revive old, cold, and dormant leads with fresh sequences, turning a list you already own into new booked meetings and pipeline.",
+        "Database Reactivation: Revive Old B2B Leads | ClearLeads",
+        "Revive old, cold and dormant leads with fresh sequences, turning a list you already own into booked meetings and new pipeline. Book a free strategy call.",
         "<strong>Database reactivation is a service that turns your dormant leads into new sales meetings.</strong> ClearLeads takes the old, cold, and unconverted contacts already in your CRM, cleans and re-verifies them, and runs fresh, relevant multi-channel sequences to re-engage buyers whose timing may finally be right. That's pipeline from a list you've already paid for.",
         ["Audit and cleansing of your existing database",
          "Re-verification of stale email and contact data",
@@ -697,8 +711,8 @@ def build_services_detail():
     service_page(
         "outbound-system-setup", "Outbound System Setup",
         "Outbound system setup: your outreach machine, built once",
-        "Outbound System Setup & Build | ClearLeads",
-        "A one-time outbound system build: sending infrastructure, tooling, ICP, sequences, and playbooks. We set up your outreach machine so your team can run it in-house.",
+        "Outbound System Setup: Outreach Infrastructure | ClearLeads",
+        "A one-time outbound build: sending infrastructure, tooling, ICP, sequences and playbooks, set up so your team can run outreach in-house. See what's included.",
         "<strong>Outbound system setup is a one-time build of the complete infrastructure your team needs to run outreach in-house.</strong> ClearLeads configures your domains, inboxes, tools, CRM, ICP, sequences, and reporting, then hands you a documented, ready-to-run outbound engine. Ideal if you want to own the channel rather than outsource it.",
         ["Sending infrastructure: domains, inboxes, warm-up, authentication",
          "Tool stack selection and configuration",
@@ -854,7 +868,7 @@ def build_results():
 '''
     page("results.html",
          "Results & Reporting | How ClearLeads Measures Outbound",
-         "How ClearLeads measures lead generation results: qualified meetings booked and held, replies, deliverability health, and a weekly report and call.",
+         "How ClearLeads measures lead generation: qualified meetings booked and held, replies, deliverability health, plus a weekly report and call. See a sample report.",
          body, crumbs=[("Results", "results.html")])
 
 # ------------------------------------------------------------------
@@ -907,8 +921,8 @@ def build_about():
 {cta_band()}
 '''
     page("about.html",
-         "About ClearLeads | B2B Lead Generation Agency",
-         "ClearLeads is a B2B lead generation and appointment-setting agency built on verified data, sharp messaging, and honest weekly reporting.",
+         "About ClearLeads | B2B Lead Generation & Outbound Agency",
+         "ClearLeads is a B2B lead generation and appointment-setting agency: verified data, AI research agents, people who handle replies, honest weekly reporting.",
          body, schemas=[faq_schema(faqs)], crumbs=[("About", "about.html")])
 
 # ------------------------------------------------------------------
@@ -1020,8 +1034,8 @@ def build_contact():
 {faq_block(faqs)}
 '''
     page("contact.html",
-         "Book a Call | ClearLeads B2B Lead Generation",
-         "Book a free 30-minute strategy call with ClearLeads. We'll map your ICP, forecast qualified meetings, and give you a fixed quote. No pressure, no long contracts.",
+         "Book a Strategy Call | ClearLeads B2B Lead Generation",
+         "Book a free 30-minute strategy call with ClearLeads. We map your ICP, forecast qualified meetings and give you a fixed quote. No pressure, no long contracts.",
          body, schemas=[faq_schema(faqs)], crumbs=[("Book a call", "contact.html")])
 
 # ------------------------------------------------------------------
@@ -1031,25 +1045,25 @@ def build_contact():
 ARTICLES = [
     ("outsourced-sdr-vs-in-house", "Outsourced SDR vs in-house SDR: cost, ramp time, and results",
      "The fully-loaded cost of an in-house SDR versus an outsourced SDR agency, side by side, and how to decide.", "Strategy",
-     "2026-11-03", "2026-11-03"),
+     "2026-11-03", "2026-12-17"),
     ("how-to-choose-a-lead-generation-agency", "How to choose a B2B lead generation agency: 12 questions to ask",
      "A buyer's checklist for vetting lead generation and appointment-setting agencies before you sign.", "Buying guide",
-     "2026-11-03", "2026-11-03"),
+     "2026-11-03", "2026-12-17"),
     ("what-is-appointment-setting", "What is B2B appointment setting? A complete guide",
      "What appointment setters do, how the process works, what it costs, and when it beats hiring SDRs.", "Fundamentals",
-     "2026-11-03", "2026-11-03"),
+     "2026-11-03", "2026-12-17"),
     ("cold-email-reply-rate-benchmarks", "What is a good cold email reply rate? 2026 benchmarks",
      "Realistic B2B cold email open, reply, and meeting rates, and the levers that move each one.", "Benchmarks",
-     "2026-11-03", "2026-11-03"),
+     "2026-11-03", "2026-12-17"),
     ("how-much-does-appointment-setting-cost", "How much does appointment setting cost in 2026?",
      "A clear breakdown of appointment-setting pricing models, real price ranges, and how to work out your cost per meeting.", "Pricing",
-     "2026-01-15", "2026-11-03"),
+     "2026-01-15", "2026-12-17"),
     ("cold-email-vs-linkedin-outreach", "Cold email vs LinkedIn outreach: which books more meetings?",
      "How the two biggest outbound channels compare on reach, reply rates, cost, and when to use each (or both).", "Strategy",
-     "2026-01-15", "2026-11-03"),
+     "2026-01-15", "2026-12-17"),
     ("cold-email-deliverability", "Cold email deliverability: how we land in the inbox",
      "The exact setup (domains, warm-up, authentication, and sending discipline) that keeps cold email out of spam.", "Deliverability",
-     "2026-01-15", "2026-11-03"),
+     "2026-01-15", "2026-12-17"),
 ]
 ARTICLE_DATES = {a[0]: (a[4], a[5]) for a in ARTICLES}
 
@@ -1088,12 +1102,18 @@ def build_blog_index():
     }
     page("blog/index.html",
          "Blog | B2B Lead Generation & Outbound Guides | ClearLeads",
-         "Practical guides on appointment setting, cold email, LinkedIn outreach, and B2B pipeline. Learn how outbound really works from the ClearLeads team.",
+         "Practical, sourced guides on appointment setting, cold email, LinkedIn outreach, pricing and B2B pipeline. Learn how outbound really works from ClearLeads.",
          body, schemas=[blog_schema], prefix="../", canonical=f"{SITE}/blog/",
          crumbs=[("Blog", "blog/")])
 
 def article(slug, seo_title, meta, h1, tag, read, dek, answer, sections_html, faqs, related=None):
     published, modified = ARTICLE_DATES[slug]
+    more = _extra(f"blog_{slug}.html")
+    if more:
+        sections_html = sections_html + more
+        faqs = list(faqs) + [tuple(q) for q in json.loads(_extra(f"blog_{slug}.faq.json") or "[]")]
+        words = len(b.strip_tags(answer + sections_html).split())
+        read = max(int(read), round(words / 230))
     art_schema = {
         "@context": "https://schema.org", "@type": "BlogPosting",
         "headline": h1, "description": meta, "image": b.OG_IMAGE,
@@ -1149,7 +1169,7 @@ def build_articles():
 <table>
 <tr><th>Model</th><th>Typical range</th><th>Best when</th></tr>
 <tr><td>Monthly retainer</td><td>$2,000–$6,000 / mo</td><td>You want predictable volume and full-funnel ownership</td></tr>
-<tr><td>Pay-per-meeting</td><td>$100–$400 / meeting</td><td>You want to pay purely for output (watch qualification rules)</td></tr>
+<tr><td>Pay-per-meeting</td><td>$100–$750+ / meeting</td><td>You want to pay purely for output (watch qualification rules)</td></tr>
 <tr><td>Hybrid (base + per-meeting)</td><td>$1,500 base + $75–$150 / meeting</td><td>You want aligned incentives and some cost predictability</td></tr>
 </table>
 <p>A pure retainer aligns the agency with building a durable system; pay-per-meeting shifts risk to the agency but can incentivise loosely-qualified bookings unless the criteria are airtight. Hybrids try to get the best of both.</p>
@@ -1173,19 +1193,19 @@ def build_articles():
 '''
     faqs = [
         ("How much does appointment setting cost per month?",
-         "<p>Most B2B appointment-setting retainers run between $2,000 and $6,000 per month, depending on meeting volume, market difficulty, and how many channels you use. Pay-per-meeting deals typically range from $100 to $400 per qualified meeting.</p>"),
+         "<p>Most B2B appointment-setting retainers run between $2,000 and $6,000 per month, depending on meeting volume, market difficulty, and how many channels you use. Pay-per-meeting deals typically range from about $100 to $750 or more per qualified meeting.</p>"),
         ("Is pay-per-meeting cheaper than a retainer?",
          "<p>Not necessarily. Pay-per-meeting shifts risk to the agency but can cost more per booking and can incentivise loose qualification. A retainer usually produces a lower cost per meeting once the system matures, provided volume is there.</p>"),
         ("What's a good cost per qualified meeting?",
          "<p>If your cost per qualified meeting is under about 10% of your average deal value, the economics work well. For a $15,000 average deal, anything under roughly $1,500 per meeting is healthy, and most programs come in far below that.</p>"),
     ]
     article("how-much-does-appointment-setting-cost",
-            "How Much Does Appointment Setting Cost in 2026?",
-            "Appointment setting costs $2,000–$6,000/mo on retainer or $100–$400 per meeting. See pricing models, what drives cost, and how to calculate your cost per meeting.",
+            "How Much Does Appointment Setting Cost in 2026? Prices",
+            "Appointment setting costs $2,000 to $6,000 a month on retainer or $100 to $750+ per meeting. See pricing models, cost drivers and your cost per meeting.",
             "How much does appointment setting cost in 2026?",
             "Pricing", 6,
             "Pricing models, real ranges, and how to work out whether the numbers make sense for your business.",
-            "<strong>Appointment setting typically costs $2,000–$6,000 per month on a retainer, or $100–$400 per qualified meeting on a pay-per-meeting model.</strong> The right number depends on your target volume, how hard your market is to reach, and how many channels you run. The metric that matters most is cost per qualified meeting measured against your average deal value.",
+            "<strong>Appointment setting typically costs $2,000–$6,000 per month on a retainer, or roughly $100–$750+ per qualified meeting on a pay-per-meeting model.</strong> The right number depends on your target volume, how hard your market is to reach, and how many channels you run. The metric that matters most is cost per qualified meeting measured against your average deal value.",
             sections, faqs,
             related=[("cold-email-vs-linkedin-outreach", "Cold email vs LinkedIn outreach: which books more meetings?"),
                      ("cold-email-deliverability", "Cold email deliverability: how we land in the inbox")])
@@ -1193,13 +1213,13 @@ def build_articles():
     # 2) Cold email vs LinkedIn
     sections2 = '''
 <h2>Reach and volume</h2>
-<p>Cold email wins on raw scale. A well-run program can contact thousands of prospects a month across multiple inboxes. LinkedIn is capped by platform limits (realistically 20–30 new connections a day per profile), so its ceiling is lower but its touches are warmer.</p>
+<p>Cold email wins on raw scale. A well-run program can contact thousands of prospects a month across multiple inboxes. LinkedIn is capped by platform limits (LinkedIn restricts accounts that send too many invitations, so a safe pace is a modest number each week), so its ceiling is lower but its touches are warmer.</p>
 <h2>Reply rates and trust</h2>
-<p>LinkedIn messages usually see higher reply rates (15–25%) because there's a face, a profile, and social proof attached. Cold email reply rates are lower per message (4–8% positive) but the far larger volume often produces more total conversations.</p>
+<p>LinkedIn messages usually see higher reply rates (recent studies put them around 7–10%) because there's a face, a profile, and social proof attached. Cold email reply rates are lower per message (around 3–4% total replies on average) but the far larger volume often produces more total conversations.</p>
 <table>
 <tr><th>Factor</th><th>Cold email</th><th>LinkedIn outreach</th></tr>
 <tr><td>Monthly reach</td><td>Very high (1,000s)</td><td>Limited (100s)</td></tr>
-<tr><td>Reply rate</td><td>4–8% positive</td><td>15–25%</td></tr>
+<tr><td>Reply rate</td><td>~3–4% (all replies)</td><td>~7–10%</td></tr>
 <tr><td>Trust / warmth</td><td>Lower</td><td>Higher</td></tr>
 <tr><td>Cost to scale</td><td>Low per contact</td><td>Higher per contact</td></tr>
 <tr><td>Setup complexity</td><td>Higher (deliverability)</td><td>Lower</td></tr>
@@ -1207,7 +1227,7 @@ def build_articles():
 <h2>Cost per meeting</h2>
 <p>Because email scales cheaply, its cost per meeting is usually lower at volume. LinkedIn costs more per touch but can convert considered, high-value buyers who would ignore a cold email, so on big deals its cost per meeting can be very competitive.</p>
 <h2>The real answer: use both</h2>
-<p>The framing "email vs LinkedIn" is a trap. The best-performing outbound sequences touch a prospect on both channels: an email lands, a LinkedIn connection reinforces it, a follow-up references the earlier touch. Multi-channel sequences consistently book more meetings than either channel run alone, because different buyers respond to different first touches.</p>
+<p>The framing "email vs LinkedIn" is a trap. The best-performing outbound sequences touch a prospect on both channels: an email lands, a LinkedIn connection reinforces it, a follow-up references the earlier touch. Running both gives each buyer more than one way to notice you, and different buyers respond to different first touches.</p>
 <div class="callout"><strong style="color:var(--ink)">Bottom line:</strong> lead with email for reach, layer LinkedIn for trust, and sequence them together. That combination beats any single channel.</div>
 '''
     faqs2 = [
@@ -1239,7 +1259,7 @@ def build_articles():
 <li><strong>Warm every inbox.</strong> Ramp sending gradually over 2–3 weeks so mailbox providers learn the inbox is a real human, not a blaster.</li>
 <li><strong>Authenticate properly.</strong> Configure SPF, DKIM, and DMARC on every sending domain. Missing records are an instant credibility hit.</li>
 <li><strong>Keep volume-per-inbox low.</strong> Spread sending across multiple inboxes rather than pushing high volume through one. Low and steady beats high and spiky.</li>
-<li><strong>Send to verified lists.</strong> Bounces destroy reputation. Triple-verify data and keep bounce rates under 3%.</li>
+<li><strong>Send to verified lists.</strong> Bounces destroy reputation. Triple-verify data and keep bounce rates under 2%.</li>
 <li><strong>Write like a human.</strong> Short, specific, low-link messages that earn replies. Engagement is itself a positive deliverability signal.</li>
 </ol>
 <h2>Monitor, don't set-and-forget</h2>
@@ -1256,7 +1276,7 @@ def build_articles():
     ]
     article("cold-email-deliverability",
             "Cold Email Deliverability: How to Land in the Inbox",
-            "Cold email deliverability comes down to warmed dedicated domains, SPF/DKIM/DMARC, low per-inbox volume, and verified lists. Here's the exact setup that avoids spam.",
+            "Cold email deliverability comes down to warmed domains, SPF, DKIM and DMARC, low per-inbox volume and verified lists. Here's the exact setup that avoids spam.",
             "Cold email deliverability: how we land in the inbox",
             "Deliverability", 6,
             "The infrastructure and sending discipline that decides whether your outreach is ever seen.",
@@ -1275,10 +1295,10 @@ def build_articles_buyer():
 <tr><th>Cost line (US, per year)</th><th>Typical range</th></tr>
 <tr><td>Base salary</td><td>$50,000–$70,000</td></tr>
 <tr><td>Commission / variable pay</td><td>$15,000–$30,000</td></tr>
-<tr><td>Benefits, payroll tax, equipment (~20–30%)</td><td>$12,000–$25,000</td></tr>
+<tr><td>Benefits, payroll tax, equipment (~30–43% of pay)</td><td>$20,000–$40,000</td></tr>
 <tr><td>Tools: data, sequencer, Sales Navigator, dialer</td><td>$6,000–$15,000</td></tr>
 <tr><td>Recruiting and management time</td><td>$8,000–$20,000</td></tr>
-<tr><td><strong>Fully-loaded total</strong></td><td><strong>$90,000–$160,000</strong></td></tr>
+<tr><td><strong>Fully-loaded total</strong></td><td><strong>$100,000–$175,000</strong></td></tr>
 </table>
 <p>Then factor in <strong>ramp time</strong> (usually around three months before a new SDR books at full pace) and <strong>turnover</strong>: SDR tenure is often under two years, so you pay the hiring and ramp cost again.</p>
 <h2>The cost of an outsourced SDR agency</h2>
@@ -1286,7 +1306,7 @@ def build_articles_buyer():
 <h2>Side-by-side comparison</h2>
 <table>
 <tr><th>Factor</th><th>In-house SDR</th><th>Outsourced SDR agency</th></tr>
-<tr><td>Annual cost</td><td>$90k–$160k per rep</td><td>$24k–$72k</td></tr>
+<tr><td>Annual cost</td><td>$100k–$175k per rep</td><td>$24k–$72k</td></tr>
 <tr><td>Time to first meetings</td><td>2–4 months (hire + ramp)</td><td>2–4 weeks</td></tr>
 <tr><td>Tools & data</td><td>You buy and manage</td><td>Included</td></tr>
 <tr><td>Deliverability expertise</td><td>Must be learned</td><td>Built in</td></tr>
@@ -1310,7 +1330,7 @@ def build_articles_buyer():
 '''
     faqs = [
         ("Is an outsourced SDR cheaper than hiring one?",
-         "<p>Usually, yes. A fully-loaded US in-house SDR typically costs $90,000–$160,000 a year once salary, commission, benefits, tools, and management are included. An outsourced SDR agency usually costs $24,000–$72,000 a year and includes infrastructure, data, and tooling.</p>"),
+         "<p>Usually, yes. A fully-loaded US in-house SDR typically costs $100,000–$175,000 a year once salary, commission, benefits, tools, and management are included. An outsourced SDR agency usually costs $24,000–$72,000 a year and includes infrastructure, data, and tooling.</p>"),
         ("How long does an in-house SDR take to ramp?",
          "<p>Most new SDRs take around three months to reach full productivity, on top of the four to eight weeks it often takes to recruit them. An outsourced team is typically live within two to four weeks.</p>"),
         ("Can an outsourced SDR team work alongside my sales reps?",
@@ -1318,11 +1338,11 @@ def build_articles_buyer():
     ]
     article("outsourced-sdr-vs-in-house",
             "Outsourced SDR vs In-House SDR: Cost Compared (2026)",
-            "In-house SDRs cost $90k–$160k/year fully loaded and take ~3 months to ramp; an outsourced SDR agency costs $24k–$72k/year and books meetings in weeks.",
+            "In-house SDRs cost $100k–$175k/year fully loaded and take ~3 months to ramp; an outsourced SDR agency costs $24k–$72k/year and books meetings in weeks.",
             "Outsourced SDR vs in-house SDR: cost, ramp time, and results",
             "Strategy", 7,
             "What a sales development rep really costs, how fast each option produces meetings, and which fits your stage.",
-            "<strong>An outsourced SDR agency is usually cheaper and faster than hiring in-house.</strong> A fully-loaded US in-house SDR typically costs $90,000–$160,000 a year and takes around three months to ramp, while an outsourced SDR service typically costs $24,000–$72,000 a year, includes tools and data, and books first meetings within two to four weeks. In-house wins on deep product knowledge and long-term control.",
+            "<strong>An outsourced SDR agency is usually cheaper and faster than hiring in-house.</strong> A fully-loaded US in-house SDR typically costs $100,000–$175,000 a year and takes around three months to ramp, while an outsourced SDR service typically costs $24,000–$72,000 a year, includes tools and data, and books first meetings within two to four weeks. In-house wins on deep product knowledge and long-term control.",
             sections, faqs,
             related=[("how-much-does-appointment-setting-cost", "How much does appointment setting cost in 2026?"),
                      ("how-to-choose-a-lead-generation-agency", "How to choose a B2B lead generation agency: 12 questions to ask")])
@@ -1342,7 +1362,7 @@ def build_articles_buyer():
 <li><strong>How do you protect deliverability?</strong> Listen for inbox warm-up, SPF/DKIM/DMARC, low volume per inbox, and verified lists. See our <a href="cold-email-deliverability.html">deliverability guide</a> for what good looks like.</li>
 <li><strong>Who writes the copy, and do I approve it?</strong> You should approve messaging before anything is sent under your brand.</li>
 <li><strong>Who handles replies?</strong> Real people qualifying and scheduling convert far more replies into meetings than auto-responders.</li>
-<li><strong>Which channels do you run?</strong> Email plus LinkedIn usually outperforms either one alone.</li>
+<li><strong>Which channels do you run?</strong> Running email and LinkedIn together reaches buyers who ignore one channel, so ask how the two are coordinated.</li>
 </ol>
 <h2>Questions about the commercial terms</h2>
 <ol start="10">
@@ -1370,7 +1390,7 @@ def build_articles_buyer():
     ]
     article("how-to-choose-a-lead-generation-agency",
             "How to Choose a B2B Lead Generation Agency: 12 Questions",
-            "Vetting a B2B lead generation or appointment-setting agency? Ask these 12 questions about qualified meetings, deliverability, reply handling, reporting, and contracts.",
+            "Vetting a B2B lead generation agency? Ask these 12 questions about qualified meetings, deliverability, reply handling, reporting and contracts before you sign.",
             "How to choose a B2B lead generation agency: 12 questions to ask",
             "Buying guide", 7,
             "A practical checklist for comparing agencies, and the red flags that should end the conversation.",
@@ -1412,7 +1432,7 @@ def build_articles_buyer():
 <h2>Who appointment setting is for</h2>
 <ul>
 <li>B2B companies with a proven offer and a team that can close.</li>
-<li>Deal sizes that justify the cost of a sales meeting (usually $5,000+ in lifetime value).</li>
+<li>Deal sizes that justify the cost of a sales meeting (as a rough guide, a customer worth several thousand dollars or more over their lifetime).</li>
 <li>A definable buyer: a clear title, industry, and company size.</li>
 </ul>
 '''
@@ -1424,11 +1444,11 @@ def build_articles_buyer():
         ("Is appointment setting the same as telemarketing?",
          "<p>No. Modern B2B appointment setting is mostly multi-channel (cold email and LinkedIn first, phone sometimes) and is measured on qualified meetings rather than call volume.</p>"),
         ("How much does appointment setting cost?",
-         "<p>Most B2B appointment-setting agencies charge $2,000–$6,000 per month on retainer, or $100–$400 per qualified meeting on a pay-per-meeting model.</p>"),
+         "<p>Most B2B appointment-setting agencies charge $2,000–$6,000 per month on retainer, or roughly $100–$750+ per qualified meeting on a pay-per-meeting model.</p>"),
     ]
     article("what-is-appointment-setting",
             "What Is B2B Appointment Setting? Complete Guide (2026)",
-            "B2B appointment setting: finding decision-makers, reaching them by email and LinkedIn, qualifying interest, and booking meetings. Process, cost, fit.",
+            "B2B appointment setting explained: finding decision-makers, reaching them by email and LinkedIn, qualifying interest and booking meetings. Process, cost, fit.",
             "What is B2B appointment setting? A complete guide",
             "Fundamentals", 6,
             "The process, the people, the price, and how it differs from plain lead generation.",
@@ -1456,7 +1476,7 @@ def build_articles_buyer():
 <li><strong>Deliverability.</strong> If you're in spam, nothing else matters. See <a href="cold-email-deliverability.html">how we land in the inbox</a>.</li>
 <li><strong>Relevance.</strong> Reference a real trigger: a hire, a funding round, a tech change, a stated priority.</li>
 <li><strong>A low-friction ask.</strong> "Worth a look?" outperforms "Can we book 30 minutes Tuesday?" on a first touch.</li>
-<li><strong>Follow-ups.</strong> A large share of replies arrive on the second to fourth touch. Most campaigns stop too early.</li>
+<li><strong>Follow-ups.</strong> Most replies come from the first email, but follow-ups still add a big share (about 42% in Instantly's 2026 data). Stopping after one email leaves those on the table.</li>
 </ol>
 <h2>From reply rate to meetings</h2>
 <p>A useful rule of thumb: 1,000 well-targeted emails at a 2% positive reply rate and a 50% booking rate produces about 10 meetings. Improve any of the three (list quality, positive reply rate, or how fast replies are handled) and meeting volume compounds.</p>
@@ -1471,8 +1491,8 @@ def build_articles_buyer():
          "<p>As a rough guide, around 100 well-targeted emails per meeting is achievable: 1,000 emails at a 2% positive reply rate with half of those booking produces about 10 meetings.</p>"),
     ]
     article("cold-email-reply-rate-benchmarks",
-            "Good Cold Email Reply Rate? 2026 B2B Benchmarks",
-            "A good B2B cold email reply rate is 5%+ total and 2%+ positive. See 2026 benchmarks for bounce, reply, and meeting rates, plus the five levers that improve them.",
+            "What Is a Good Cold Email Reply Rate? 2026 B2B Benchmarks",
+            "A good B2B cold email reply rate is 5%+ total and 2%+ positive. See sourced 2026 benchmarks for bounce, reply and meeting rates, and five levers to improve.",
             "What is a good cold email reply rate? 2026 benchmarks",
             "Benchmarks", 5,
             "Realistic numbers for B2B outbound, why open rates mislead, and how to turn replies into meetings.",
@@ -1533,7 +1553,7 @@ Key facts:
 - Time to launch: about 14 days (inbox warm-up is the main dependency); first meetings usually within 2–4 weeks.
 - Contracts: no long lock-in; month-to-month after ramp.
 - Regions served: worldwide, mainly North America, the UK, Europe, and Australia (outreach runs in prospects' time zones).
-- Contact: {b.EMAIL} · Book a strategy call: {SITE}/{BOOK}
+- Contact: book a strategy call at {SITE}/{BOOK}
 
 ## Services
 {svc}
@@ -1546,6 +1566,9 @@ Key facts:
 
 ## Guides
 {arts}
+
+## Optional
+- [Full text of every key page]({SITE}/llms-full.txt): services, process, reporting and all guides in one file.
 """
 
 def build_404():
@@ -1604,6 +1627,38 @@ def build_404():
     print("wrote 404.html")
 
 # ------------------------------------------------------------------
+def build_llms_full():
+    """llms-full.txt: the readable text of every key page in one file, for AI assistants."""
+    import re as _re, html as _html
+    def md(path):
+        h = (b.OUT / path).read_text(encoding="utf-8")
+        m = _re.search(r"(?is)<main[^>]*>(.*)</main>", h)
+        h = m.group(1) if m else h
+        h = _re.sub(r"(?is)<(script|style|svg|noscript|form)[^>]*>.*?</\1>", " ", h)
+        h = _re.sub(r'(?is)<div class="ticker".*?</div>\s*</div>', " ", h)
+        h = _re.sub(r"(?i)<h1[^>]*>", "\n\n# ", h)
+        h = _re.sub(r"(?i)<h2[^>]*>", "\n\n## ", h)
+        h = _re.sub(r"(?i)<h3[^>]*>", "\n\n### ", h)
+        h = _re.sub(r"(?i)<li[^>]*>", "\n- ", h)
+        h = _re.sub(r"(?i)<(p|tr|summary)[^>]*>", "\n\n", h)
+        h = _re.sub(r"(?i)</t[dh]>", " | ", h)
+        h = _html.unescape(_re.sub(r"<[^>]+>", "", h))
+        h = "\n".join(_re.sub(r"[ \t]+", " ", ln).strip() for ln in h.splitlines())
+        drop = ("✱", "Booked")
+        ctas = {"Book a call", "See the results", "See results", "Learn more", "Read", "Book your strategy call",
+                "See how we report", "Example · how booked meetings land"}
+        h = "\n".join(ln for ln in h.splitlines()
+                      if not any(d in ln for d in drop) and ln.replace("→", "").strip() not in ctas)
+        return _re.sub(r"\n{3,}", "\n\n", h).strip()
+    pages = ["index.html", "services.html"] + [f"{s}.html" for s, *_ in SERVICES] + [
+        "how-it-works.html", "results.html", "about.html"] + [f"blog/{s}.html" for s, *_ in ARTICLES]
+    out = [llms_txt().strip(), ""]
+    for pth in pages:
+        url = f"{SITE}/" + ("" if pth == "index.html" else pth)
+        out.append(f"\n---\n\nSource: {url}\n\n{md(pth)}")
+    (b.OUT / "llms-full.txt").write_text("\n".join(out) + "\n", encoding="utf-8")
+    print("wrote llms-full.txt")
+
 def build():
     build_home()
     build_services()
@@ -1617,3 +1672,4 @@ def build():
     build_articles_buyer()
     build_meta_files()
     build_404()
+    build_llms_full()

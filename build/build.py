@@ -5,7 +5,7 @@ import os, json, html, pathlib
 
 SITE = "https://clearleads.co"
 NAME = "ClearLeads"
-CSS_VER = "15"   # bump to bust the stylesheet cache on deploy
+CSS_VER = "16"   # bump to bust the stylesheet cache on deploy
 OUT = pathlib.Path(__file__).resolve().parents[1]
 BOOK = "contact.html"      # book-a-call conversion page
 
@@ -165,13 +165,13 @@ SAME_AS = []
 ORG_SCHEMA = {
     "@context":"https://schema.org","@type":"Organization","@id":f"{SITE}/#org",
     "name":NAME,"url":f"{SITE}/","logo":f"{SITE}/assets/logo.png","image":OG_IMAGE,
-    "email":EMAIL,"slogan":"Qualified B2B sales meetings, booked on your calendar.",
+    "slogan":"Qualified B2B sales meetings, booked on your calendar.",
     "description":"ClearLeads is an agentic lead generation and data services company. We book qualified sales meetings and deliver clean data for B2B companies through done-for-you cold email and LinkedIn outreach, AI agentic SDRs, verified lead lists, custom data extraction and web scraping, and database reactivation.",
     "areaServed":"Worldwide",
     "knowsAbout":["Agentic lead generation","B2B data services","B2B lead generation","Appointment setting","Outsourced SDR","AI SDR","Agentic AI for sales","Cold email outreach",
                   "Email deliverability","LinkedIn outreach","Sales prospecting","Lead list building",
                   "Data extraction","Web scraping","Database reactivation","Outbound sales"],
-    "contactPoint":{"@type":"ContactPoint","contactType":"sales","email":EMAIL,
+    "contactPoint":{"@type":"ContactPoint","contactType":"sales",
                     "url":f"{SITE}/{BOOK}","availableLanguage":"English"},
     **({"sameAs":SAME_AS} if SAME_AS else {}),
 }

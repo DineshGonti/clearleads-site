@@ -1,0 +1,102 @@
+{
+ "appointment-setting": {
+  "answer": "<strong>Appointment setting from ClearLeads is a done-for-you service that books qualified B2B sales meetings straight onto your calendar.</strong> It suits B2B companies with a proven offer and a team that can close but has no time to prospect. AI agents research decision-makers and write outreach across email and LinkedIn, while our people handle every reply and book the meeting. Most programs go live in about 14 days and run $2k to $6k a month.",
+  "extra_html": "<h2>What does a typical first month look like?</h2><p>The first two weeks are kickoff and build. We agree your ICP, your offer and what a qualified meeting means for you, then warm dedicated inboxes, build the verified prospect list and write the copy while you approve the messaging. Nothing is sent until you have signed off on who we target and what we say.</p><p>Outreach goes live at around day 14. First meetings usually land within two to four weeks of kickoff, and from then on you get a written report and a call every Monday covering prospects contacted, replies, meetings booked and held, and what we are testing next.</p><h2>What do you need from us to start?</h2><ul><li>An intro call to define your ideal customer profile and offer</li><li>Access to, or details for, your calendar and CRM</li><li>A quick approval of the messaging before anything is sent</li><li>A rep or founder available to take the meetings we book</li></ul><p>After that your involvement is light. We handle prospecting, sending and replies day to day, and you take the calls. There is no long lock-in: engagements run month-to-month after the initial ramp.</p>",
+  "faqs_add": [
+   [
+    "How long is the contract for appointment setting?",
+    "<p>There is no long lock-in. After the initial ramp period, appointment setting runs month-to-month, so you stay because the meetings are worth taking, not because a contract says so.</p>"
+   ],
+   [
+    "Who will be working on my account?",
+    "<p>A dedicated strategist plus reply-handling specialists, supported by AI agents that research prospects and draft outreach. You will know your team and speak with them on the weekly call.</p>"
+   ]
+  ]
+ },
+ "ai-sdr": {
+  "answer": "<strong>An AI agentic SDR from ClearLeads is a team of AI agents that does the prospecting work of a sales development rep, managed by our strategists.</strong> It suits B2B teams that need to reach more accounts than human reps can personalise for. The agents research each prospect, write email and LinkedIn messages and follow up around the clock, while our people review every campaign and handle each qualified conversation before a meeting is booked.",
+  "extra_html": "<h2>How is an AI agentic SDR different from hiring an SDR?</h2><p>A fully loaded in-house SDR often costs $90k to $160k a year and takes about three months to ramp, and SDR tenure is often under two years, so you can end up paying the hiring and ramp cost again. The AI agentic SDR is typically live in about 14 days and keeps working evenings and weekends.</p><p>You also skip the management load. There is no hiring, training or one-to-one coaching. Our strategists set the targeting and approve the messaging, and you review the numbers on a weekly call. If the AI agents need new instructions, our team updates them, not yours. Engagements run month-to-month after the initial ramp.</p><h2>Where do people step in?</h2><ul><li><strong>Before launch:</strong> a strategist defines your ICP and the qualification criteria with you.</li><li><strong>Messaging:</strong> every campaign is reviewed by our team against your brand voice before it sends.</li><li><strong>Conversations:</strong> any reply that shows real interest is handed to a person, who qualifies it and books the meeting.</li><li><strong>Each week:</strong> your strategist reports on replies, meetings and deliverability, and decides what to test next.</li></ul>",
+  "faqs_add": [
+   [
+    "How fast can an AI SDR go live?",
+    "<p>Usually in about 14 days. Inbox warm-up is the main dependency, so targeting, research and copy are prepared in parallel during that window. First meetings typically arrive within two to four weeks.</p>"
+   ]
+  ]
+ },
+ "cold-email": {
+  "answer": "<strong>Done-for-you cold email from ClearLeads is a managed service that covers everything from sending infrastructure to booked meetings.</strong> It suits SaaS and B2B companies that want a predictable outbound channel without managing tools or deliverability. We set up and warm dedicated domains, AI agents help research prospects and draft copy, and our people test the messaging and handle every reply. Campaigns are typically live in about 14 days.",
+  "extra_html": "<h2>What do you need from us to start cold email?</h2><p>Very little. We need an intro call to agree your ideal customer profile and offer, details for your calendar and CRM, and your approval of the messaging before the first send. We register the sending domains ourselves, so your main domain is never touched.</p><p>Inbox warm-up is the main dependency and cannot be rushed without hurting deliverability. While the inboxes warm, we build the verified list and write the copy, which is why most campaigns are live in about 14 days. First meetings usually follow within two to four weeks of kickoff.</p><h2>How will we know if it is working?</h2><p>Every Monday you get a short written report and a call with your strategist. It covers prospects contacted, total and positive replies with real examples, meetings booked and held, and deliverability health.</p><p>We report replies, not opens, because privacy features make open rates unreliable. If inbox placement or bounce signals dip, we pull volume back straight away and tell you what changed. Every booked meeting is listed in the report with context notes, so your rep walks in prepared.</p>",
+  "faqs_add": [
+   [
+    "Do we have to sign a long contract?",
+    "<p>No. There is no long lock-in. After the initial ramp, cold email runs month-to-month, with weekly reporting so you can judge the channel on real numbers.</p>"
+   ]
+  ]
+ },
+ "linkedin-outreach": {
+  "answer": "<strong>LinkedIn outreach from ClearLeads is a managed social-selling service that books B2B meetings from your own LinkedIn profile.</strong> It suits teams whose buyers are active on LinkedIn and who want a warmer channel alongside cold email. AI agents help research decision-makers and personalise messages, we send connection requests and sequences within safe daily limits, and our people handle every reply through to a booked meeting on your calendar.",
+  "extra_html": "<h2>What do you need from us to start LinkedIn outreach?</h2><ul><li>An intro call to agree your ideal customer profile, offer and what counts as a qualified meeting</li><li>The LinkedIn profile we will send from, ideally a founder or senior rep</li><li>A Sales Navigator seat, or help from us to set one up</li><li>Details for your calendar and CRM, and approval of the messaging</li></ul><p>We optimise the profile first so prospects who click through see a clear reason to reply. Sending starts slowly and ramps up gradually, well within LinkedIn's activity limits.</p><h2>How does LinkedIn fit with cold email?</h2><p>Email gives you reach and volume. LinkedIn adds a face to the name and a second touch with the same buyer, which builds trust in considered B2B sales.</p><p>When we run both, each prospect sees one coordinated sequence rather than two unrelated campaigns. Replies from either channel go to the same people on our team, and the weekly report shows results by channel so you can see where meetings come from. If one channel is clearly winning, we shift effort towards it.</p>",
+  "faqs_add": [
+   [
+    "How long until LinkedIn outreach is live?",
+    "<p>Most programs are live in about 14 days, including targeting, profile optimisation and messaging approval. Sending then ramps up gradually to keep your account safe.</p>"
+   ],
+   [
+    "How do you report on LinkedIn results?",
+    "<p>You get a written report and a call every week covering prospects contacted by channel, replies with examples, and meetings booked and held, plus what we plan to test next.</p>"
+   ]
+  ]
+ },
+ "lead-lists": {
+  "answer": "<strong>Lead list building from ClearLeads delivers verified B2B prospect data built to your ideal customer profile and ready for outreach.</strong> It suits teams that can run their own campaigns but need reliable data, or want to test outbound before committing to a full program. We source decision-makers from B2B databases and manual research, verify every email, and deliver the list as a CSV, Google Sheet or a sync to your CRM.",
+  "extra_html": "<h2>What do you need from us to build a list?</h2><p>A short call to agree who you sell to: industries, company size, seniority, job titles and locations. We also agree the fields you need and the format you want the data in, whether that is CSV, Google Sheets or a CRM sync.</p><p>If you already have customers, an export of a few good ones helps us match the profile. If you plan to run outreach yourself, tell us the tools you use so the file imports cleanly. We agree all of this before research starts, so the list you receive matches the brief.</p><h2>When should you choose a list instead of a managed campaign?</h2><ul><li><strong>Choose a list</strong> if your team already sends outreach and the problem is bad data, bounces or slow research.</li><li><strong>Choose a list</strong> if you are entering a new segment and want to size it before you commit.</li><li><strong>Choose a managed campaign</strong> if nobody on your team has time to write, send and handle replies.</li></ul><p>Many clients start with a list and later have us run the outreach on it.</p>",
+  "faqs_add": [
+   [
+    "How is the price for a lead list set?",
+    "<p>Lists are priced per list or per verified record, quoted to your criteria. Narrow, hard-to-find segments take more research than broad ones, so we quote after agreeing the targeting with you.</p>"
+   ],
+   [
+    "Can you build a list from sources that are not in B2B databases?",
+    "<p>Yes. For niche markets we can collect data straight from directories, marketplaces or association pages through our <a href='web-scraping.html'>data extraction and web scraping service</a>.</p>"
+   ]
+  ]
+ },
+ "web-scraping": {
+  "answer": "<strong>Data extraction and web scraping from ClearLeads is a done-for-you service that turns public websites into clean, structured data.</strong> It suits teams that need data no off-the-shelf B2B database holds, such as niche directories, marketplaces, job boards or competitor pricing. We build and run custom scrapers for your sources, then clean, de-duplicate and check every record, delivering it as CSV, Google Sheets, JSON or a CRM sync, once or on a schedule.",
+  "extra_html": "<h2>What do you need from us to start a scraping project?</h2><ul><li>The websites or types of sources you want data from</li><li>The fields you need from each record, for example name, price, address or listing date</li><li>How you want it delivered: CSV, Google Sheets, JSON, API or your CRM</li><li>Whether it is a one-off extraction or a scheduled run, and how often</li></ul><p>We confirm all of this on a scoping call and review each source and its terms before any scraper is built. We only collect public data and never bypass logins or paywalls.</p><h2>What do you get on each delivery?</h2><p>A ready-to-use dataset rather than a raw export. Duplicates are removed, formats such as phone numbers and addresses are normalised, and every run is quality-checked before it reaches you.</p><p>On scheduled runs, we flag what changed since the last delivery, so you can see new listings, removed records or price moves without comparing files by hand. If you need contact details, records can be enriched with verified emails, LinkedIn URLs and firmographics. Raw data is never handed over unchecked.</p>",
+  "faqs_add": [
+   [
+    "How is web scraping priced?",
+    "<p>One-off extractions are a per-project fee. Scheduled runs are a monthly fee. Both are quoted to your sources and volume after the scoping call.</p>"
+   ]
+  ]
+ },
+ "database-reactivation": {
+  "answer": "<strong>Database reactivation from ClearLeads turns old, cold and dormant leads already in your CRM into new sales meetings.</strong> It suits B2B companies with thousands of untouched contacts, or whose offer, pricing or ICP has changed since those leads came in. We clean and re-verify the data, segment it by past intent and recency, run fresh email and LinkedIn sequences, and our people handle every reply. Campaigns can launch within days.",
+  "extra_html": "<h2>What do you need from us to start reactivation?</h2><ul><li>An export of the contacts you want to re-engage, or access to the relevant part of your CRM</li><li>Any history you have: lead source, last activity, deal stage or reason lost</li><li>What has changed since: a new capability, a new price or a relevant result</li><li>Details for your calendar, and approval of the messaging before it sends</li></ul><p>Because there is no list-building lag, we can move from export to live campaign within days. Meetings typically start to arrive in the first two to three weeks.</p><h2>What happens to the contacts who do not reply?</h2><p>You get the database back in better shape than it left. Dead and invalid records are removed, stale details are updated where possible, and every contact is re-scored so your team can see who is reachable and who showed interest.</p><p>Anyone who opts out is marked and never contacted again. The weekly report shows replies and meetings by segment, so you know which parts of the database are worth working next. Contacts who replied but are not ready yet are flagged with notes, so your team can follow up at the right time.</p>",
+  "faqs_add": [
+   [
+    "How is database reactivation priced?",
+    "<p>Either a fixed project fee based on the size of your database, or a monthly retainer if you want ongoing reactivation. We quote after seeing the export.</p>"
+   ],
+   [
+    "Do you contact people who have already unsubscribed?",
+    "<p>No. Opt-outs and unsubscribes from your CRM are excluded before any sequence runs, and anyone who opts out during the campaign is never contacted again.</p>"
+   ]
+  ]
+ },
+ "outbound-system-setup": {
+  "answer": "<strong>Outbound system setup from ClearLeads is a one-time build of everything your team needs to run outreach in-house.</strong> It suits companies that want to own the outbound channel, often with SDRs already hired or on the way. We configure your domains, inboxes, tools, CRM, ICP, email and LinkedIn sequences and reporting, then hand over playbooks and a live training session. The build takes about two to three weeks, with no ongoing fees.",
+  "extra_html": "<h2>What does the two to three week build look like?</h2><h3>Week 1: strategy and infrastructure</h3><p>We agree your ideal customer profile, target-account framework and what a qualified meeting means. We register sending domains, create inboxes, set up SPF, DKIM and DMARC, and start warm-up, which drives most of the timeline.</p><h3>Week 2: tools, CRM and sequences</h3><p>We select and configure the tool stack, set up pipeline stages and reporting dashboards in your CRM, and write the email and LinkedIn sequence templates.</p><h3>Week 3: handover</h3><p>You get written playbooks and a live training session for the people who will run the system. Once warm-up is complete, your team can send from day one.</p><h2>What do you need from us to start?</h2><ul><li>An intro call to agree ICP, offer and goals</li><li>Admin access, or a person who can grant it, for your CRM and domain registrar</li><li>The names of the people who will run outbound after handover</li></ul><p>If you later want help running it, many setup clients bring us back for a managed program or a periodic review, with no obligation either way.</p>",
+  "faqs_add": [
+   [
+    "How is outbound system setup priced?",
+    "<p>It is a one-time project fee, scoped on the call to the channels, tools and number of inboxes you need. There is no ongoing retainer after handover.</p>"
+   ],
+   [
+    "Do we own everything you set up?",
+    "<p>Yes. The build is designed to be handed to your team to run in-house, with documentation and training, so you own the channel long term.</p>"
+   ]
+  ]
+ }
+}

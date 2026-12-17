@@ -1,0 +1,2759 @@
+# ClearLeads
+
+> ClearLeads (https://clearleads.co) is an agentic lead generation and data services company for B2B teams. We combine AI agents with human strategists to book qualified sales meetings directly onto B2B companies' calendars and to deliver clean business data, using done-for-you cold email and LinkedIn outreach, AI SDRs, verified lead lists, custom data extraction and web scraping, and database reactivation. Clients are typically live within about 14 days and work month-to-month after an initial ramp.
+
+Key facts:
+- What we do: outsourced SDR / appointment setting: prospect list building, multi-channel outreach (cold email + LinkedIn), human reply handling, qualification, and meeting booking with CRM sync and weekly reporting.
+- AI agentic SDR: AI agents research prospects, write personalised email and LinkedIn outreach, and follow up 24/7; ClearLeads strategists review campaigns and handle qualified conversations before meetings are booked.
+- Data extraction & web scraping: custom scrapers that collect public website data (directories, marketplaces, job boards, competitor sites) and deliver it cleaned and de-duplicated as CSV, Google Sheets, JSON, or CRM sync, one-off or on a schedule.
+- Who it's for: B2B SaaS, agencies, consultancies, professional services, recruiting, fintech, and other B2B companies with a defined ideal customer profile.
+- Pricing: managed appointment-setting programs typically run $2,000–$6,000 per month on retainer; lead lists and one-time outbound system builds are quoted separately.
+- Time to launch: about 14 days (inbox warm-up is the main dependency); first meetings usually within 2–4 weeks.
+- Contracts: no long lock-in; month-to-month after ramp.
+- Regions served: worldwide, mainly North America, the UK, Europe, and Australia (outreach runs in prospects' time zones).
+- Contact: book a strategy call at https://clearleads.co/contact.html
+
+## Services
+- [Appointment Setting](https://clearleads.co/appointment-setting.html): Qualified sales meetings booked straight to your calendar.
+- [AI Agentic SDR](https://clearleads.co/ai-sdr.html): AI agents that research, personalise, and follow up 24/7, with human oversight.
+- [Done-For-You Cold Email](https://clearleads.co/cold-email.html): Inbox setup, deliverability, copy, sending & reply handling.
+- [LinkedIn Outreach](https://clearleads.co/linkedin-outreach.html): Targeted social selling that complements your email channel.
+- [Lead List Building & Data](https://clearleads.co/lead-lists.html): Verified, targeted prospect lists built to your ICP.
+- [Data Extraction & Web Scraping](https://clearleads.co/web-scraping.html): Custom scrapers that turn websites into clean, structured data.
+- [Database Reactivation](https://clearleads.co/database-reactivation.html): Revive old and cold leads with fresh, relevant sequences.
+- [Outbound System Setup](https://clearleads.co/outbound-system-setup.html): A one-time build of your entire outreach machine.
+
+## Company
+- [How it works](https://clearleads.co/how-it-works.html): The four-stage process: discovery & ICP, infrastructure build, launch & booking, weekly optimisation.
+- [Results](https://clearleads.co/results.html): How results are measured and reported each week.
+- [About](https://clearleads.co/about.html): Who we are and how we work.
+- [Book a call](https://clearleads.co/contact.html): Free 30-minute strategy call with a meeting forecast and fixed quote.
+
+## Guides
+- [Outsourced SDR vs in-house SDR: cost, ramp time, and results](https://clearleads.co/blog/outsourced-sdr-vs-in-house.html): The fully-loaded cost of an in-house SDR versus an outsourced SDR agency, side by side, and how to decide.
+- [How to choose a B2B lead generation agency: 12 questions to ask](https://clearleads.co/blog/how-to-choose-a-lead-generation-agency.html): A buyer's checklist for vetting lead generation and appointment-setting agencies before you sign.
+- [What is B2B appointment setting? A complete guide](https://clearleads.co/blog/what-is-appointment-setting.html): What appointment setters do, how the process works, what it costs, and when it beats hiring SDRs.
+- [What is a good cold email reply rate? 2026 benchmarks](https://clearleads.co/blog/cold-email-reply-rate-benchmarks.html): Realistic B2B cold email open, reply, and meeting rates, and the levers that move each one.
+- [How much does appointment setting cost in 2026?](https://clearleads.co/blog/how-much-does-appointment-setting-cost.html): A clear breakdown of appointment-setting pricing models, real price ranges, and how to work out your cost per meeting.
+- [Cold email vs LinkedIn outreach: which books more meetings?](https://clearleads.co/blog/cold-email-vs-linkedin-outreach.html): How the two biggest outbound channels compare on reach, reply rates, cost, and when to use each (or both).
+- [Cold email deliverability: how we land in the inbox](https://clearleads.co/blog/cold-email-deliverability.html): The exact setup (domains, warm-up, authentication, and sending discipline) that keeps cold email out of spam.
+
+## Optional
+- [Full text of every key page](https://clearleads.co/llms-full.txt): services, process, reporting and all guides in one file.
+
+
+---
+
+Source: https://clearleads.co/
+
+Agentic Lead Generation & Data Services
+
+# Book more qualified sales meetings without hiring an SDR team
+
+One outbound system: clean data, AI agents that research and write, and people who handle every reply. ClearLeads finds your buyers, reaches them on email and LinkedIn, and puts qualified meetings on your calendar. You show up and close.
+
+Live in ~14 days No long lock-in No-shows replaced free
+
+What we do
+
+## Qualified meetings and clean data, delivered for you
+
+ClearLeads is an agentic lead generation and data services company for B2B teams. We combine AI agents with human strategists to build targeted prospect lists, extract and clean data from any website, run cold email and LinkedIn outreach from your brand, handle every reply, and schedule interested decision-makers directly onto your calendar, so your team can focus entirely on closing revenue.
+
+~14 daysFrom kickoff to live outreachEvery replyRead and handled by our teamWeeklyNumbers call and written reportNo lock-inMonth-to-month after the ramp
+
+Find your fit
+
+## What do you need right now?
+
+Pick a goal and see the service built for it. Book more sales meetings Scale outreach with AI Get a clean lead list Pull data from websites Revive old leads Recommended service
+
+### Appointment Setting
+
+We find decision-makers that match your ICP, run email and LinkedIn outreach, handle every reply and put qualified meetings on your calendar.Explore Appointment Setting Live in~14 daysChannelsEmail + LinkedInNo-showsReplaced free Recommended service
+
+### AI Agentic SDR
+
+AI agents research each prospect, write personalised messages and follow up around the clock, with our team reviewing campaigns and handling real conversations.Explore AI Agentic SDR Works24/7PersonalisedPer prospectOversightHuman-reviewed Recommended service
+
+### Lead List Building & Data
+
+Verified, targeted prospect lists built to your ICP, with the fields your team needs, ready to load into your CRM or sequencer.Explore Lead List Building & Data Built toYour ICPEmailsVerifiedFormatCRM-ready Recommended service
+
+### Data Extraction & Web Scraping
+
+Custom scrapers that turn public websites into clean, structured data, delivered once or on a schedule.Explore Data Extraction & Web Scraping OutputClean, structuredDeliveryOne-off or scheduledSourcesPublic websites Recommended service
+
+### Database Reactivation
+
+Fresh, relevant sequences that turn the cold and forgotten contacts already in your CRM back into conversations.Explore Database Reactivation Starts fromYour CRMNew dataNot neededGoalWarm replies
+
+Services
+
+## Everything you need to fill the pipeline
+
+Start with appointment setting, or plug in individual services to strengthen the outbound system you already run.
+
+01 /
+Flagship
+
+### Appointment Setting
+
+Qualified sales meetings booked straight to your calendar.
+02 /
+New
+
+### AI Agentic SDR
+
+AI agents that research, personalise, and follow up 24/7, with human oversight.
+03 /
+
+### Done-For-You Cold Email
+
+Inbox setup, deliverability, copy, sending & reply handling.
+04 /
+
+### LinkedIn Outreach
+
+Targeted social selling that complements your email channel.
+05 /
+
+### Lead List Building & Data
+
+Verified, targeted prospect lists built to your ICP.
+06 /
+New
+
+### Data Extraction & Web Scraping
+
+Custom scrapers that turn websites into clean, structured data.
+07 /
+
+### Database Reactivation
+
+Revive old and cold leads with fresh, relevant sequences.
+08 /
+
+### Outbound System Setup
+
+A one-time build of your entire outreach machine.
+30-min call
+
+### Not sure where to start?
+
+Tell us your goal on a 30-minute call. We'll recommend the right mix of services and give you a realistic forecast.
+
+How it works
+
+## From zero to booked meetings in four steps
+
+A transparent, done-for-you system. You approve the strategy; we run the machine and fill your calendar.
+01 /
+
+### Map your ICP & offer
+
+We define your ideal customer profile, sharpen your positioning, and build a targeted prospect list of decision-makers who fit.02 /
+
+### Build the outbound engine
+
+We set up dedicated sending infrastructure, warm inboxes, write channel-specific copy, and configure LinkedIn, all engineered for the inbox, not the spam folder.03 /
+
+### Launch & book meetings
+
+Sequences go live across email and LinkedIn. We handle every reply, qualify interest, and book meetings straight onto your calendar.04 /
+
+### Optimise & scale
+
+We report weekly on real numbers, A/B test messaging and lists, and scale what converts so your pipeline keeps compounding.
+See the full process
+
+Reporting
+
+## We report the numbers that actually matter
+
+No vanity metrics. Every week you get the real sends, replies and meetings, plus what we're changing next. You see everything we see.
+
+Your weekly report includes
+Prospects contactedBy channel
+Replies and positive repliesWith examples
+Meetings booked and heldWith notes
+Inbox and deliverability healthChecked weekly
+Tests running and next stepsAgreed on the call
+
+Why ClearLeads
+
+## The outbound partner that acts like it's on your team
+
+Everything is built to book qualified meetings and prove it with numbers you can trust.
+
+### No long lock-in
+
+Month-to-month after an initial ramp. We earn the renewal with booked meetings, not contracts.
+
+### Transparent reporting
+
+A live dashboard and a weekly numbers call. You see every send, reply, and meeting. No black box.
+
+### Only qualified meetings
+
+We book prospects that match your ICP and show real intent. No-shows and junk leads don't count.
+
+### Live in ~14 days
+
+Infrastructure, copy, and lists ready in two weeks, not the two months an in-house build takes.
+
+Working together
+
+## Three ways to work with us
+
+Every engagement is scoped on a call. You get a fixed quote and a realistic forecast before anything starts.
+
+01 /Monthly
+
+### Managed outbound
+
+We run the whole engine: data, AI agents, email and LinkedIn outreach, reply handling and booking. Month-to-month after the initial ramp.
+Appointment setting
+02 /One-off or scheduled
+
+### Data project
+
+Verified lead lists built to your ICP, or custom scrapers that turn websites into clean, structured data. Delivered to your CRM or sheets.
+Lead lists & data
+03 /One-time build
+
+### System setup
+
+We build your outbound machine (domains, inboxes, warm-up, lists, sequences) and hand it over with docs and training.
+Outbound system setup
+
+Fit
+
+## Who we're a fit for, and who we're not
+
+Outbound works brilliantly for some businesses and poorly for others. We'd rather tell you up front.
+
+### A strong fit if
+- You sell to other businesses and can name your buyer: title, company size, industry.
+- You have a proven offer and someone who can run and close sales calls.
+- Your deal size makes a few extra qualified meetings a month worth real money.
+- You want pipeline or clean data without hiring and ramping an SDR team.
+
+### Probably not a fit if
+- You sell to consumers (B2C) rather than businesses.
+- You can't yet describe who your ideal customer is.
+- You want guaranteed results in week one, with no ramp or testing.
+- Your product is very low-ticket and sold without a sales conversation.
+
+FAQ
+
+## Frequently asked questions
+
+What does a B2B lead generation agency actually do?
+
+A B2B lead generation agency runs outbound prospecting on your behalf: building targeted lists, writing and sending cold email and LinkedIn messages, and booking qualified sales meetings directly onto your calendar. ClearLeads owns the full top-of-funnel so your closers spend their time selling, not prospecting.
+
+How is a “qualified meeting” defined?
+
+A qualified meeting is a scheduled call with a decision-maker who matches your ideal customer profile and has expressed genuine interest in your offer. We agree the qualification criteria with you up front, and no-shows within our control are replaced free.
+
+How quickly will I see booked meetings?
+
+Most clients are live within 14 days and see their first booked meetings inside the first 2–4 weeks, once inbox warm-up and sequencing hit full volume. Pipeline compounds from there as we optimise messaging and lists.
+
+Do I need long-term contracts?
+
+No. After an initial ramp period we operate month-to-month. We'd rather keep your business by booking meetings than by locking you into a contract.
+
+Do you offer data services as well as lead generation?
+
+Yes. Alongside outreach, we deliver data on its own: verified lead lists built to your ICP, and custom data extraction and web scraping that turns any public website into clean, structured data, delivered once or on a schedule.
+
+Do you use AI in your outreach?
+
+Yes. Our AI agentic SDR service uses AI agents to research prospects, personalise messages, and follow up around the clock, while our team reviews every campaign and handles the real conversations. You get AI scale with human judgment where it counts.
+
+Which industries do you work with?
+
+We focus on B2B companies with a defined ICP and a real sales motion: SaaS, agencies, professional services, recruiting, and B2B services. If you sell to other businesses and know who your buyer is, outbound can work for you.
+
+## Ready to fill your calendar with qualified meetings?
+
+Book a 30-minute strategy call. We'll map your ICP, show you the plan, and give you a realistic meeting forecast. No pressure, no long contracts.
+
+---
+
+Source: https://clearleads.co/services.html
+
+Home / Services
+
+Services
+
+# Agentic lead generation & data services
+
+AI-powered outbound and data services for B2B teams. Pick the flagship appointment-setting offer, add AI SDRs, lead lists, or custom data extraction, and assemble the exact system your pipeline needs.
+How it works
+
+ClearLeads offers outsourced sales development and appointment-setting services for B2B companies. Our services span appointment setting, done-for-you cold email, LinkedIn outreach, verified lead-list building, database reactivation, and one-time outbound system setup, delivered as a managed service and measured on qualified meetings booked.
+
+01 /
+Flagship
+
+### Appointment Setting
+
+Qualified sales meetings booked straight to your calendar.
+02 /
+New
+
+### AI Agentic SDR
+
+AI agents that research, personalise, and follow up 24/7, with human oversight.
+03 /
+
+### Done-For-You Cold Email
+
+Inbox setup, deliverability, copy, sending & reply handling.
+04 /
+
+### LinkedIn Outreach
+
+Targeted social selling that complements your email channel.
+05 /
+
+### Lead List Building & Data
+
+Verified, targeted prospect lists built to your ICP.
+06 /
+New
+
+### Data Extraction & Web Scraping
+
+Custom scrapers that turn websites into clean, structured data.
+07 /
+
+### Database Reactivation
+
+Revive old and cold leads with fresh, relevant sequences.
+08 /
+
+### Outbound System Setup
+
+A one-time build of your entire outreach machine.
+30-min call
+
+### Not sure where to start?
+
+Tell us your goal on a 30-minute call. We'll recommend the right mix of services and give you a realistic forecast.
+
+~14 daysFrom kickoff to live outreachEvery replyRead and handled by our teamWeeklyNumbers call and written reportNo lock-inMonth-to-month after the ramp
+
+Why ClearLeads
+
+## The outbound partner that acts like it's on your team
+
+Everything is built to book qualified meetings and prove it with numbers you can trust.
+
+### No long lock-in
+
+Month-to-month after an initial ramp. We earn the renewal with booked meetings, not contracts.
+
+### Transparent reporting
+
+A live dashboard and a weekly numbers call. You see every send, reply, and meeting. No black box.
+
+### Only qualified meetings
+
+We book prospects that match your ICP and show real intent. No-shows and junk leads don't count.
+
+### Live in ~14 days
+
+Infrastructure, copy, and lists ready in two weeks, not the two months an in-house build takes.
+
+FAQ
+
+## Frequently asked questions
+
+What's the difference between appointment setting and lead generation?
+
+Lead generation is the broad practice of finding and engaging potential buyers. Appointment setting is the outcome-focused end of it: qualifying those prospects and booking them as sales meetings. ClearLeads does both, but we're measured on meetings booked, not leads collected.
+
+Can I buy just one service, like lead lists?
+
+Yes. Lead list building and data is a popular standalone entry point. You can also add cold email, LinkedIn, or database reactivation individually, or combine them into a full outbound system.
+
+Do you replace or complement our in-house SDRs?
+
+Either. Many clients use us as their entire outbound engine; others use us to add capacity, test new segments, or cover channels their SDRs don't run. We integrate with your CRM and calendar either way. See Outsourced SDR vs in-house SDR for a cost comparison.
+
+## Ready to fill your calendar with qualified meetings?
+
+Book a 30-minute strategy call. We'll map your ICP, show you the plan, and give you a realistic meeting forecast. No pressure, no long contracts.
+
+---
+
+Source: https://clearleads.co/appointment-setting.html
+
+Home / Services / Appointment Setting
+
+Appointment Setting
+
+# Appointment setting services that book qualified B2B meetings
+
+Done-for-you appointment setting. We book qualified B2B sales meetings on your calendar through cold email and LinkedIn outreach. No-shows replaced free.
+
+Appointment setting from ClearLeads is a done-for-you service that books qualified B2B sales meetings straight onto your calendar. It suits B2B companies with a proven offer and a team that can close but has no time to prospect. AI agents research decision-makers and write outreach across email and LinkedIn, while our people handle every reply and book the meeting. Most programs go live in about 14 days and run $2k to $6k a month.
+
+What's included
+
+## Done for you, end to end
+
+- Ideal customer profile and target-account list built to spec
+- Multi-channel outreach across cold email and LinkedIn
+- Human reply handling: objections, questions, and scheduling
+- Meetings booked straight to your calendar with full context notes
+- No-show handling and automatic reschedules
+- CRM sync and weekly reporting on meetings booked
+
+Typical investment: a monthly retainer, typically $2k–$6k depending on volume and channels.
+Get a custom quote
+
+At a glance
+ChannelsEmail + LinkedInRepliesHandled by peopleNo-showsReplaced freeGo-live~14 days
+
+How it works
+
+## From zero to booked meetings in four steps
+
+A transparent, done-for-you system. You approve the strategy; we run the machine and fill your calendar.
+01 /
+
+### Map your ICP & offer
+
+We define your ideal customer profile, sharpen your positioning, and build a targeted prospect list of decision-makers who fit.02 /
+
+### Build the outbound engine
+
+We set up dedicated sending infrastructure, warm inboxes, write channel-specific copy, and configure LinkedIn, all engineered for the inbox, not the spam folder.03 /
+
+### Launch & book meetings
+
+Sequences go live across email and LinkedIn. We handle every reply, qualify interest, and book meetings straight onto your calendar.04 /
+
+### Optimise & scale
+
+We report weekly on real numbers, A/B test messaging and lists, and scale what converts so your pipeline keeps compounding.
+See the full process
+
+Who it's for
+
+## A great fit if…
+
+- You have a proven offer and a sales team that can close but no time to prospect.
+- Your average deal size justifies a per-meeting or retainer investment.
+- You sell to a definable B2B buyer with real budget authority.
+- You want to grow pipeline without the cost and ramp of hiring SDRs.
+
+## What does a typical first month look like?
+
+The first two weeks are kickoff and build. We agree your ICP, your offer and what a qualified meeting means for you, then warm dedicated inboxes, build the verified prospect list and write the copy while you approve the messaging. Nothing is sent until you have signed off on who we target and what we say.
+
+Outreach goes live at around day 14. First meetings usually land within two to four weeks of kickoff, and from then on you get a written report and a call every Monday covering prospects contacted, replies, meetings booked and held, and what we are testing next.
+
+## What do you need from us to start?
+- An intro call to define your ideal customer profile and offer
+- Access to, or details for, your calendar and CRM
+- A quick approval of the messaging before anything is sent
+- A rep or founder available to take the meetings we book
+
+After that your involvement is light. We handle prospecting, sending and replies day to day, and you take the calls. There is no long lock-in: engagements run month-to-month after the initial ramp.
+
+FAQ
+
+## Frequently asked questions
+
+How much does appointment setting cost?
+
+Most B2B appointment-setting engagements run on a monthly retainer between roughly $2,000 and $6,000, sometimes with a per-meeting or performance component. Pricing depends on target volume, market complexity, and how many channels you run. We give you a fixed quote and a realistic meeting forecast on your strategy call. See our full breakdown in How much does appointment setting cost?
+
+What counts as a qualified meeting?
+
+A meeting with a decision-maker who matches your agreed ICP and has expressed genuine interest in your offer. We set the criteria (title, company size, budget, timeline) with you before launch, so every booked meeting is one worth taking.
+
+What happens if a prospect no-shows?
+
+We track show-ups and follow up to reschedule. No-shows caused by factors within our control are replaced at no extra cost, so you only pay for meetings that count.
+
+Do the meetings appear on our own calendar?
+
+Yes. We book directly into your calendar (Calendly, Google, or Outlook) with full context notes on the prospect and the conversation, so your rep walks in prepared.
+
+Is it better to outsource appointment setting or hire SDRs?
+
+Outsourcing is usually faster and cheaper: a fully-loaded in-house SDR often costs $100k–$175k a year and takes about three months to ramp, while an agency is typically live in two to four weeks for a fraction of the cost. Read the full breakdown in Outsourced SDR vs in-house SDR.
+
+Can you integrate with our CRM?
+
+We sync activity and booked meetings to HubSpot, Salesforce, Pipedrive, and most major CRMs so your pipeline stays clean and attributable.
+
+How long is the contract for appointment setting?
+
+There is no long lock-in. After the initial ramp period, appointment setting runs month-to-month, so you stay because the meetings are worth taking, not because a contract says so.
+
+Who will be working on my account?
+
+A dedicated strategist plus reply-handling specialists, supported by AI agents that research prospects and draft outreach. You will know your team and speak with them on the weekly call.
+
+Related services
+
+## Build a complete outbound system
+
+### AI Agentic SDR
+
+AI agents that research, personalise, and follow up 24/7, with human oversight.
+Explore
+
+### Done-For-You Cold Email
+
+Inbox setup, deliverability, copy, sending & reply handling.
+Explore
+
+### LinkedIn Outreach
+
+Targeted social selling that complements your email channel.
+Explore
+
+## Ready to fill your calendar with qualified meetings?
+
+Book a 30-minute strategy call. We'll map your ICP, show you the plan, and give you a realistic meeting forecast. No pressure, no long contracts.
+
+---
+
+Source: https://clearleads.co/ai-sdr.html
+
+Home / Services / AI Agentic SDR
+
+AI Agentic SDR
+
+# AI SDR services: agentic AI that books meetings, with humans in the loop
+
+AI agentic SDR service: AI agents research prospects, personalise outreach, and follow up 24/7, while our team reviews campaigns and books the meetings.
+
+An AI agentic SDR from ClearLeads is a team of AI agents that does the prospecting work of a sales development rep, managed by our strategists. It suits B2B teams that need to reach more accounts than human reps can personalise for. The agents research each prospect, write email and LinkedIn messages and follow up around the clock, while our people review every campaign and handle each qualified conversation before a meeting is booked.
+
+What's included
+
+## Done for you, end to end
+
+- AI research agents that study each account and contact before writing
+- Personalised email and LinkedIn messages written per prospect, not per template
+- Always-on follow-ups and reply handling, answered in minutes, 24/7
+- Human strategists who approve messaging and handle qualified conversations
+- Deliverability guardrails: warmed domains, sending limits, and spam checks
+- Meetings booked to your calendar, with CRM sync and weekly reporting
+
+Typical investment: a monthly retainer scoped to the number of accounts and channels, quoted on the call.
+Get a custom quote
+
+At a glance
+Coverage24/7ResearchPer prospectMessagesPersonalisedHuman reviewEvery campaign
+
+How it works
+
+## From zero to booked meetings in four steps
+
+A transparent, done-for-you system. You approve the strategy; we run the machine and fill your calendar.
+01 /
+
+### Map your ICP & offer
+
+We define your ideal customer profile, sharpen your positioning, and build a targeted prospect list of decision-makers who fit.02 /
+
+### Build the outbound engine
+
+We set up dedicated sending infrastructure, warm inboxes, write channel-specific copy, and configure LinkedIn, all engineered for the inbox, not the spam folder.03 /
+
+### Launch & book meetings
+
+Sequences go live across email and LinkedIn. We handle every reply, qualify interest, and book meetings straight onto your calendar.04 /
+
+### Optimise & scale
+
+We report weekly on real numbers, A/B test messaging and lists, and scale what converts so your pipeline keeps compounding.
+See the full process
+
+Who it's for
+
+## A great fit if…
+
+- You want SDR-level output without hiring, training, and managing reps.
+- You need to reach far more accounts than a human team can personalise for.
+- Leads go cold because nobody replies fast enough, evenings and weekends included.
+- You've tried AI outreach tools and got generic, spammy results.
+
+## How is an AI agentic SDR different from hiring an SDR?
+
+A fully loaded in-house SDR often costs $90k to $160k a year and takes about three months to ramp, and SDR tenure is often under two years, so you can end up paying the hiring and ramp cost again. The AI agentic SDR is typically live in about 14 days and keeps working evenings and weekends.
+
+You also skip the management load. There is no hiring, training or one-to-one coaching. Our strategists set the targeting and approve the messaging, and you review the numbers on a weekly call. If the AI agents need new instructions, our team updates them, not yours. Engagements run month-to-month after the initial ramp.
+
+## Where do people step in?
+- Before launch: a strategist defines your ICP and the qualification criteria with you.
+- Messaging: every campaign is reviewed by our team against your brand voice before it sends.
+- Conversations: any reply that shows real interest is handed to a person, who qualifies it and books the meeting.
+- Each week: your strategist reports on replies, meetings and deliverability, and decides what to test next.
+
+FAQ
+
+## Frequently asked questions
+
+What is an AI SDR?
+
+An AI SDR (AI sales development representative) is software that does the prospecting work of a human SDR: researching prospects, writing outreach, sending follow-ups, and responding to replies. An agentic AI SDR goes further, planning and carrying out multi-step tasks on its own rather than just filling in templates.
+
+Will prospects know they're talking to AI?
+
+Messages are written to read naturally and are reviewed against your brand voice. Every qualified conversation is handed to a real person on our team before a meeting is booked, so prospects always deal with a human when it matters.
+
+Is an AI SDR better than a human SDR?
+
+AI is faster and more scalable: it researches thousands of prospects, personalises every message, and replies at any hour. Humans are better at judgment, nuance, and closing a conversation. That's why our service combines both: AI agents do the volume, our team handles the conversations that turn into meetings.
+
+Does AI outreach hurt email deliverability?
+
+Not when it's run with guardrails. We send from dedicated warmed domains, cap volume per inbox, check copy for spam signals, and monitor placement continuously. See our deliverability guide for the full setup.
+
+How is this different from your appointment-setting service?
+
+Appointment setting is our human-led, done-for-you program. The AI agentic SDR uses AI agents for research, writing, and follow-up, which lets you cover many more accounts at a lower cost per prospect. Many clients combine the two.
+
+How fast can an AI SDR go live?
+
+Usually in about 14 days. Inbox warm-up is the main dependency, so targeting, research and copy are prepared in parallel during that window. First meetings typically arrive within two to four weeks.
+
+Related services
+
+## Build a complete outbound system
+
+### Appointment Setting
+
+Qualified sales meetings booked straight to your calendar.
+Explore
+
+### Done-For-You Cold Email
+
+Inbox setup, deliverability, copy, sending & reply handling.
+Explore
+
+### LinkedIn Outreach
+
+Targeted social selling that complements your email channel.
+Explore
+
+## Ready to fill your calendar with qualified meetings?
+
+Book a 30-minute strategy call. We'll map your ICP, show you the plan, and give you a realistic meeting forecast. No pressure, no long contracts.
+
+---
+
+Source: https://clearleads.co/cold-email.html
+
+Home / Services / Done-For-You Cold Email
+
+Done-For-You Cold Email
+
+# Done-for-you cold email agency that lands in the inbox
+
+Done-for-you cold email agency: inbox setup, deliverability, copywriting, sending and reply handling that book meetings for SaaS and B2B teams. Book a call.
+
+Done-for-you cold email from ClearLeads is a managed service that covers everything from sending infrastructure to booked meetings. It suits SaaS and B2B companies that want a predictable outbound channel without managing tools or deliverability. We set up and warm dedicated domains, AI agents help research prospects and draft copy, and our people test the messaging and handle every reply. Campaigns are typically live in about 14 days.
+
+What's included
+
+## Done for you, end to end
+
+- Dedicated domains and inboxes, fully warmed for deliverability
+- SPF, DKIM, and DMARC configured correctly from day one
+- Verified, ICP-matched prospect lists refreshed continuously
+- Conversion-focused copy with ongoing A/B testing
+- Sending, throttling, and inbox rotation managed for you
+- Human reply handling that books the meeting
+
+Typical investment: a monthly retainer that includes all sending infrastructure and inbox warm-up.
+Get a custom quote
+
+At a glance
+Sending setupDedicated domainsWarm-upIncludedCopyWritten and testedDeliverabilityMonitored weekly
+
+How it works
+
+## From zero to booked meetings in four steps
+
+A transparent, done-for-you system. You approve the strategy; we run the machine and fill your calendar.
+01 /
+
+### Map your ICP & offer
+
+We define your ideal customer profile, sharpen your positioning, and build a targeted prospect list of decision-makers who fit.02 /
+
+### Build the outbound engine
+
+We set up dedicated sending infrastructure, warm inboxes, write channel-specific copy, and configure LinkedIn, all engineered for the inbox, not the spam folder.03 /
+
+### Launch & book meetings
+
+Sequences go live across email and LinkedIn. We handle every reply, qualify interest, and book meetings straight onto your calendar.04 /
+
+### Optimise & scale
+
+We report weekly on real numbers, A/B test messaging and lists, and scale what converts so your pipeline keeps compounding.
+See the full process
+
+Who it's for
+
+## A great fit if…
+
+- You want a predictable outbound channel without managing tooling.
+- You've been burned by low deliverability or spam-foldered campaigns.
+- You're a SaaS or B2B startup that needs pipeline fast.
+- You have product-market fit and want to scale what's working.
+
+## What do you need from us to start cold email?
+
+Very little. We need an intro call to agree your ideal customer profile and offer, details for your calendar and CRM, and your approval of the messaging before the first send. We register the sending domains ourselves, so your main domain is never touched.
+
+Inbox warm-up is the main dependency and cannot be rushed without hurting deliverability. While the inboxes warm, we build the verified list and write the copy, which is why most campaigns are live in about 14 days. First meetings usually follow within two to four weeks of kickoff.
+
+## How will we know if it is working?
+
+Every Monday you get a short written report and a call with your strategist. It covers prospects contacted, total and positive replies with real examples, meetings booked and held, and deliverability health.
+
+We report replies, not opens, because privacy features make open rates unreliable. If inbox placement or bounce signals dip, we pull volume back straight away and tell you what changed. Every booked meeting is listed in the report with context notes, so your rep walks in prepared.
+
+FAQ
+
+## Frequently asked questions
+
+How do you keep cold email out of spam?
+
+We use dedicated domains separate from your main one, warm every inbox before sending, authenticate with SPF/DKIM/DMARC, keep volume-per-inbox low, and continuously monitor deliverability. Read our full method in Cold email deliverability: how we land in the inbox.
+
+Is cold email legal?
+
+Yes, when done correctly. B2B cold outreach is permitted under CAN-SPAM (US) and, with a legitimate-interest basis and clear opt-out, under GDPR (EU). We include accurate sender identity and honour unsubscribe requests on every send.
+
+Will you use my domain?
+
+No. We register and warm dedicated lookalike domains so your primary domain's reputation is never put at risk. All replies still route to you and appear under your brand.
+
+How many meetings can cold email book?
+
+It varies by market and offer, but a well-run campaign sending ~3,000 quality emails a month typically produces 10–25 qualified conversations. We'll forecast realistically for your niche on the call. See cold email reply rate benchmarks.
+
+Cold email or LinkedIn: which is better?
+
+They work best together. Email gives reach and volume; LinkedIn adds trust and a second touch. See Cold email vs LinkedIn outreach for a full comparison.
+
+Do we have to sign a long contract?
+
+No. There is no long lock-in. After the initial ramp, cold email runs month-to-month, with weekly reporting so you can judge the channel on real numbers.
+
+Related services
+
+## Build a complete outbound system
+
+### Appointment Setting
+
+Qualified sales meetings booked straight to your calendar.
+Explore
+
+### AI Agentic SDR
+
+AI agents that research, personalise, and follow up 24/7, with human oversight.
+Explore
+
+### LinkedIn Outreach
+
+Targeted social selling that complements your email channel.
+Explore
+
+## Ready to fill your calendar with qualified meetings?
+
+Book a 30-minute strategy call. We'll map your ICP, show you the plan, and give you a realistic meeting forecast. No pressure, no long contracts.
+
+---
+
+Source: https://clearleads.co/linkedin-outreach.html
+
+Home / Services / LinkedIn Outreach
+
+LinkedIn Outreach
+
+# LinkedIn outreach that turns connections into sales meetings
+
+Managed LinkedIn outreach for B2B. Targeted connection and message campaigns from your profile that book qualified meetings alongside cold email. Book a call.
+
+LinkedIn outreach from ClearLeads is a managed social-selling service that books B2B meetings from your own LinkedIn profile. It suits teams whose buyers are active on LinkedIn and who want a warmer channel alongside cold email. AI agents help research decision-makers and personalise messages, we send connection requests and sequences within safe daily limits, and our people handle every reply through to a booked meeting on your calendar.
+
+What's included
+
+## Done for you, end to end
+
+- ICP-based targeting using LinkedIn Sales Navigator
+- Optimisation of your profile to convert visitors
+- Personalised connection requests and multi-step message sequences
+- Safe daily sending limits that protect your account
+- Reply handling and qualification by real people
+- Meetings booked to your calendar with conversation context
+
+Typical investment: a monthly retainer per active sending profile.
+Get a custom quote
+
+At a glance
+ProfileOptimised firstMessagesPersonalisedDaily limitsConservativePairs withCold email
+
+How it works
+
+## From zero to booked meetings in four steps
+
+A transparent, done-for-you system. You approve the strategy; we run the machine and fill your calendar.
+01 /
+
+### Map your ICP & offer
+
+We define your ideal customer profile, sharpen your positioning, and build a targeted prospect list of decision-makers who fit.02 /
+
+### Build the outbound engine
+
+We set up dedicated sending infrastructure, warm inboxes, write channel-specific copy, and configure LinkedIn, all engineered for the inbox, not the spam folder.03 /
+
+### Launch & book meetings
+
+Sequences go live across email and LinkedIn. We handle every reply, qualify interest, and book meetings straight onto your calendar.04 /
+
+### Optimise & scale
+
+We report weekly on real numbers, A/B test messaging and lists, and scale what converts so your pipeline keeps compounding.
+See the full process
+
+Who it's for
+
+## A great fit if…
+
+- Your buyers are active and reachable on LinkedIn.
+- You want a warmer, relationship-led channel to complement email.
+- Your founders or reps want to build authority while booking meetings.
+- You sell considered B2B products where trust shortens the cycle.
+
+## What do you need from us to start LinkedIn outreach?
+- An intro call to agree your ideal customer profile, offer and what counts as a qualified meeting
+- The LinkedIn profile we will send from, ideally a founder or senior rep
+- A Sales Navigator seat, or help from us to set one up
+- Details for your calendar and CRM, and approval of the messaging
+
+We optimise the profile first so prospects who click through see a clear reason to reply. Sending starts slowly and ramps up gradually, well within LinkedIn's activity limits.
+
+## How does LinkedIn fit with cold email?
+
+Email gives you reach and volume. LinkedIn adds a face to the name and a second touch with the same buyer, which builds trust in considered B2B sales.
+
+When we run both, each prospect sees one coordinated sequence rather than two unrelated campaigns. Replies from either channel go to the same people on our team, and the weekly report shows results by channel so you can see where meetings come from. If one channel is clearly winning, we shift effort towards it.
+
+FAQ
+
+## Frequently asked questions
+
+Is LinkedIn outreach safe for my account?
+
+Yes. We stay well within LinkedIn's activity limits, use gradual ramp-up, and mimic natural human behaviour. Your account safety is never traded for volume.
+
+Do you post content or just send messages?
+
+Our core service is direct outreach and booking meetings. We can also advise on profile optimisation and light thought-leadership content to lift response rates, but messaging is where the meetings come from.
+
+Do I need Sales Navigator?
+
+It's strongly recommended for precise targeting and higher-quality lists. We'll help you set it up if you don't have it.
+
+Can you run LinkedIn and cold email together?
+
+Yes. Sequences that touch a prospect on both email and LinkedIn give them two ways to notice you and reply, and we time the touches so they reinforce each other.
+
+How long until LinkedIn outreach is live?
+
+Most programs are live in about 14 days, including targeting, profile optimisation and messaging approval. Sending then ramps up gradually to keep your account safe.
+
+How do you report on LinkedIn results?
+
+You get a written report and a call every week covering prospects contacted by channel, replies with examples, and meetings booked and held, plus what we plan to test next.
+
+Related services
+
+## Build a complete outbound system
+
+### Appointment Setting
+
+Qualified sales meetings booked straight to your calendar.
+Explore
+
+### AI Agentic SDR
+
+AI agents that research, personalise, and follow up 24/7, with human oversight.
+Explore
+
+### Done-For-You Cold Email
+
+Inbox setup, deliverability, copy, sending & reply handling.
+Explore
+
+## Ready to fill your calendar with qualified meetings?
+
+Book a 30-minute strategy call. We'll map your ICP, show you the plan, and give you a realistic meeting forecast. No pressure, no long contracts.
+
+---
+
+Source: https://clearleads.co/lead-lists.html
+
+Home / Services / Lead List Building & Data
+
+Lead List Building & Data
+
+# Verified lead lists and B2B data built to your ICP
+
+Verified B2B lead lists built to your ideal customer profile, with valid work emails and direct contact data. A low-risk way to start outbound. Get a quote.
+
+Lead list building from ClearLeads delivers verified B2B prospect data built to your ideal customer profile and ready for outreach. It suits teams that can run their own campaigns but need reliable data, or want to test outbound before committing to a full program. We source decision-makers from B2B databases and manual research, verify every email, and deliver the list as a CSV, Google Sheet or a sync to your CRM.
+
+What's included
+
+## Done for you, end to end
+
+- Ideal customer profile defined with you
+- Sourcing across premium B2B databases and manual research
+- Verified business emails with low bounce guarantee
+- Firmographic and role filters (industry, size, seniority, geo)
+- Enrichment with LinkedIn URLs and key context fields
+- Delivered as a clean CSV or synced to your CRM
+
+Typical investment: a per-list or per-verified-record fee, quoted to your criteria.
+Get a custom quote
+
+At a glance
+Built toYour ICPEmailsVerified firstFormatCSV, Sheets, CRMFieldsAgreed with you
+
+How it works
+
+## From zero to booked meetings in four steps
+
+A transparent, done-for-you system. You approve the strategy; we run the machine and fill your calendar.
+01 /
+
+### Map your ICP & offer
+
+We define your ideal customer profile, sharpen your positioning, and build a targeted prospect list of decision-makers who fit.02 /
+
+### Build the outbound engine
+
+We set up dedicated sending infrastructure, warm inboxes, write channel-specific copy, and configure LinkedIn, all engineered for the inbox, not the spam folder.03 /
+
+### Launch & book meetings
+
+Sequences go live across email and LinkedIn. We handle every reply, qualify interest, and book meetings straight onto your calendar.04 /
+
+### Optimise & scale
+
+We report weekly on real numbers, A/B test messaging and lists, and scale what converts so your pipeline keeps compounding.
+See the full process
+
+Who it's for
+
+## A great fit if…
+
+- You want to test outbound before committing to a full program.
+- Your team can run outreach but needs reliable data to run it on.
+- You're entering a new segment and need a targeted list fast.
+- You're tired of bounce rates wrecking your sender reputation.
+
+## What do you need from us to build a list?
+
+A short call to agree who you sell to: industries, company size, seniority, job titles and locations. We also agree the fields you need and the format you want the data in, whether that is CSV, Google Sheets or a CRM sync.
+
+If you already have customers, an export of a few good ones helps us match the profile. If you plan to run outreach yourself, tell us the tools you use so the file imports cleanly. We agree all of this before research starts, so the list you receive matches the brief.
+
+## When should you choose a list instead of a managed campaign?
+- Choose a list if your team already sends outreach and the problem is bad data, bounces or slow research.
+- Choose a list if you are entering a new segment and want to size it before you commit.
+- Choose a managed campaign if nobody on your team has time to write, send and handle replies.
+
+Many clients start with a list and later have us run the outreach on it.
+
+FAQ
+
+## Frequently asked questions
+
+How accurate is the data?
+
+We triple-verify every email and target 97%+ accuracy with under 3% bounce. Any records that slip through verification are replaced.
+
+What fields do I get?
+
+Typically full name, job title, company, company size, industry, verified business email, LinkedIn URL, and location, plus any custom fields your campaigns need.
+
+Is the data GDPR-compliant?
+
+We source business contact data on a legitimate-interest basis and provide only professional, role-based information. You remain the controller for how it's used in outreach.
+
+Can this lead into a full campaign?
+
+Yes. Many clients start with a list, then have us run the outreach on it. It's the lowest-risk way to see how our data and process perform.
+
+How is the price for a lead list set?
+
+Lists are priced per list or per verified record, quoted to your criteria. Narrow, hard-to-find segments take more research than broad ones, so we quote after agreeing the targeting with you.
+
+Can you build a list from sources that are not in B2B databases?
+
+Yes. For niche markets we can collect data straight from directories, marketplaces or association pages through our data extraction and web scraping service.
+
+Related services
+
+## Build a complete outbound system
+
+### Appointment Setting
+
+Qualified sales meetings booked straight to your calendar.
+Explore
+
+### AI Agentic SDR
+
+AI agents that research, personalise, and follow up 24/7, with human oversight.
+Explore
+
+### Done-For-You Cold Email
+
+Inbox setup, deliverability, copy, sending & reply handling.
+Explore
+
+## Ready to fill your calendar with qualified meetings?
+
+Book a 30-minute strategy call. We'll map your ICP, show you the plan, and give you a realistic meeting forecast. No pressure, no long contracts.
+
+---
+
+Source: https://clearleads.co/web-scraping.html
+
+Home / Services / Data Extraction & Web Scraping
+
+Data Extraction & Web Scraping
+
+# Data extraction and web scraping services, delivered as clean data
+
+Custom web scrapers that turn websites, directories and marketplaces into clean, structured B2B data in CSV, Sheets, JSON or your CRM. Get a quote fast.
+
+Data extraction and web scraping from ClearLeads is a done-for-you service that turns public websites into clean, structured data. It suits teams that need data no off-the-shelf B2B database holds, such as niche directories, marketplaces, job boards or competitor pricing. We build and run custom scrapers for your sources, then clean, de-duplicate and check every record, delivering it as CSV, Google Sheets, JSON or a CRM sync, once or on a schedule.
+
+What's included
+
+## Done for you, end to end
+
+- Scoping call to define sources, fields, and output format
+- Custom scrapers built for each site, including dynamic JavaScript pages
+- Cleaning, normalisation, and de-duplication of every record
+- Optional enrichment with verified emails, LinkedIn URLs, and firmographics
+- One-off extractions or scheduled runs (daily, weekly, monthly)
+- Delivered as CSV, Google Sheets, JSON, API, or synced to your CRM
+
+Typical investment: a per-project fee for one-off extractions, or a monthly fee for scheduled runs, quoted to your sources and volume.
+Get a custom quote
+
+At a glance
+Deliveryone-off or scheduledFormatsCSV, Sheets, JSON, CRMQuality checksevery runSourcespublic web data
+
+How it works
+
+## From zero to booked meetings in four steps
+
+A transparent, done-for-you system. You approve the strategy; we run the machine and fill your calendar.
+01 /
+
+### Map your ICP & offer
+
+We define your ideal customer profile, sharpen your positioning, and build a targeted prospect list of decision-makers who fit.02 /
+
+### Build the outbound engine
+
+We set up dedicated sending infrastructure, warm inboxes, write channel-specific copy, and configure LinkedIn, all engineered for the inbox, not the spam folder.03 /
+
+### Launch & book meetings
+
+Sequences go live across email and LinkedIn. We handle every reply, qualify interest, and book meetings straight onto your calendar.04 /
+
+### Optimise & scale
+
+We report weekly on real numbers, A/B test messaging and lists, and scale what converts so your pipeline keeps compounding.
+See the full process
+
+Who it's for
+
+## A great fit if…
+
+- You need data that isn't in any off-the-shelf B2B database.
+- Your team copies and pastes from websites by hand.
+- You want to track competitor pricing, listings, or job postings over time.
+- You need a niche lead list built from directories, associations, or marketplaces.
+
+## What do you need from us to start a scraping project?
+- The websites or types of sources you want data from
+- The fields you need from each record, for example name, price, address or listing date
+- How you want it delivered: CSV, Google Sheets, JSON, API or your CRM
+- Whether it is a one-off extraction or a scheduled run, and how often
+
+We confirm all of this on a scoping call and review each source and its terms before any scraper is built. We only collect public data and never bypass logins or paywalls.
+
+## What do you get on each delivery?
+
+A ready-to-use dataset rather than a raw export. Duplicates are removed, formats such as phone numbers and addresses are normalised, and every run is quality-checked before it reaches you.
+
+On scheduled runs, we flag what changed since the last delivery, so you can see new listings, removed records or price moves without comparing files by hand. If you need contact details, records can be enriched with verified emails, LinkedIn URLs and firmographics. Raw data is never handed over unchecked.
+
+FAQ
+
+## Frequently asked questions
+
+What is web scraping?
+
+Web scraping is the automated collection of information from web pages. A scraper visits the pages, pulls out the fields you need (names, prices, addresses, listings, and so on), and saves them as structured data such as a spreadsheet or database.
+
+What can you extract data from?
+
+Most public websites: business directories, marketplaces, e-commerce stores, job boards, review sites, event and exhibitor lists, association member pages, and public registries. If you can see it in a browser without logging in, we can usually extract it.
+
+Is web scraping legal?
+
+Collecting publicly available data is generally lawful, but it depends on the source and how the data is used. We only collect public data, don't bypass logins or paywalls, respect rate limits, and review each project's sources and terms before we start. Where personal data is involved, we handle it in line with GDPR and similar laws.
+
+How is this different from your lead list service?
+
+Our lead list service builds prospect lists from B2B databases. Data extraction goes to the original source: any website, any fields you need. It's the right choice for niche markets, non-contact data like pricing or listings, or data that needs refreshing on a schedule.
+
+Can you keep the data updated?
+
+Yes. We can run your scrapers on a schedule and deliver fresh data daily, weekly, or monthly, flagging what changed since the last run.
+
+How is web scraping priced?
+
+One-off extractions are a per-project fee. Scheduled runs are a monthly fee. Both are quoted to your sources and volume after the scoping call.
+
+Related services
+
+## Build a complete outbound system
+
+### Appointment Setting
+
+Qualified sales meetings booked straight to your calendar.
+Explore
+
+### AI Agentic SDR
+
+AI agents that research, personalise, and follow up 24/7, with human oversight.
+Explore
+
+### Done-For-You Cold Email
+
+Inbox setup, deliverability, copy, sending & reply handling.
+Explore
+
+## Ready to fill your calendar with qualified meetings?
+
+Book a 30-minute strategy call. We'll map your ICP, show you the plan, and give you a realistic meeting forecast. No pressure, no long contracts.
+
+---
+
+Source: https://clearleads.co/database-reactivation.html
+
+Home / Services / Database Reactivation
+
+Database Reactivation
+
+# Database reactivation that revives cold and dormant leads
+
+Revive old, cold and dormant leads with fresh sequences, turning a list you already own into booked meetings and new pipeline. Book a free strategy call.
+
+Database reactivation from ClearLeads turns old, cold and dormant leads already in your CRM into new sales meetings. It suits B2B companies with thousands of untouched contacts, or whose offer, pricing or ICP has changed since those leads came in. We clean and re-verify the data, segment it by past intent and recency, run fresh email and LinkedIn sequences, and our people handle every reply. Campaigns can launch within days.
+
+What's included
+
+## Done for you, end to end
+
+- Audit and cleansing of your existing database
+- Re-verification of stale email and contact data
+- Segmentation by past intent, source, and recency
+- New messaging angles that give a reason to re-engage
+- Multi-channel re-engagement across email and LinkedIn
+
+Typical investment: a fixed project fee based on database size, or a monthly retainer.
+Get a custom quote
+
+At a glance
+Starts fromYour CRMContactsRe-verified firstMessagingFresh and relevantRepliesHandled by people
+
+How it works
+
+## From zero to booked meetings in four steps
+
+A transparent, done-for-you system. You approve the strategy; we run the machine and fill your calendar.
+01 /
+
+### Map your ICP & offer
+
+We define your ideal customer profile, sharpen your positioning, and build a targeted prospect list of decision-makers who fit.02 /
+
+### Build the outbound engine
+
+We set up dedicated sending infrastructure, warm inboxes, write channel-specific copy, and configure LinkedIn, all engineered for the inbox, not the spam folder.03 /
+
+### Launch & book meetings
+
+Sequences go live across email and LinkedIn. We handle every reply, qualify interest, and book meetings straight onto your calendar.04 /
+
+### Optimise & scale
+
+We report weekly on real numbers, A/B test messaging and lists, and scale what converts so your pipeline keeps compounding.
+See the full process
+
+Who it's for
+
+## A great fit if…
+
+- You have thousands of old leads or trial users gathering dust.
+- You've changed your offer, pricing, or ICP since you captured them.
+- You want quick pipeline without paying for brand-new data.
+- Your CRM is full of contacts nobody has touched in 6+ months.
+
+## What do you need from us to start reactivation?
+- An export of the contacts you want to re-engage, or access to the relevant part of your CRM
+- Any history you have: lead source, last activity, deal stage or reason lost
+- What has changed since: a new capability, a new price or a relevant result
+- Details for your calendar, and approval of the messaging before it sends
+
+Because there is no list-building lag, we can move from export to live campaign within days. Meetings typically start to arrive in the first two to three weeks.
+
+## What happens to the contacts who do not reply?
+
+You get the database back in better shape than it left. Dead and invalid records are removed, stale details are updated where possible, and every contact is re-scored so your team can see who is reachable and who showed interest.
+
+Anyone who opts out is marked and never contacted again. The weekly report shows replies and meetings by segment, so you know which parts of the database are worth working next. Contacts who replied but are not ready yet are flagged with notes, so your team can follow up at the right time.
+
+FAQ
+
+## Frequently asked questions
+
+Why reactivate instead of buying new leads?
+
+Contacts already in your database know your brand and once showed interest, so they convert cheaper and faster than cold-sourced leads. Reactivation typically costs around 60% less per meeting.
+
+Won't these leads be annoyed to hear from us?
+
+Not when the message is relevant. We lead with a genuine reason to reconnect (a new capability, a changed price, a relevant result) and always honour opt-outs.
+
+What if the data is really old?
+
+We re-verify and cleanse first, dropping dead records and updating what we can, so you're only messaging reachable, valid contacts.
+
+How fast does reactivation work?
+
+Because there's no list-building lag, campaigns can launch within days and produce meetings in the first two to three weeks.
+
+How is database reactivation priced?
+
+Either a fixed project fee based on the size of your database, or a monthly retainer if you want ongoing reactivation. We quote after seeing the export.
+
+Do you contact people who have already unsubscribed?
+
+No. Opt-outs and unsubscribes from your CRM are excluded before any sequence runs, and anyone who opts out during the campaign is never contacted again.
+
+Related services
+
+## Build a complete outbound system
+
+### Appointment Setting
+
+Qualified sales meetings booked straight to your calendar.
+Explore
+
+### AI Agentic SDR
+
+AI agents that research, personalise, and follow up 24/7, with human oversight.
+Explore
+
+### Done-For-You Cold Email
+
+Inbox setup, deliverability, copy, sending & reply handling.
+Explore
+
+## Ready to fill your calendar with qualified meetings?
+
+Book a 30-minute strategy call. We'll map your ICP, show you the plan, and give you a realistic meeting forecast. No pressure, no long contracts.
+
+---
+
+Source: https://clearleads.co/outbound-system-setup.html
+
+Home / Services / Outbound System Setup
+
+Outbound System Setup
+
+# Outbound system setup: your outreach machine, built once
+
+A one-time outbound build: sending infrastructure, tooling, ICP, sequences and playbooks, set up so your team can run outreach in-house. See what's included.
+
+Outbound system setup from ClearLeads is a one-time build of everything your team needs to run outreach in-house. It suits companies that want to own the outbound channel, often with SDRs already hired or on the way. We configure your domains, inboxes, tools, CRM, ICP, email and LinkedIn sequences and reporting, then hand over playbooks and a live training session. The build takes about two to three weeks, with no ongoing fees.
+
+What's included
+
+## Done for you, end to end
+
+- Sending infrastructure: domains, inboxes, warm-up, authentication
+- Tool stack selection and configuration
+- ICP definition and target-account framework
+- Battle-tested email and LinkedIn sequence templates
+- CRM setup, pipeline stages, and reporting dashboards
+- Playbooks and a training session for your team
+
+Typical investment: a one-time project fee, scoped on the call.
+Get a custom quote
+
+At a glance
+Setup time2–3 wksHandoverdocs + trainingReady to sendday oneOngoing feesnone
+
+How it works
+
+## From zero to booked meetings in four steps
+
+A transparent, done-for-you system. You approve the strategy; we run the machine and fill your calendar.
+01 /
+
+### Map your ICP & offer
+
+We define your ideal customer profile, sharpen your positioning, and build a targeted prospect list of decision-makers who fit.02 /
+
+### Build the outbound engine
+
+We set up dedicated sending infrastructure, warm inboxes, write channel-specific copy, and configure LinkedIn, all engineered for the inbox, not the spam folder.03 /
+
+### Launch & book meetings
+
+Sequences go live across email and LinkedIn. We handle every reply, qualify interest, and book meetings straight onto your calendar.04 /
+
+### Optimise & scale
+
+We report weekly on real numbers, A/B test messaging and lists, and scale what converts so your pipeline keeps compounding.
+See the full process
+
+Who it's for
+
+## A great fit if…
+
+- You want to build outbound in-house but skip the trial-and-error.
+- You have (or are hiring) SDRs who need a system to run.
+- You'd rather own the channel long-term than outsource it.
+- You need it set up correctly once, without deliverability landmines.
+
+## What does the two to three week build look like?
+
+### Week 1: strategy and infrastructure
+
+We agree your ideal customer profile, target-account framework and what a qualified meeting means. We register sending domains, create inboxes, set up SPF, DKIM and DMARC, and start warm-up, which drives most of the timeline.
+
+### Week 2: tools, CRM and sequences
+
+We select and configure the tool stack, set up pipeline stages and reporting dashboards in your CRM, and write the email and LinkedIn sequence templates.
+
+### Week 3: handover
+
+You get written playbooks and a live training session for the people who will run the system. Once warm-up is complete, your team can send from day one.
+
+## What do you need from us to start?
+- An intro call to agree ICP, offer and goals
+- Admin access, or a person who can grant it, for your CRM and domain registrar
+- The names of the people who will run outbound after handover
+
+If you later want help running it, many setup clients bring us back for a managed program or a periodic review, with no obligation either way.
+
+FAQ
+
+## Frequently asked questions
+
+What's the difference from your managed service?
+
+Managed service means we run outbound for you every month. System setup is a one-time build: we construct and document everything, then hand it to your team to operate. No ongoing retainer.
+
+Can you train our SDRs?
+
+Yes. Handover includes written playbooks plus a live training session so your reps can run and optimise the system confidently.
+
+What if we want help later?
+
+Many setup clients bring us back for a managed program or a periodic optimisation review. There's no obligation either way.
+
+How long until we're sending?
+
+The full build takes about two to three weeks, mostly driven by inbox warm-up. After handover your team can send from day one.
+
+How is outbound system setup priced?
+
+It is a one-time project fee, scoped on the call to the channels, tools and number of inboxes you need. There is no ongoing retainer after handover.
+
+Do we own everything you set up?
+
+Yes. The build is designed to be handed to your team to run in-house, with documentation and training, so you own the channel long term.
+
+Related services
+
+## Build a complete outbound system
+
+### Appointment Setting
+
+Qualified sales meetings booked straight to your calendar.
+Explore
+
+### AI Agentic SDR
+
+AI agents that research, personalise, and follow up 24/7, with human oversight.
+Explore
+
+### Done-For-You Cold Email
+
+Inbox setup, deliverability, copy, sending & reply handling.
+Explore
+
+## Ready to fill your calendar with qualified meetings?
+
+Book a 30-minute strategy call. We'll map your ICP, show you the plan, and give you a realistic meeting forecast. No pressure, no long contracts.
+
+---
+
+Source: https://clearleads.co/how-it-works.html
+
+Home / How It Works
+
+How it works
+
+# How ClearLeads books qualified meetings for you
+
+A transparent, four-stage system. You approve the strategy and take the meetings; we build the engine, run the outreach, and prove it with weekly numbers.
+
+ClearLeads books meetings in four stages: discovery, build, launch, and optimise. We define your ICP and offer, stand up warmed sending infrastructure with verified lists and copy, launch multi-channel outreach with human reply handling, and then report and optimise weekly, typically going live within 14 days.
+
+1
+
+## Discovery & ICP
+
+We run a kickoff to define your ideal customer profile, sharpen your positioning, and agree exactly what a 'qualified meeting' means for you. This is where good outbound is won or lost.
+
+- Ideal customer profile & target accounts
+- Offer and messaging positioning
+- Qualification criteria agreed
+- Meeting forecast set
+
+2
+
+## Build & infrastructure
+
+We stand up dedicated sending infrastructure, warm the inboxes, build your verified prospect list, and write channel-specific copy. Everything is engineered for the primary inbox.
+
+- Dedicated domains & inboxes warmed
+- SPF/DKIM/DMARC authenticated
+- Verified ICP prospect list
+- Email & LinkedIn copy written and tested
+
+3
+
+## Launch & book
+
+Sequences go live across email and LinkedIn. Our team handles every reply (questions, objections, scheduling) and books qualified meetings straight to your calendar with full context.
+
+- Multi-channel sequences live
+- Human reply handling & qualification
+- Meetings booked to your calendar
+- Context notes for every meeting
+
+4
+
+## Optimise & scale
+
+We report weekly on real numbers, A/B test copy and lists, retire what underperforms, and scale what converts, so cost per meeting drops and pipeline compounds month over month.
+
+- Weekly reporting & numbers call
+- A/B testing of copy and lists
+- Continuous deliverability monitoring
+- Scale winning segments
+
+~14 daysFrom kickoff to live outreachEvery replyRead and handled by our teamWeeklyNumbers call and written reportNo lock-inMonth-to-month after the ramp
+
+FAQ
+
+## Frequently asked questions
+
+How long until the system is live?
+
+About 14 days. The main dependency is inbox warm-up, which can't be rushed without hurting deliverability. Strategy, lists, and copy are built in parallel during that window.
+
+What do you need from us to start?
+
+An intro call to define your ICP and offer, access or details for calendar and CRM, and a quick approval of the messaging. From there we run the machine.
+
+How involved do we need to be?
+
+Lightly. You approve strategy and messaging up front and take the meetings we book. We handle prospecting, sending, and reply management day to day, and report weekly.
+
+How do you report progress?
+
+You get a live dashboard plus a weekly numbers call covering sends, reply rates, and meetings booked, with next-step optimisations.
+
+## Ready to fill your calendar with qualified meetings?
+
+Book a 30-minute strategy call. We'll map your ICP, show you the plan, and give you a realistic meeting forecast. No pressure, no long contracts.
+
+---
+
+Source: https://clearleads.co/results.html
+
+Home / Results
+
+Results & reporting
+
+# How we measure results, and how you'll see them
+
+We're measured on one thing: qualified meetings booked. Here's exactly what we count, what we report every week, and how we set a forecast you can hold us to.
+Get your forecast
+
+ClearLeads measures results in qualified meetings booked and held. Before launch we agree what "qualified" means for you (title, company size, industry, intent). Every week you get a written report and a call covering prospects contacted, replies, meetings booked and held, deliverability health, and what we're testing next.
+
+What we count
+
+## Four numbers we report on, every week
+
+### Qualified meetings
+
+### Replies, not opens
+
+Total and positive replies, with real examples. We treat open rates with caution, since privacy features make them unreliable.
+
+### Deliverability health
+
+Inbox placement, bounce and spam signals, checked weekly, with volume pulled back the moment anything dips.
+
+### What we're testing
+
+Which lists, angles and messages are running, what won last week, and what changes next.
+
+Weekly report
+
+## The same report, every Monday
+
+A short written summary plus a call with your strategist. No dashboards full of vanity metrics: just what happened, what it means, and what we're doing next.
+
+- Shared with everyone on your team you choose
+- Every booked meeting listed with context notes
+- Raw replies available on request
+
+Sample report layoutProspects contactedBy channelReplies / positive repliesWith examplesMeetings bookedWith context notesMeetings heldNo-shows rebookedDeliverabilityHealthy / action takenNext weekTests and changes
+
+A note on numbers
+
+## We forecast honestly and report weekly
+
+Outbound results vary by market, offer, and deal size. We won't promise a number we can't defend. Instead, we give you a realistic forecast up front and show the actual sends, replies, and meetings every single week.
+Get your forecast
+
+Fit
+
+## Who we're a fit for, and who we're not
+
+Outbound works brilliantly for some businesses and poorly for others. We'd rather tell you up front.
+
+### A strong fit if
+- You sell to other businesses and can name your buyer: title, company size, industry.
+- You have a proven offer and someone who can run and close sales calls.
+- Your deal size makes a few extra qualified meetings a month worth real money.
+- You want pipeline or clean data without hiring and ramping an SDR team.
+
+### Probably not a fit if
+- You sell to consumers (B2C) rather than businesses.
+- You can't yet describe who your ideal customer is.
+- You want guaranteed results in week one, with no ramp or testing.
+- Your product is very low-ticket and sold without a sales conversation.
+
+## Ready to fill your calendar with qualified meetings?
+
+Book a 30-minute strategy call. We'll map your ICP, show you the plan, and give you a realistic meeting forecast. No pressure, no long contracts.
+
+---
+
+Source: https://clearleads.co/about.html
+
+Home / About
+
+About ClearLeads
+
+# We build pipeline for B2B teams that would rather be closing
+
+ClearLeads exists because most companies know outbound works but don't have the time, tooling, or patience to run it well. So we run it for them, and we report every number along the way.
+
+ClearLeads is an agentic lead generation and data services company. We help B2B companies book qualified sales meetings and get the data they need, combining AI agents, human strategists, done-for-you cold email and LinkedIn campaigns, verified lead lists, and custom data extraction, with honest weekly reporting so clients get pipeline and data they can trust.
+
+## Our story
+
+ClearLeads started with a simple frustration: talented sales teams stuck doing their own prospecting, and outbound "experts" hiding behind vanity metrics. We'd seen how much pipeline a well-built outbound system could produce, and how rarely it was actually built well.
+
+So we assembled a team obsessed with two things: landing in the primary inbox, and booking meetings worth taking. No black boxes, no meaningless dashboards. Just clear targeting, clear messaging, and a weekly call where we show you exactly what happened and what's next.
+
+Today we run outbound for B2B SaaS, consultancies, agencies, and service businesses across the globe, and we're still measured on the same single number: qualified meetings booked.
+
+What we believe
+
+## Three principles behind every campaign
+
+### Meetings over metrics
+
+We're paid to book qualified meetings, not to inflate open rates. Every decision ladders up to pipeline.
+
+### Radical transparency
+
+Real numbers, every week. If something isn't working we tell you, then we fix it.
+
+### Speed with craft
+
+Live in about 14 days, but never at the expense of deliverability or message quality.
+
+~14 daysFrom kickoff to live outreachEvery replyRead and handled by our teamWeeklyNumbers call and written reportNo lock-inMonth-to-month after the ramp
+
+FAQ
+
+## Frequently asked questions
+
+Where is ClearLeads based?
+
+We're a distributed B2B lead generation team serving clients across North America, Europe, and Asia, with operational roots in India. Outbound is run in your prospects' time zones.
+
+Who will run my campaigns?
+
+A dedicated strategist plus reply-handling specialists, not an anonymous queue. You'll know your team and speak with them on the weekly call.
+
+Why the name ClearLeads?
+
+Because outbound is usually a black box. We built the opposite: clear targeting, clear messaging, and clear reporting on the only metric that matters: booked meetings.
+
+## Ready to fill your calendar with qualified meetings?
+
+Book a 30-minute strategy call. We'll map your ICP, show you the plan, and give you a realistic meeting forecast. No pressure, no long contracts.
+
+---
+
+Source: https://clearleads.co/blog/outsourced-sdr-vs-in-house.html
+
+Home / Blog / Outsourced SDR vs in-house SDR: cost, ramp time, and results
+
+Strategy
+
+# Outsourced SDR vs in-house SDR: cost, ramp time, and results
+
+By the ClearLeads team · Updated December 2026 · 7 min read
+
+What a sales development rep really costs, how fast each option produces meetings, and which fits your stage.
+
+An outsourced SDR agency is usually cheaper and faster than hiring in-house. A fully-loaded US in-house SDR typically costs $100,000–$175,000 a year and takes around three months to ramp, while an outsourced SDR service typically costs $24,000–$72,000 a year, includes tools and data, and books first meetings within two to four weeks. In-house wins on deep product knowledge and long-term control.
+
+## The true cost of an in-house SDR
+
+An SDR's salary is only the visible part. Once you add commission, benefits, tools, management time, and the months before they're productive, a single US-based SDR typically costs well into six figures a year.
+
+Cost line (US, per year) | Typical range |
+
+Base salary | $50,000–$70,000 |
+
+Commission / variable pay | $15,000–$30,000 |
+
+Benefits, payroll tax, equipment (~30–43% of pay) | $20,000–$40,000 |
+
+Tools: data, sequencer, Sales Navigator, dialer | $6,000–$15,000 |
+
+Recruiting and management time | $8,000–$20,000 |
+
+Fully-loaded total | $100,000–$175,000 |
+
+Then factor in ramp time (usually around three months before a new SDR books at full pace) and turnover: SDR tenure is often under two years, so you pay the hiring and ramp cost again.
+
+## The cost of an outsourced SDR agency
+
+An outsourced SDR or appointment-setting agency usually charges a monthly retainer of roughly $2,000–$6,000 ($24,000–$72,000 a year), sometimes with a per-meeting component. That fee normally includes the people, the sending infrastructure, the data, and the tooling.
+
+## Side-by-side comparison
+
+Factor | In-house SDR | Outsourced SDR agency |
+
+Annual cost | $100k–$175k per rep | $24k–$72k |
+
+Time to first meetings | 2–4 months (hire + ramp) | 2–4 weeks |
+
+Tools & data | You buy and manage | Included |
+
+Deliverability expertise | Must be learned | Built in |
+
+Control & product knowledge | Highest | High, with good onboarding |
+
+Risk if it doesn't work | Severance, sunk ramp | Cancel month-to-month |
+
+## When in-house makes more sense
+
+- You have a very technical or regulated product that needs deep, daily product knowledge.
+
+- You already have a proven outbound playbook and a manager who can coach SDRs.
+
+- You want to build a long-term sales career path from SDR to AE.
+
+## When outsourcing makes more sense
+
+- You need pipeline in weeks, not quarters.
+
+- You haven't yet proven which segments and messages work in outbound.
+
+- You don't want to own domains, inbox warm-up, data, and tooling.
+
+- Your founders or AEs are still doing their own prospecting.
+
+A common path: outsource first to prove the channel and the messaging, then hire in-house SDRs onto a system that already works, or keep the agency and let your AEs focus purely on closing.
+
+## What do the latest SDR benchmarks say?
+
+The Bridge Group has surveyed sales development teams for over a decade, and its 2025 report is the most current public benchmark. It puts median SDR on-target earnings at $80,000, with a 68:32 split of $55,000 base and $25,000 variable (The Bridge Group, 2025). Average ramp is 3.0 months and average tenure is 1.9 years.
+
+Two numbers in that report matter most for a hiring decision. Median annual attrition was 40%, and only 60% of SDRs were at quota, the lowest in the study's history. In plain terms, a team of five SDRs can expect to replace two people a year, and a hire has a meaningful chance of missing target even after ramping.
+
+## How many productive months does one SDR hire give you?
+
+Tenure and ramp together tell you how much output you actually buy. With average tenure of 1.9 years (about 23 months) and 3.0 months of ramp, a typical hire delivers roughly 20 months at full pace. Add the weeks spent recruiting before day one and the productive share of your spend drops further.
+
+Even during productive months, not every hour goes to prospecting. Salesforce's State of Sales research found that sales reps spend just 28% of their time selling (Salesforce, 2022). That figure covers sales reps broadly rather than SDRs alone, but the pattern of admin, internal meetings and tool upkeep applies to outbound roles too.
+
+## What does the benefits load really add?
+
+Salary comparisons often understate the cost of employment. The Bureau of Labor Statistics reports that benefits account for 30.0% of total employer compensation costs across US private industry, with wages and salaries making up the other 70.0% (BLS, 2026). Expressed against salary rather than total compensation, that is about 43% on top of pay.
+
+Benefits vary a lot by company size and location, so treat this as an average rather than a rule. But if you have been budgeting 20% on top of salary, the national average suggests you may be under-budgeting.
+
+## Illustrative example: year-one cost of one in-house SDR
+
+This is an illustrative example built from the published benchmarks above, not a quote. Your own figures will differ.
+
+Cost line (illustrative) | Year one | Basis |
+
+Base and variable pay at median OTE | $80,000 | Bridge Group 2025 median |
+
+Benefits and payroll costs | About $34,000 | BLS: benefits are 30% of total compensation |
+
+Sales Navigator Core licence | $1,080 | LinkedIn list price, annual |
+
+Other tools (data, sequencer, dialer) | Varies | Depends on your stack |
+
+Subtotal before recruiting and management time | About $115,000 | |
+
+Months at full productivity in year one | About 9 | 12 months minus 3.0 months ramp |
+
+Sales Navigator Core lists at $119.99 a month or $1,079.88 a year per licence (LinkedIn, 2026). Most outbound stacks add a data provider and a sending tool on top, each with its own per-seat price.
+
+## Which questions should you ask an outsourced SDR provider?
+
+Agency pricing is harder to compare because few publish it, and what is included varies. Some, such as SalesHive, describe managed programs as one flat monthly fee with tooling included and no per-meeting pricing (SalesHive, 2026). Others charge per meeting or add setup fees. Before signing, we suggest asking:
+
+- Are data, sending domains, inboxes and tools included, or billed on top?
+
+- How many people work on your account, and are they shared with other clients?
+
+- What is the minimum term, and what notice do you need to give?
+
+- Who owns the domains, lists and sequences if you leave?
+
+Our own managed appointment setting is a $2,000 to $6,000 monthly retainer. Whatever provider you compare, put the quote next to the roughly $115,000 year-one benchmark above and judge both on cost per held meeting.
+
+## Sources
+
+- The Bridge Group: 2025 SDR Models and Metrics Report (2025)
+
+- U.S. Bureau of Labor Statistics: Employer Costs for Employee Compensation, September 2026 (2026)
+
+- Salesforce: State of Sales research, 5th edition (2022)
+
+- LinkedIn: Sales Navigator compare plans (2026)
+
+- SalesHive: Pricing (2026)
+
+Want the short version for your business?
+
+Book a 30-minute call and we'll give you a realistic forecast and a fixed quote. Book a call →
+
+FAQ
+
+## Frequently asked questions
+
+Is an outsourced SDR cheaper than hiring one?
+
+Usually, yes. A fully-loaded US in-house SDR typically costs $100,000–$175,000 a year once salary, commission, benefits, tools, and management are included. An outsourced SDR agency usually costs $24,000–$72,000 a year and includes infrastructure, data, and tooling.
+
+How long does an in-house SDR take to ramp?
+
+Most new SDRs take around three months to reach full productivity, on top of the four to eight weeks it often takes to recruit them. An outsourced team is typically live within two to four weeks.
+
+Can an outsourced SDR team work alongside my sales reps?
+
+Yes. The agency books qualified meetings directly onto your reps' calendars and syncs activity to your CRM, so your account executives simply take the calls and close.
+
+How long do SDRs typically stay in the role?
+
+The Bridge Group's 2025 report puts average SDR tenure at 1.9 years, with median annual attrition of 40%. After about 3 months of ramp, that leaves roughly 20 months of full productivity from a typical hire.
+
+What is the average SDR on-target earnings in the US?
+
+The Bridge Group's 2025 report gives median SDR on-target earnings of $80,000, split about $55,000 base and $25,000 variable. Benefits and payroll costs come on top of that.
+
+Keep reading
+
+## Related guides
+
+### How much does appointment setting cost in 2026?Read
+
+### How to choose a B2B lead generation agency: 12 questions to askRead
+
+## Ready to fill your calendar with qualified meetings?
+
+Book a 30-minute strategy call. We'll map your ICP, show you the plan, and give you a realistic meeting forecast. No pressure, no long contracts.
+
+---
+
+Source: https://clearleads.co/blog/how-to-choose-a-lead-generation-agency.html
+
+Home / Blog / How to choose a B2B lead generation agency: 12 questions to ask
+
+Buying guide
+
+# How to choose a B2B lead generation agency: 12 questions to ask
+
+By the ClearLeads team · Updated December 2026 · 7 min read
+
+A practical checklist for comparing agencies, and the red flags that should end the conversation.
+
+To choose a B2B lead generation agency, judge it on how it defines and delivers qualified meetings. Ask how a qualified meeting is defined, whose domains they send from, how they protect deliverability, who handles replies, how they report, and what the contract terms are. The best agencies report weekly on meetings booked and work month-to-month after a short ramp.
+
+## Questions about results
+
+- How do you define a qualified meeting? Get it in writing: title, company size, geography, and intent. Vague definitions are how agencies hit targets that don't turn into pipeline.
+
+- What happens with no-shows? Good agencies replace meetings that don't happen for reasons within their control.
+
+- Can I speak to a current client in my space? A reference call beats any case study PDF.
+
+- What forecast would you give me, and why? A credible agency gives a range and explains its assumptions. Be wary of anyone who guarantees a precise number before seeing your offer.
+
+## Questions about how they work
+
+- Whose domains do you send from? The right answer is dedicated lookalike domains, never your primary domain.
+
+- How do you protect deliverability? Listen for inbox warm-up, SPF/DKIM/DMARC, low volume per inbox, and verified lists. See our deliverability guide for what good looks like.
+
+- Who writes the copy, and do I approve it? You should approve messaging before anything is sent under your brand.
+
+- Who handles replies? Real people qualifying and scheduling convert far more replies into meetings than auto-responders.
+
+- Which channels do you run? Running email and LinkedIn together reaches buyers who ignore one channel, so ask how the two are coordinated.
+
+## Questions about the commercial terms
+
+- What's the contract length? A short ramp followed by month-to-month keeps the agency accountable.
+
+- What's included in the fee? Check whether domains, inboxes, data, and tools are included or billed on top.
+
+- What do I own if we stop? Ask about the lead lists, the copy, and the domains when the engagement ends.
+
+## Red flags
+
+- Guaranteed meeting numbers before they understand your offer.
+
+- Reporting on opens and "leads" instead of qualified meetings.
+
+- Sending from your main domain.
+
+- Twelve-month lock-ins with no performance exit.
+
+- No access to the raw activity: sends, replies, and meetings.
+
+Shortcut: the best agencies are measured on qualified meetings booked, report weekly on real numbers, and let you leave if they don't deliver.
+
+## What do B2B buyers actually weigh when hiring an agency?
+
+Clutch surveyed 312 US-based professionals who had hired B2B service providers. The two deciding factors that stood out were the provider understanding the client's specific business needs (29%) and its ability to provide the service (28%) (Clutch, 2023). Price and polish came later.
+
+That matches what we see in good sales calls. An agency that asks about your deal size, sales cycle and lost deals before it quotes is showing the first factor. An agency that can show you its sending setup, its reply handling and a sample report is showing the second. If the first call is a pitch deck with no questions, treat that as a signal.
+
+## Which compliance questions should I ask before signing?
+
+Outsourcing the work does not outsource the risk. The FTC states that CAN-SPAM has no exception for business-to-business email and that you cannot contract away your legal responsibility by hiring another company to run it (FTC, 2023, updated 2024). Each violating email can carry a penalty of up to $53,088, opt-outs must be honoured within 10 business days and every message needs a valid physical postal address.
+
+In the UK, the rules depend on who receives the email. The ICO says the PECR rule on electronic mail marketing does not apply to corporate subscribers such as limited companies, but sole traders and some partnerships are treated as individuals (ICO, 2025). UK GDPR still applies to named business contacts, so you need a lawful basis, usually legitimate interests, and you must tell people how you got their data.
+
+Ask every agency:
+
+- How do you filter out sole traders and partnerships for UK campaigns?
+
+- Do you keep a legitimate interests assessment, and can we see it?
+
+- How fast are opt-outs added to a suppression list that covers every campaign and domain?
+
+- Whose postal address goes in the footer?
+
+## How do I check an agency's deliverability claims?
+
+Every agency says it protects deliverability. Google and Yahoo give you objective standards to test that claim. Since February 2024, Google requires bulk senders to authenticate with SPF, DKIM and DMARC and to keep the spam rate in Postmaster Tools below 0.30%, with a recommended target under 0.10% (Google, 2024). Yahoo sets the same 0.3% ceiling, requires a valid DMARC policy and asks senders to honour unsubscribes within 2 days (Yahoo, 2024).
+
+So ask for evidence, not adjectives. Request a DNS check of the sending domains, a recent Postmaster Tools screenshot and the bounce rate from the last campaign. An agency that runs a clean operation can produce these in minutes.
+
+## Who will actually work on my account?
+
+Agencies are staffed by the same kind of people you would hire in-house, and those people move on. The Bridge Group puts average SDR tenure at 1.9 years and average ramp at 3.0 months (Bridge Group, 2025). Ask who owns your account day to day, how replies are covered when that person is away and how your playbook is documented so a change of staff does not reset your results.
+
+## A simple scoring sheet
+
+Area | Good answer | Weak answer |
+
+Discovery | Asks about your ICP, deal size and win reasons | Quotes a price on the first call |
+
+Deliverability | Shows DNS records and spam rate data | "We have great deliverability" |
+
+Compliance | Named suppression process, UK filtering, LIA | "Cold email is legal" |
+
+Team | Named owner and documented playbook | "Our team handles it" |
+
+Reporting | Weekly meetings held against your definition | Opens and lead counts |
+
+Score each agency from 1 to 3 per row. The totals rarely decide it alone, but a 1 in compliance or deliverability should.
+
+## Sources
+
+- Clutch: B2B Buyer Data (2023)
+
+- FTC: CAN-SPAM Act, A Compliance Guide for Business (2023, updated 2024)
+
+- ICO: Business-to-business marketing (2025)
+
+- Google: Email sender guidelines (2024)
+
+- Yahoo: Sender Best Practices (2024)
+
+- The Bridge Group: SDR Metrics Report, tenure and ramp time (2025)
+
+Want the short version for your business?
+
+Book a 30-minute call and we'll give you a realistic forecast and a fixed quote. Book a call →
+
+FAQ
+
+## Frequently asked questions
+
+What should I look for in a lead generation agency?
+
+Look for a written definition of a qualified meeting, dedicated sending domains and proven deliverability practice, human reply handling, multi-channel outreach, transparent weekly reporting, and short or month-to-month contracts.
+
+Should a lead generation agency guarantee results?
+
+Be cautious of precise guarantees made before the agency understands your offer and market. A credible agency gives a realistic forecast range, explains its assumptions, and replaces no-show or unqualified meetings.
+
+How long should a lead generation contract be?
+
+A typical healthy structure is a short initial ramp of one to three months followed by month-to-month. Long lock-ins remove the agency's incentive to keep performing.
+
+Am I legally responsible if my lead generation agency breaks email law?
+
+Often, yes. The FTC says you cannot contract away your CAN-SPAM responsibility by hiring another company, and in the UK you still need a lawful basis under UK GDPR for named business contacts. Check the agency's opt-out and suppression process before you sign.
+
+What evidence should an agency show to prove good deliverability?
+
+Ask for a DNS check showing SPF, DKIM and DMARC on the sending domains, a recent Google Postmaster Tools spam rate (Google requires under 0.30%), and bounce rates from recent campaigns.
+
+Keep reading
+
+## Related guides
+
+### Outsourced SDR vs in-house SDR: cost, ramp time, and resultsRead
+
+### How much does appointment setting cost in 2026?Read
+
+## Ready to fill your calendar with qualified meetings?
+
+Book a 30-minute strategy call. We'll map your ICP, show you the plan, and give you a realistic meeting forecast. No pressure, no long contracts.
+
+---
+
+Source: https://clearleads.co/blog/what-is-appointment-setting.html
+
+Home / Blog / What is B2B appointment setting? A complete guide
+
+Fundamentals
+
+# What is B2B appointment setting? A complete guide
+
+By the ClearLeads team · Updated December 2026 · 6 min read
+
+The process, the people, the price, and how it differs from plain lead generation.
+
+B2B appointment setting is the process of booking qualified sales meetings with decision-makers on your behalf. An appointment setter builds a targeted prospect list, contacts buyers through cold email, LinkedIn, or phone, handles replies, qualifies interest against agreed criteria, and schedules the meeting on your calendar, so your sales team spends its time closing instead of prospecting.
+
+## What an appointment setter does
+
+An appointment setter sits at the top of the sales funnel. Their job ends when a qualified prospect has a meeting on a closer's calendar. Day to day that means:
+
+- Building lists of decision-makers who match the ideal customer profile (ICP).
+
+- Reaching out by cold email, LinkedIn, and sometimes phone.
+
+- Handling replies, questions, and objections.
+
+- Qualifying interest against agreed criteria.
+
+- Booking the meeting and passing full context to the sales rep.
+
+## How the appointment-setting process works
+
+- Define the ICP and offer. Who is the buyer, what problem do you solve, and what counts as qualified?
+
+- Build the list. Verified contacts at the right companies and seniority.
+
+- Set up infrastructure. Dedicated domains, warmed inboxes, and LinkedIn profiles.
+
+- Run outreach sequences. Several personalised touches across channels.
+
+- Qualify and book. Interested replies are qualified and scheduled onto your calendar.
+
+- Report and optimise. Track sends, replies, and meetings, and improve weekly.
+
+See exactly how we run it on our How It Works page.
+
+## Appointment setting vs lead generation
+
+| Lead generation | Appointment setting |
+
+Measured on | Volume of leads | Meetings held with qualified buyers |
+
+Who does follow-up | Often your team | The appointment setter |
+
+## In-house setters vs an appointment-setting agency
+
+You can hire SDRs to set appointments, or outsource to an agency that brings the people, data, tooling, and deliverability know-how. Agencies are typically faster to launch and cheaper than a fully-loaded hire. We break the numbers down in Outsourced SDR vs in-house SDR.
+
+## Who appointment setting is for
+
+- B2B companies with a proven offer and a team that can close.
+
+- Deal sizes that justify the cost of a sales meeting (as a rough guide, a customer worth several thousand dollars or more over their lifetime).
+
+- A definable buyer: a clear title, industry, and company size.
+
+## Why do companies outsource appointment setting at all?
+
+The short answer is time. Salesforce's research found that reps spend just 28% of their week actually selling, with the rest going to admin, data entry and other non-selling work (Salesforce State of Sales, 2022). Every hour a closer spends building lists or chasing cold replies is an hour taken from deals already in motion.
+
+Buyers have also become harder to reach. A Gartner survey reported by MarTech found 61% of B2B buyers would rather avoid sales reps altogether (MarTech, 2025). That does not mean outreach is dead. It means generic outreach is ignored, and a meeting has to be earned with a relevant reason to talk. Appointment setting is the discipline of finding that reason at scale.
+
+## How many meetings should an appointment setter book per month?
+
+The most useful public benchmark comes from the Bridge Group's 2025 SDR report. The global median monthly quota for meetings held is 10, and it changes with how strict the qualification bar is: 16.0 for introductory meetings, 10.4 for semi-qualified and 9.0 for fully qualified (Bridge Group, 2025). The same report found only 60% of SDRs are at quota, the lowest in the study's history.
+
+Two lessons follow. First, a meeting count means nothing without a definition: 16 introductory calls and 9 fully qualified meetings can represent similar effort. Second, look at meetings held, not meetings booked. A calendar invite that never turns into a conversation is not pipeline.
+
+Stage | What it means | What to ask |
+
+Held | The call took place | What is the show rate, and who chases no-shows? |
+
+Qualified | Matched your agreed criteria | Who decides, and can you reject a meeting? |
+
+Opportunity | Your rep moved it forward | Is this tracked back to the source? |
+
+## How long before the first meetings arrive?
+
+If you hire, plan for a long runway. The Bridge Group puts average SDR ramp time at 3.0 months and average tenure at 1.9 years (Bridge Group, 2025). In practice that means recruiting, onboarding and ramping a replacement roughly every two years, with a quarter of each cycle spent below full output.
+
+An outsourced setter skips the hiring step but not the setup. New sending domains need warming, the list needs verifying and the messaging needs your sign-off. Ask any provider for a week-by-week launch plan so you know when the first sends, the first replies and the first held meetings should appear.
+
+## Who is responsible for the outreach sent in your name?
+
+You are, even when someone else presses send. The FTC's CAN-SPAM guide states there is no exception for business-to-business email, that you cannot contract away your legal responsibility by hiring another company, and that each violating email can carry a penalty of up to $53,088 (FTC, 2023, updated 2024). Opt-outs must be honoured within 10 business days.
+
+Mailbox providers set their own rules too. Since February 2024, Google requires anyone sending 5,000 or more messages a day to Gmail to authenticate with SPF, DKIM and DMARC and to keep the spam rate reported in Postmaster Tools below 0.30%, with a recommended target below 0.10% (Google, 2024). A setter who ignores these rules damages the domains and the reputation attached to your brand.
+
+## What to agree before an appointment setter starts
+
+- A written definition of qualified: title, company size, region and the trigger or need that makes the meeting worth your time.
+
+- The meeting type: introductory, semi-qualified or fully qualified, since each implies a different volume.
+
+- Handover format: what context arrives with each booking, such as the thread, the pain mentioned and the questions asked.
+
+- Rejection rights: how you flag a meeting that does not meet the definition, and what happens next.
+
+- Compliance basics: separate sending domains, working unsubscribe, a suppression list and a physical postal address in every email.
+
+## Sources
+
+- Salesforce: State of Sales research (news story) (2022)
+
+- MarTech: B2B buyers want less sales contact (reporting Gartner survey) (2025)
+
+- The Bridge Group: SDR Metrics Report, tenure and ramp time (2025)
+
+- FTC: CAN-SPAM Act, A Compliance Guide for Business (2023, updated 2024)
+
+- Google: Email sender guidelines (2024)
+
+Want the short version for your business?
+
+Book a 30-minute call and we'll give you a realistic forecast and a fixed quote. Book a call →
+
+FAQ
+
+## Frequently asked questions
+
+What is B2B appointment setting?
+
+B2B appointment setting is the process of finding decision-makers who match your ideal customer profile, contacting them through cold email, LinkedIn, or phone, qualifying their interest, and booking them into sales meetings with your team.
+
+What does an appointment setter do?
+
+An appointment setter builds prospect lists, runs outreach, handles replies and objections, qualifies prospects against agreed criteria, and books meetings directly onto a sales rep's calendar with context notes.
+
+Is appointment setting the same as telemarketing?
+
+No. Modern B2B appointment setting is mostly multi-channel (cold email and LinkedIn first, phone sometimes) and is measured on qualified meetings rather than call volume.
+
+How much does appointment setting cost?
+
+Most B2B appointment-setting agencies charge $2,000–$6,000 per month on retainer, or roughly $100–$750+ per qualified meeting on a pay-per-meeting model.
+
+What is a good show rate for booked B2B meetings?
+
+There is no single public benchmark we trust, so measure your own. Track booked versus held meetings every week, and agree in writing who follows up on no-shows and whether a missed meeting counts toward the target.
+
+Can an appointment setter use my company domain to send cold email?
+
+We advise against it. Cold outreach should go from separate, authenticated sending domains so that spam complaints cannot harm the domain your customers and staff rely on. Replies can still be routed to your team.
+
+Keep reading
+
+## Related guides
+
+### How much does appointment setting cost in 2026?Read
+
+### Outsourced SDR vs in-house SDR: cost, ramp time, and resultsRead
+
+## Ready to fill your calendar with qualified meetings?
+
+Book a 30-minute strategy call. We'll map your ICP, show you the plan, and give you a realistic meeting forecast. No pressure, no long contracts.
+
+---
+
+Source: https://clearleads.co/blog/cold-email-reply-rate-benchmarks.html
+
+Home / Blog / What is a good cold email reply rate? 2026 benchmarks
+
+Benchmarks
+
+# What is a good cold email reply rate? 2026 benchmarks
+
+By the ClearLeads team · Updated December 2026 · 5 min read
+
+Realistic numbers for B2B outbound, why open rates mislead, and how to turn replies into meetings.
+
+A good B2B cold email reply rate is 5% or higher, with a positive reply rate of 2% or more. Average campaigns see 2–5% total replies. Open rates are unreliable because of mail privacy features, so track replies, positive replies, and meetings booked. Targeting, deliverability, relevance, a low-friction ask, and consistent follow-ups are the levers that move results.
+
+## B2B cold email benchmarks at a glance
+
+Metric | Weak | Average | Strong |
+
+Bounce rate | >5% | 2–5% | <2% |
+
+Total reply rate | <2% | 2–5% | 5–10%+ |
+
+Positive reply rate | <0.5% | 0.5–2% | 2–4%+ |
+
+Positive reply → meeting | <30% | 30–50% | 50%+ |
+
+These are practical ranges for well-targeted B2B campaigns; your numbers will vary by industry, seniority, and offer. Treat open rates with caution: privacy features in modern mail apps make them unreliable, so replies and meetings are the metrics to manage.
+
+## Why reply rate beats open rate
+
+Apple Mail Privacy Protection and image-blocking inflate or hide opens, so an "opened" email may never have been read. Replies and booked meetings can't be faked, which is why we report on those first.
+
+## The five levers that move reply rate
+
+- Targeting. The single biggest lever. A tight ICP list beats clever copy sent to the wrong people.
+
+- Deliverability. If you're in spam, nothing else matters. See how we land in the inbox.
+
+- Relevance. Reference a real trigger: a hire, a funding round, a tech change, a stated priority.
+
+- A low-friction ask. "Worth a look?" outperforms "Can we book 30 minutes Tuesday?" on a first touch.
+
+- Follow-ups. Most replies come from the first email, but follow-ups still add a big share (about 42% in Instantly's 2026 data). Stopping after one email leaves those on the table.
+
+## From reply rate to meetings
+
+A useful rule of thumb: 1,000 well-targeted emails at a 2% positive reply rate and a 50% booking rate produces about 10 meetings. Improve any of the three (list quality, positive reply rate, or how fast replies are handled) and meeting volume compounds.
+Fastest win: respond to positive replies within an hour. Speed to reply is one of the cheapest ways to lift the reply-to-meeting rate.
+
+## What do the big 2025 datasets actually say?
+
+Three large studies of 2024 and 2025 sending give a useful outside check on the ranges above. They measure different things, so read them side by side rather than picking the one that flatters you.
+
+Source | Sample | Average reply rate | Notes |
+
+Instantly, 2026 report | Billions of interactions, Jan to Dec 2025 | 3.43% | Top quartile 5.5%+, top tier 10.7%+ |
+
+Hunter, 2025 | 11 million emails sent in 2024 | 4.1% | Per campaign |
+
+Belkins, 2026 | 7.5 million emails sent in 2025 | 0.45% | Strict outreach to net-new contacts |
+
+The takeaway: a total reply rate of 3% to 4% is roughly the platform average, and 5% or more puts a campaign in the top quarter of Instantly's dataset. That supports the "average" and "strong" bands in our table.
+
+## Why do benchmark reports disagree so much?
+
+A gap between 0.45% and 4.1% looks like a contradiction, but it mostly comes down to definitions. Some reports divide replies by every email sent, including follow-ups. Others divide by contacts or by campaigns, and some include warm or semi-warm lists alongside true cold outreach.
+
+Before you compare your own number to any benchmark, check three things:
+
+- The denominator. Replies per contact will always look higher than replies per email sent.
+
+- What counts as a reply. Auto-replies, out-of-office messages and unsubscribe requests should be excluded.
+
+- The audience. Belkins found founders and owners replied at 0.57%, C-level at 0.42% and VPs at 0.32%, so a VP-heavy list will sit below a founder-heavy one.
+
+## How many follow-ups should a sequence have?
+
+Follow-ups matter, but the first email still does most of the work. Instantly's 2025 data shows 58% of all replies come from step one, with every later step together producing the other 42%. Hunter found campaigns with follow-ups averaged a 4.9% reply rate against 3% for campaigns without them.
+
+There is a ceiling, though. Hunter reports that unsubscribe rates grow after the third follow-up. In practice we plan for an opening email plus two or three follow-ups, spaced a few days apart, and we put real effort into the first message rather than relying on persistence.
+
+## Does sending to smaller lists really help?
+
+Yes, and the effect is large. In Hunter's data, campaigns with 50 recipients or fewer averaged a 5.8% reply rate, while campaigns with 1,000 or more recipients averaged 2.1%. Smaller campaigns are usually tighter segments with more relevant copy, which is the targeting lever from earlier in this post showing up in the numbers.
+
+This is why we split a large total list into small segments by role, industry or trigger event. Each segment gets its own angle, even if the underlying offer is the same.
+
+## What should you stop tracking?
+
+Open rate is the obvious one. Apple's Mail Privacy Protection downloads remote content in the background by default, according to Apple, 2025, which means tracking pixels can fire whether or not a person read the email. Hunter also found the average reply rate was lower for tracked campaigns, so turning tracking off can help rather than hurt.
+
+Bounce rate is worth keeping. Instantly advises keeping it below 2%, which matches the "strong" threshold in our benchmark table.
+
+## How to benchmark your own campaigns
+
+- Measure total replies, positive replies and meetings, per contact, per segment.
+
+- Compare each segment against your own previous results, not only against industry reports.
+
+- Give a campaign at least a few hundred contacts before drawing conclusions. Small samples swing wildly.
+
+- Change one variable at a time: list, opening line, offer or call to action.
+
+## Sources
+
+- Instantly: Cold Email Benchmark Report 2026 (2026, covering 2025 data)
+
+- Hunter: The State of Cold Email 2025 (2025)
+
+- Belkins: B2B cold email response rates, 2026 study (2026)
+
+- Apple: Mail Privacy Protection and Privacy (2025)
+
+Want the short version for your business?
+
+Book a 30-minute call and we'll give you a realistic forecast and a fixed quote. Book a call →
+
+FAQ
+
+## Frequently asked questions
+
+What is a good cold email reply rate?
+
+For targeted B2B cold email, a total reply rate of 5% or more is strong, and 2–5% is average. A positive reply rate (people expressing interest) of 2% or higher is a strong result.
+
+What is a good cold email open rate?
+
+Open rates are no longer reliable because of mail privacy features that pre-load images. Focus on reply rate, positive reply rate, and meetings booked instead.
+
+How many cold emails does it take to book a meeting?
+
+As a rough guide, around 100 well-targeted emails per meeting is achievable: 1,000 emails at a 2% positive reply rate with half of those booking produces about 10 meetings.
+
+Why do some cold email studies report reply rates below 1%?
+
+Mostly because of how they count. Belkins reported a 0.45% average across 7.5 million emails sent in 2025, counting strict outreach to net-new contacts, while Instantly reported 3.43% and Hunter 4.1% using different denominators and audiences. Always check whether a benchmark divides replies by emails sent, contacts or campaigns before comparing it to your own numbers.
+
+Should I turn off open tracking on cold emails?
+
+In most cases, yes. Apple Mail Privacy Protection downloads remote content in the background, so open data is unreliable, and Hunter's 2025 report found the average reply rate was lower for tracked campaigns. Track replies, positive replies and meetings instead.
+
+Keep reading
+
+## Related guides
+
+### Cold email deliverability: how we land in the inboxRead
+
+### Cold email vs LinkedIn outreach: which books more meetings?Read
+
+## Ready to fill your calendar with qualified meetings?
+
+Book a 30-minute strategy call. We'll map your ICP, show you the plan, and give you a realistic meeting forecast. No pressure, no long contracts.
+
+---
+
+Source: https://clearleads.co/blog/how-much-does-appointment-setting-cost.html
+
+Home / Blog / How much does appointment setting cost in 2026?
+
+Pricing
+
+# How much does appointment setting cost in 2026?
+
+By the ClearLeads team · Updated December 2026 · 6 min read
+
+Pricing models, real ranges, and how to work out whether the numbers make sense for your business.
+
+Appointment setting typically costs $2,000–$6,000 per month on a retainer, or roughly $100–$750+ per qualified meeting on a pay-per-meeting model. The right number depends on your target volume, how hard your market is to reach, and how many channels you run. The metric that matters most is cost per qualified meeting measured against your average deal value.
+
+## The three ways appointment setting is priced
+
+Almost every agency uses one of three pricing models. Knowing which you're being quoted matters more than the headline number.
+
+Model | Typical range | Best when |
+
+Monthly retainer | $2,000–$6,000 / mo | You want predictable volume and full-funnel ownership |
+
+Pay-per-meeting | $100–$750+ / meeting | You want to pay purely for output (watch qualification rules) |
+
+Hybrid (base + per-meeting) | $1,500 base + $75–$150 / meeting | You want aligned incentives and some cost predictability |
+
+A pure retainer aligns the agency with building a durable system; pay-per-meeting shifts risk to the agency but can incentivise loosely-qualified bookings unless the criteria are airtight. Hybrids try to get the best of both.
+
+## What actually drives the price
+
+- Target volume. More meetings means more sending infrastructure, data, and reply handling.
+
+- Market difficulty. Reaching CFOs at enterprises costs more per meeting than reaching founders at startups.
+
+- Channels. Email-only is cheaper than a multi-channel email + LinkedIn program.
+
+- Data. Niche or hard-to-source ICPs raise list-building cost.
+
+## How to calculate your real cost per meeting
+
+Divide the total monthly cost by qualified meetings booked. A $4,000 retainer that produces 20 qualified meetings is $200 per meeting. Then compare that to what a meeting is worth: if your average deal is $15,000 and you close 1 in 5 meetings, each meeting is worth $3,000 in expected revenue, making $200 an easy trade.
+Rule of thumb: if your cost per qualified meeting is under 10% of your average deal value, outbound is almost always worth scaling.
+
+## Watch-outs when comparing quotes
+
+- Is inbox infrastructure and warm-up included, or billed separately?
+
+- How is a "qualified meeting" defined, and who replaces no-shows?
+
+- Is there a long lock-in, or month-to-month after ramp?
+
+- Are you paying for leads, or for booked meetings? They're not the same.
+
+## Why do published per-meeting prices vary so much?
+
+Most agencies quote privately, but the few that publish prices show how wide the market is. Belkins lists pay-per-appointment pricing that starts at $750 per appointment, with a one-time $1,500 setup fee and a minimum package of 10 appointments (Belkins, 2026). That sits well above the $100 to $400 range lower-cost providers often quote.
+
+The gap usually comes down to what counts as a meeting. Belkins only counts appointments that meet criteria agreed before launch, and states that no-shows do not count against the package. A cheaper quote that bills for every booked slot, shown or not, can end up costing more per conversation you actually have.
+
+Other agencies avoid per-meeting pricing altogether. SalesHive, for example, states it does not price by the meeting and instead charges one flat monthly fee for managed programs, with tooling included (SalesHive, 2026). Neither approach is wrong. You just need to compare them on the same unit.
+
+## What does the in-house alternative cost per meeting?
+
+The honest benchmark for any agency quote is what it would cost to book the same meetings yourself. The Bridge Group's 2025 report puts median SDR on-target earnings at $80,000, split roughly $55,000 base and $25,000 variable (The Bridge Group, 2025). The same report found average ramp time of 3.0 months and median annual attrition of 40%.
+
+Pay is not the whole cost. Across US private industry, benefits make up 30.0% of total employer compensation costs, according to the Bureau of Labor Statistics (BLS, 2026). Applied to $80,000 in pay, that implies roughly $114,000 a year in total compensation, before tools. A single Sales Navigator Core licence alone lists at $1,079.88 a year (LinkedIn, 2026).
+
+## Illustrative example: cost per held meeting
+
+The table below is an illustrative example, not a forecast or a quote. It assumes 12 held meetings a month under every model so the pricing structures can be compared on the same unit.
+
+Model (illustrative) | Monthly cost | Held meetings | Cost per held meeting |
+
+Retainer at $4,000 / month | $4,000 | 12 | $333 |
+
+Hybrid: $1,500 base + $100 per meeting | $2,700 | 12 | $225 |
+
+Pay-per-appointment at $750 (no-shows excluded) | $9,000 | 12 | $750, plus setup |
+
+In-house SDR after ramp (~$114,000 pay and benefits, plus tools) | About $9,600 | 12 | About $800 |
+
+Change the meeting count and the order can flip. A retainer that produces only 5 held meetings costs $800 each. A pay-per-meeting deal never costs more than its rate, which is why it suits buyers who value certainty over unit price.
+
+## How should you budget for the first 90 days?
+
+Whichever model you pick, the first month or two is rarely representative. Domains need warming, lists need testing and messaging needs a few rounds of iteration. We suggest budgeting for at least one full quarter before judging cost per meeting.
+
+- Month 1: setup, inbox warm-up, list building and first sends. Expect few or no meetings.
+
+- Month 2: first replies and meetings. Track cost per held meeting, not per booked meeting.
+
+- Month 3: enough data to see which segments and messages convert. This is the fair point to compare against your in-house benchmark.
+
+For reference, our own managed appointment setting is priced as a $2,000 to $6,000 monthly retainer. Whoever you talk to, ask them to show the same maths: total monthly cost, expected held meetings, and what happens to meetings that do not show.
+
+## Sources
+
+- Belkins: Pay-per-appointment lead generation (accessed 2026)
+
+- SalesHive: Pricing (2026)
+
+- The Bridge Group: 2025 SDR Models and Metrics Report (2025)
+
+- U.S. Bureau of Labor Statistics: Employer Costs for Employee Compensation, September 2026 (2026)
+
+- LinkedIn: Sales Navigator compare plans (2026)
+
+Want the short version for your business?
+
+Book a 30-minute call and we'll give you a realistic forecast and a fixed quote. Book a call →
+
+FAQ
+
+## Frequently asked questions
+
+How much does appointment setting cost per month?
+
+Most B2B appointment-setting retainers run between $2,000 and $6,000 per month, depending on meeting volume, market difficulty, and how many channels you use. Pay-per-meeting deals typically range from about $100 to $750 or more per qualified meeting.
+
+Is pay-per-meeting cheaper than a retainer?
+
+Not necessarily. Pay-per-meeting shifts risk to the agency but can cost more per booking and can incentivise loose qualification. A retainer usually produces a lower cost per meeting once the system matures, provided volume is there.
+
+What's a good cost per qualified meeting?
+
+If your cost per qualified meeting is under about 10% of your average deal value, the economics work well. For a $15,000 average deal, anything under roughly $1,500 per meeting is healthy, and most programs come in far below that.
+
+Do I pay for no-show meetings?
+
+It depends on the contract. Some pay-per-appointment agencies, such as Belkins, state that no-shows do not count against your package, while others bill for every booked slot. Ask how no-shows are handled and compare quotes on cost per held meeting.
+
+Is there usually a setup fee for appointment setting?
+
+Often, yes. Published examples include a one-time $1,500 setup fee on top of per-appointment pricing. Setup typically covers domains, inbox warm-up, list building and messaging, so ask whether it is included in a retainer or billed separately.
+
+Keep reading
+
+## Related guides
+
+### Cold email vs LinkedIn outreach: which books more meetings?Read
+
+### Cold email deliverability: how we land in the inboxRead
+
+## Ready to fill your calendar with qualified meetings?
+
+Book a 30-minute strategy call. We'll map your ICP, show you the plan, and give you a realistic meeting forecast. No pressure, no long contracts.
+
+---
+
+Source: https://clearleads.co/blog/cold-email-vs-linkedin-outreach.html
+
+Home / Blog / Cold email vs LinkedIn outreach: which books more meetings?
+
+Strategy
+
+# Cold email vs LinkedIn outreach: which books more meetings?
+
+By the ClearLeads team · Updated December 2026 · 5 min read
+
+How the two biggest outbound channels compare, and why the smartest teams stop choosing between them.
+
+Cold email books more meetings at scale thanks to far greater reach, while LinkedIn outreach earns higher reply rates and trust per message. Email offers the lowest cost per meeting at volume; LinkedIn converts considered, high-value buyers. The highest-performing programs run both channels together in a coordinated sequence rather than picking one.
+
+## Reach and volume
+
+Cold email wins on raw scale. A well-run program can contact thousands of prospects a month across multiple inboxes. LinkedIn is capped by platform limits (LinkedIn restricts accounts that send too many invitations, so a safe pace is a modest number each week), so its ceiling is lower but its touches are warmer.
+
+## Reply rates and trust
+
+LinkedIn messages usually see higher reply rates (recent studies put them around 7–10%) because there's a face, a profile, and social proof attached. Cold email reply rates are lower per message (around 3–4% total replies on average) but the far larger volume often produces more total conversations.
+
+Factor | Cold email | LinkedIn outreach |
+
+Monthly reach | Very high (1,000s) | Limited (100s) |
+
+Reply rate | ~3–4% (all replies) | ~7–10% |
+
+Trust / warmth | Lower | Higher |
+
+Cost to scale | Low per contact | Higher per contact |
+
+Setup complexity | Higher (deliverability) | Lower |
+
+## Cost per meeting
+
+Because email scales cheaply, its cost per meeting is usually lower at volume. LinkedIn costs more per touch but can convert considered, high-value buyers who would ignore a cold email, so on big deals its cost per meeting can be very competitive.
+
+## The real answer: use both
+
+The framing "email vs LinkedIn" is a trap. The best-performing outbound sequences touch a prospect on both channels: an email lands, a LinkedIn connection reinforces it, a follow-up references the earlier touch. Running both gives each buyer more than one way to notice you, and different buyers respond to different first touches.
+Bottom line: lead with email for reach, layer LinkedIn for trust, and sequence them together. That combination beats any single channel.
+
+## What do the latest LinkedIn outreach benchmarks show?
+
+Two large datasets from 2025 and 2026 give a clearer picture of LinkedIn performance than the figures that usually circulate. Both come from outreach tool vendors, so treat them as directional, but the sample sizes are large.
+
+Source | Sample | Connection acceptance | Reply rate |
+
+Expandi, 2026 | 13.2 million requests, May 2025 to April 2026 | 28.5% | 10.4% of outbound messages |
+
+Belkins, 2026 | 15 million+ touchpoints, 2025 campaigns | 26% average | 7.2% overall |
+
+For comparison, Instantly's 2026 report puts the average cold email reply rate at 3.43% across 2025 sending. On the surface LinkedIn replies look two to three times higher. LinkedIn itself claims InMails get 3X higher response rates than emails (LinkedIn, 2025), though it does not publish the underlying data on that page.
+
+## Are LinkedIn and email reply rates really comparable?
+
+Not directly. A LinkedIn reply rate is usually measured on messages sent to people who already accepted your connection request. An email reply rate is measured against everyone you emailed. To compare fairly, multiply through the acceptance step.
+
+Using Expandi's averages: 100 connection requests produce about 28 accepted connections, and a 10.4% reply rate on those gives roughly 3 replies. That is close to the cold email average per contact. The difference is volume and cost: email can reach thousands of contacts a month from a set of inboxes, while LinkedIn throughput per profile is limited.
+
+## How many LinkedIn invitations can you safely send?
+
+LinkedIn does not publish a number. Its help centre says that it limits invitations and that accounts can be restricted when someone sends many invitations in a short time, or when many invitations are ignored, left pending or marked as spam. Most restrictions lift within one week (LinkedIn Help, 2026).
+
+A few other official rules are worth knowing:
+
+- Free and Basic members can add a personalised note to five connection requests per month; Premium members have no such cap (LinkedIn Help, 2026).
+
+- If you withdraw an invitation, you cannot resend it to the same person for up to three weeks.
+
+- LinkedIn does not permit unauthorised third-party software, and using it can lead to account restriction (LinkedIn Help, 2026).
+
+Lower volume also tends to perform better. A PhantomBuster survey of sales professionals found reps who send fewer than 25 connection requests per week are nearly twice as likely to reach a 40%+ acceptance rate (PhantomBuster, 2026).
+
+## Should a connection request include a note?
+
+It depends on what you are measuring. Belkins found requests with a personalised note had a 25.3% connection rate and an 8.2% reply rate, while requests without a note had a 27.6% connection rate and a 5.3% reply rate. A note slightly lowers acceptance but lifts replies, which is the number that leads to meetings.
+
+Keep notes short and specific. Reference something real about the person or their company, and do not pitch in the invitation itself.
+
+## How we decide the split between channels
+
+- Large, well-defined market: lead with email for reach, and add LinkedIn for the accounts that engage.
+
+- Small list of high-value accounts: give LinkedIn a bigger role, because each conversation is worth more and volume limits matter less.
+
+- Senior buyers who rarely answer email: use LinkedIn to build familiarity first, with profile views and comments, then email.
+
+- Either way: keep both channels in one sequence and one CRM view, so a reply on one channel stops the other.
+
+Email also carries its own rules. Gmail requires a spam rate below 0.3% for all senders (Google, 2024), so pushing extra volume through email to make up for LinkedIn limits is not free.
+
+## Sources
+
+- Expandi: The State of LinkedIn Outreach H2 2026 (2026)
+
+- Belkins: LinkedIn B2B outreach statistics, 2026 study (2026)
+
+- Instantly: Cold Email Benchmark Report 2026 (2026)
+
+- LinkedIn Sales Solutions: Improve InMail response rates (2025)
+
+- LinkedIn Help: Types of restrictions for sending invitations (2026)
+
+- LinkedIn Help: Invitation limit reached (2026)
+
+- LinkedIn Help: Prohibited software and extensions (2026)
+
+- PhantomBuster: LinkedIn prospecting industry report 2026 (2026)
+
+- Google: Email sender guidelines (2024)
+
+Want the short version for your business?
+
+Book a 30-minute call and we'll give you a realistic forecast and a fixed quote. Book a call →
+
+FAQ
+
+## Frequently asked questions
+
+Which books more meetings, cold email or LinkedIn?
+
+At volume, cold email usually books more total meetings because it reaches far more prospects. LinkedIn books fewer but often higher-trust meetings. Running both in a coordinated sequence beats either channel alone.
+
+Is LinkedIn outreach better for high-value deals?
+
+Often yes. For considered, high-ticket B2B purchases, the trust and personalisation of LinkedIn can convert buyers who would ignore a cold email, making its cost per meeting competitive despite lower volume.
+
+Can you run cold email and LinkedIn at the same time?
+
+Yes, and you should. Coordinated multi-channel sequences (an email plus a LinkedIn touch that reference each other) reliably outperform single-channel outreach.
+
+What is a good LinkedIn connection acceptance rate?
+
+Large 2025 to 2026 datasets put the average at around 26% to 28.5% (Belkins and Expandi). Anything above 30% is better than average, and tight targeting with low weekly volume is the most reliable way to push it higher.
+
+Does LinkedIn limit how many connection requests I can send?
+
+Yes, but it does not publish an exact number. LinkedIn may restrict accounts that send many invitations in a short time or have many ignored or pending invitations, and these restrictions usually last about a week. Free accounts can also add a personalised note to only five requests per month.
+
+Keep reading
+
+## Related guides
+
+### How much does appointment setting cost in 2026?Read
+
+### Cold email deliverability: how we land in the inboxRead
+
+## Ready to fill your calendar with qualified meetings?
+
+Book a 30-minute strategy call. We'll map your ICP, show you the plan, and give you a realistic meeting forecast. No pressure, no long contracts.
+
+---
+
+Source: https://clearleads.co/blog/cold-email-deliverability.html
+
+Home / Blog / Cold email deliverability: how we land in the inbox
+
+Deliverability
+
+# Cold email deliverability: how we land in the inbox
+
+By the ClearLeads team · Updated December 2026 · 6 min read
+
+The infrastructure and sending discipline that decides whether your outreach is ever seen.
+
+Cold email deliverability depends on sender reputation, not clever wording. Landing in the primary inbox requires dedicated warmed domains, full SPF/DKIM/DMARC authentication, low sending volume per inbox, rigorously verified lists, and human-sounding copy that earns replies. Get those right and monitor them continuously, and spam placement stops being your bottleneck.
+
+## Why cold email lands in spam
+
+Spam placement is rarely about the words in one email. It's about sender reputation: sending from an unwarmed domain, missing authentication, blasting too much volume from one inbox, or triggering spam complaints. Fix the reputation and placement follows.
+
+## The setup that keeps you in the inbox
+
+- Use dedicated domains. Never send cold email from your primary domain. Register separate lookalike domains so your main reputation is never at risk.
+
+- Warm every inbox. Ramp sending gradually over 2–3 weeks so mailbox providers learn the inbox is a real human, not a blaster.
+
+- Authenticate properly. Configure SPF, DKIM, and DMARC on every sending domain. Missing records are an instant credibility hit.
+
+- Keep volume-per-inbox low. Spread sending across multiple inboxes rather than pushing high volume through one. Low and steady beats high and spiky.
+
+- Send to verified lists. Bounces destroy reputation. Triple-verify data and keep bounce rates under 2%.
+
+- Write like a human. Short, specific, low-link messages that earn replies. Engagement is itself a positive deliverability signal.
+
+## Monitor, don't set-and-forget
+
+Deliverability drifts. We monitor inbox placement, reply rates, and spam signals continuously, rotate inboxes, and pull back volume the moment metrics dip, before it becomes a problem you can see in booked meetings.
+The one-line version: dedicated warmed domains + full authentication + low per-inbox volume + verified lists + human copy = the primary inbox.
+
+## What do Gmail, Yahoo and Outlook now require from senders?
+
+Since 2024 the three largest mailbox providers have published hard rules for senders, and they enforce them. Most of the strictest rules apply to high-volume senders, but the baseline applies to everyone.
+
+Provider | Who it applies to | Key requirements | Enforcement |
+
+Gmail | All senders, with extra rules at about 5,000 messages a day to personal Gmail accounts | All: SPF or DKIM, spam rate below 0.3%. Bulk: SPF, DKIM and DMARC, plus one-click unsubscribe on marketing mail | From February 2024, with stricter enforcement from November 2025 |
+
+Yahoo | Bulk senders | SPF and DKIM; DMARC of at least p=none; honour unsubscribes within 2 days; spam rate below 0.3% | From February 2024 |
+
+Outlook.com | Domains sending over 5,000 emails a day to consumer addresses | SPF and DKIM must pass; DMARC of at least p=none, aligned with SPF or DKIM | Non-compliant mail sent to Junk from 5 May 2025 |
+
+Sources: Google, 2024, Yahoo, 2024, Microsoft, 2025.
+
+## If we send under 5,000 a day, do these rules still matter?
+
+Yes, for three reasons. First, Gmail's baseline rules (authentication and a spam rate below 0.3%) apply to all senders, not only bulk ones. Second, Google counts messages from the same primary domain together, so spreading volume across subdomains of one domain does not reset the count. Third, according to Google's sender FAQ, 2025, a sender that crosses the threshold once is treated as a bulk sender permanently.
+
+Google also says that since November 2025, non-compliant traffic can face temporary and permanent rejections. A rejection is worse than a spam folder: the email never arrives at all. We set up every sending domain to the bulk standard from day one, whatever its volume.
+
+## What does DMARC alignment mean in practice?
+
+Passing SPF or DKIM is not enough on its own. DMARC checks that the domain in the visible "From" address matches the domain that SPF or DKIM authenticated. Microsoft's rules require DMARC to align with SPF or DKIM, and preferably both.
+
+A common failure is a sending tool that signs DKIM with its own domain rather than yours. Everything looks authenticated, but DMARC fails. Check the headers of a test email and confirm the DKIM "d=" domain matches your sending domain.
+
+## What spam complaint rate is safe?
+
+Google's guidance is to keep the spam rate reported in Postmaster Tools below 0.10% and never reach 0.30% or higher. At 0.3%, that is three complaints per 1,000 emails, which a single poorly targeted list can produce in a day. For cold outreach we treat 0.1% as the working ceiling and pause a domain if it approaches that level.
+
+The fastest ways to keep complaints low are the same levers that lift replies: tight targeting, a relevant reason for writing, and an easy way to opt out. Yahoo asks bulk senders to honour unsubscribes within 2 days; we remove opt-outs on the same day.
+
+## What bounce rate should you aim for?
+
+Lower than many teams think. Instantly's 2026 benchmark report advises keeping bounce rates below 2%, and ideally much lower. Microsoft's guidance also asks senders to remove invalid addresses regularly to reduce bounces and complaints.
+
+Verify every list just before sending, not weeks earlier. People change jobs and mailboxes are closed, so data that verified cleanly last quarter can bounce today.
+
+## A monthly deliverability checklist
+
+- Confirm SPF, DKIM and DMARC pass and align on every sending domain.
+
+- Review spam rate in Google Postmaster Tools for each domain.
+
+- Check bounce rate per inbox and per list source.
+
+- Confirm the unsubscribe process works and opt-outs are suppressed across all inboxes.
+
+- Send seed tests to Gmail, Outlook and Yahoo addresses and check folder placement.
+
+- Retire or rest any inbox whose reply rate drops sharply against its peers.
+
+## Sources
+
+- Google: Email sender guidelines (2024)
+
+- Google: Email sender guidelines FAQ (2025)
+
+- Yahoo: Sender best practices (2024)
+
+- Microsoft: Strengthening the email ecosystem, Outlook's new requirements for high-volume senders (2025)
+
+- Instantly: Cold Email Benchmark Report 2026 (2026)
+
+Want the short version for your business?
+
+Book a 30-minute call and we'll give you a realistic forecast and a fixed quote. Book a call →
+
+FAQ
+
+## Frequently asked questions
+
+Why does my cold email go to spam?
+
+Usually because of poor sender reputation: an unwarmed domain, missing SPF/DKIM/DMARC authentication, too much volume from one inbox, or high bounce rates from unverified lists. Fixing the setup fixes placement.
+
+How long does inbox warm-up take?
+
+About two to three weeks. Warm-up gradually increases sending volume so mailbox providers recognise the inbox as legitimate. Skipping it is the fastest way into the spam folder.
+
+Should I send cold email from my main domain?
+
+No. Always use dedicated, separately-registered lookalike domains so that any reputation impact never touches your primary domain and its normal business email.
+
+Do Google's bulk sender rules apply if I send fewer than 5,000 emails a day?
+
+Some of them do. Gmail requires SPF or DKIM and a spam rate below 0.3% from all senders. Google also counts all mail from the same primary domain together, and a domain that crosses roughly 5,000 messages a day to personal Gmail accounts once is treated as a bulk sender permanently.
+
+What happens if my domain fails Outlook's sender requirements?
+
+Since 5 May 2025, Outlook.com routes mail from high-volume domains that fail its SPF, DKIM and DMARC requirements to the Junk folder. Microsoft has said it plans to move to outright rejection later, with the error code 550 5.7.515.
+
+Keep reading
+
+## Related guides
+
+### Cold email vs LinkedIn outreach: which books more meetings?Read
+
+### How much does appointment setting cost in 2026?Read
+
+## Ready to fill your calendar with qualified meetings?
+
+Book a 30-minute strategy call. We'll map your ICP, show you the plan, and give you a realistic meeting forecast. No pressure, no long contracts.

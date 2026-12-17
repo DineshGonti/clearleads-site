@@ -301,6 +301,14 @@ section { padding: 76px 0; }
 .article table { width:100%; border-collapse: collapse; margin: 20px 0; font-size: .98rem; }
 .article th, .article td { border: 1px solid var(--line); padding: 12px 14px; text-align: left; }
 .article th { background: var(--bg-soft); color: var(--ink); }
+.article ol.sources li { font-size: .92rem; color: var(--muted); word-break: break-word; }
+.article p a[target="_blank"] { text-decoration: underline; text-underline-offset: 3px; }
+.prose h2 { margin-top: 36px; }
+.prose h2:first-child { margin-top: 0; }
+.prose h3 { margin-top: 24px; }
+.prose p, .prose li { font-size: 1.05rem; color: var(--body); }
+.prose ul { padding-left: 22px; }
+.prose li { margin-bottom: 8px; }
 .callout { background: var(--bg-soft2); border-radius: 12px; padding: 20px 22px; margin: 24px 0; }
 
 /* Booking / contact */

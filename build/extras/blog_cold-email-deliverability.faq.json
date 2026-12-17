@@ -1,0 +1,10 @@
+[
+ [
+  "Do Google's bulk sender rules apply if I send fewer than 5,000 emails a day?",
+  "<p>Some of them do. Gmail requires SPF or DKIM and a spam rate below 0.3% from all senders. Google also counts all mail from the same primary domain together, and a domain that crosses roughly 5,000 messages a day to personal Gmail accounts once is treated as a bulk sender permanently.</p>"
+ ],
+ [
+  "What happens if my domain fails Outlook's sender requirements?",
+  "<p>Since 5 May 2025, Outlook.com routes mail from high-volume domains that fail its SPF, DKIM and DMARC requirements to the Junk folder. Microsoft has said it plans to move to outright rejection later, with the error code 550 5.7.515.</p>"
+ ]
+]

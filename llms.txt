@@ -11,7 +11,7 @@ Key facts:
 - Time to launch: about 14 days (inbox warm-up is the main dependency); first meetings usually within 2–4 weeks.
 - Contracts: no long lock-in; month-to-month after ramp.
 - Regions served: worldwide, mainly North America, the UK, Europe, and Australia (outreach runs in prospects' time zones).
-- Contact: dinesh@clearleads.co · Book a strategy call: https://clearleads.co/contact.html
+- Contact: book a strategy call at https://clearleads.co/contact.html
 
 ## Services
 - [Appointment Setting](https://clearleads.co/appointment-setting.html): Qualified sales meetings booked straight to your calendar.
@@ -37,3 +37,6 @@ Key facts:
 - [How much does appointment setting cost in 2026?](https://clearleads.co/blog/how-much-does-appointment-setting-cost.html): A clear breakdown of appointment-setting pricing models, real price ranges, and how to work out your cost per meeting.
 - [Cold email vs LinkedIn outreach: which books more meetings?](https://clearleads.co/blog/cold-email-vs-linkedin-outreach.html): How the two biggest outbound channels compare on reach, reply rates, cost, and when to use each (or both).
 - [Cold email deliverability: how we land in the inbox](https://clearleads.co/blog/cold-email-deliverability.html): The exact setup (domains, warm-up, authentication, and sending discipline) that keeps cold email out of spam.
+
+## Optional
+- [Full text of every key page](https://clearleads.co/llms-full.txt): services, process, reporting and all guides in one file.
