@@ -672,3 +672,13 @@ form.lead input:focus, form.lead select:focus, form.lead textarea:focus { outlin
   .foot-grid { grid-template-columns: 1fr; }
   .hero-inner { padding-top: 56px; padding-bottom: 56px; }
 }
+
+/* legal pages, business details */
+mark.ph { background: #FFE58A; color: #000; padding: 0 4px; border-radius: 4px; }
+.legal p, .legal li { font-size: 1rem; }
+.biz-card { border: 1px solid var(--line); border-radius: 14px; padding: 8px 22px; background: #fff; }
+.biz-card > div { display: grid; grid-template-columns: 110px 1fr; gap: 14px; padding: 12px 0; border-bottom: 1px solid var(--line); color: var(--body); }
+.biz-card > div:last-child { border-bottom: 0; }
+.biz-card .k { font-family: var(--mono); font-size: .74rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+.foot-legal a { color: inherit; }
+@media (max-width: 560px) { .biz-card > div { grid-template-columns: 1fr; gap: 2px; } }

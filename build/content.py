@@ -1031,6 +1031,18 @@ def build_contact():
     </div>
   </div>
 </section>
+<section>
+  <div class="container narrow">
+    <span class="eyebrow">Business details</span>
+    <h2>Contact ClearLeads</h2>
+    <div class="biz-card mt-2">
+      <div><span class="k">Email</span><a href="mailto:{b.biz("contact_email")}">{b.biz("contact_email")}</a></div>
+      <div><span class="k">Business</span>{b.biz("legal_name")}, a sole proprietorship of {b.biz("proprietor")}</div>
+      <div><span class="k">GSTIN</span>{b.biz("gstin")}</div>
+      <div><span class="k">Address</span>{b.biz("address")}</div>
+    </div>
+  </div>
+</section>
 {faq_block(faqs)}
 '''
     page("contact.html",
@@ -1514,7 +1526,8 @@ AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-Searc
 def build_meta_files():
     urls = [("", "1.0", "weekly"), ("services.html", "0.9", "monthly"), ("how-it-works.html", "0.8", "monthly"),
             ("results.html", "0.8", "monthly"), ("about.html", "0.7", "monthly"),
-            ("contact.html", "0.9", "monthly"), ("blog/", "0.8", "weekly")]
+            ("contact.html", "0.9", "monthly"), ("blog/", "0.8", "weekly"),
+            ("terms.html", "0.3", "yearly"), ("privacy.html", "0.3", "yearly"), ("refund-policy.html", "0.3", "yearly")]
     urls += [(f"{s}.html", "0.9", "monthly") for s, *_ in SERVICES]
     items = ""
     for u, pri, freq in urls:
@@ -1553,7 +1566,7 @@ Key facts:
 - Time to launch: about 14 days (inbox warm-up is the main dependency); first meetings usually within 2–4 weeks.
 - Contracts: no long lock-in; month-to-month after ramp.
 - Regions served: worldwide, mainly North America, the UK, Europe, and Australia (outreach runs in prospects' time zones).
-- Contact: book a strategy call at {SITE}/{BOOK}
+- Contact: {b.BUSINESS['contact_email']} · Book a strategy call: {SITE}/{BOOK}\n- Business: {b.BUSINESS['legal_name']}, a sole proprietorship of {b.BUSINESS['proprietor']}, {b.BUSINESS['address']} (GSTIN {b.BUSINESS['gstin']})
 
 ## Services
 {svc}
@@ -1627,6 +1640,159 @@ def build_404():
     print("wrote 404.html")
 
 # ------------------------------------------------------------------
+LEGAL_UPDATED = "2026-12-19"
+
+def _legal_contact():
+    phone = b.biz("phone", optional=True)
+    return f'''<p><strong>{b.biz("legal_name")}</strong> (sole proprietorship of {b.biz("proprietor")})<br>
+GSTIN: {b.biz("gstin")}<br>
+Address: {b.biz("address")}<br>
+Email: {b.biz("contact_email")}{"<br>Phone: " + phone if phone else ""}</p>'''
+
+def _legal_page(slug, title, seo_title, meta, body_html):
+    body = f'''
+<article>
+<section class="article-head">
+<div class="container crumb"><a href="./">Home</a> / {title}</div>
+  <div class="container article">
+    <h1>{title}</h1>
+    <p class="meta">Last updated <time datetime="{LEGAL_UPDATED}">{human_date(LEGAL_UPDATED)}</time></p>
+  </div>
+</section>
+<section style="padding-top:0">
+  <div class="container article legal">
+    {body_html}
+    <h2>Contact us</h2>
+    {_legal_contact()}
+  </div>
+</section>
+</article>
+'''
+    page(f"{slug}.html", seo_title, meta, body, crumbs=[(title, f"{slug}.html")])
+
+def build_legal():
+    _legal_page("terms", "Terms of service",
+        "Terms of Service | ClearLeads B2B Lead Generation & Data",
+        "The terms that apply when you work with ClearLeads for appointment setting, outbound, lead lists, web scraping and data services: fees, payment, delivery and liability.",
+f'''<p>These terms apply to every service ClearLeads provides: appointment setting, AI SDR, cold email and LinkedIn outreach, lead lists, data extraction and web scraping, database reactivation and outbound system setup. ClearLeads is a trade name of {b.biz("legal_name")}, a sole proprietorship of {b.biz("proprietor")} registered in India ("ClearLeads", "we", "us"). By signing a proposal, paying an invoice or using our services, you ("the client") agree to these terms.</p>
+
+<h2>1. Our services</h2>
+<p>The exact scope, deliverables, volumes, start date and price for each engagement are set out in a written proposal, order form or email that you approve (the "proposal"). If the proposal and these terms conflict, the proposal wins for that engagement.</p>
+
+<h2>2. Fees, invoices and payment</h2>
+<ul>
+<li>Monthly retainers are invoiced in advance at the start of each billing month. One-off projects (such as lead lists, scraping projects or system setup) are invoiced as stated in the proposal, usually in full or in part before work starts.</li>
+<li>Invoices are due within 7 days unless the proposal says otherwise. We may pause work on overdue accounts.</li>
+<li>Clients in India are invoiced in INR plus GST at the applicable rate. Clients outside India are invoiced in the agreed foreign currency as an export of services.</li>
+<li>You can pay by bank transfer or by card, UPI or net banking through our payment gateway. Gateway or bank charges on your side are yours to bear.</li>
+</ul>
+
+<h2>3. What we need from you</h2>
+<ul>
+<li>Accurate information about your offer, ideal customer profile and what counts as a qualified meeting.</li>
+<li>Timely approval of target lists and messaging. Nothing is sent in your name before you approve it.</li>
+<li>Access to the calendars, CRM or tools named in the proposal, and someone available to take booked meetings.</li>
+<li>Confirmation that you are entitled to sell what you offer and that any data you give us was collected lawfully.</li>
+</ul>
+
+<h2>4. Results</h2>
+<p>We work to the targets and forecasts agreed in the proposal and report on them every week. Outbound results depend on your market, offer and follow-through, so unless the proposal states a specific guarantee (for example, replacing no-show meetings), we do not guarantee a number of replies, meetings, deals or revenue.</p>
+
+<h2>5. Data and compliance</h2>
+<ul>
+<li>We source business contact data from public and licensed sources, verify it, and use it only for your agreed campaigns and deliverables.</li>
+<li>We run outreach in line with applicable laws, including India's Digital Personal Data Protection Act 2023, the US CAN-SPAM Act, and UK and EU data protection and e-privacy rules where they apply. Every cold email includes a way to opt out, and opt-outs are honoured.</li>
+<li>Web scraping covers publicly available information only. We do not bypass logins, paywalls or technical access controls.</li>
+<li>You are responsible for how you use lead lists and data we deliver after delivery, including compliance with the laws that apply to your own outreach.</li>
+</ul>
+
+<h2>6. Ownership</h2>
+<p>Once paid for, the deliverables made for you (lead lists, datasets, copy, sequences, reports and playbooks) are yours to use in your business. We keep ownership of our own tools, templates, scrapers, AI agents and methods, and may reuse general know-how that does not contain your confidential information.</p>
+
+<h2>7. Confidentiality</h2>
+<p>Each side will keep the other's non-public business information confidential and use it only for the engagement. This does not cover information that is already public or that the law requires to be disclosed.</p>
+
+<h2>8. Term and cancellation</h2>
+<p>Retainers run for the initial period stated in the proposal and then continue month to month. After the initial period, either side can end a retainer with written notice by email before the next billing date. Refunds and cancellations are covered by our <a href="refund-policy.html">refund and cancellation policy</a>.</p>
+
+<h2>9. Liability</h2>
+<p>To the extent the law allows, our total liability for any engagement is limited to the fees you paid us for that engagement in the three months before the claim. Neither side is liable for indirect or consequential losses such as lost profits or lost opportunities.</p>
+
+<h2>10. Governing law</h2>
+<p>These terms are governed by the laws of India. Courts at {b.biz("jurisdiction")} have exclusive jurisdiction over any dispute.</p>
+
+<h2>11. Changes</h2>
+<p>We may update these terms. The version in force when you sign a proposal applies to that engagement, and the date at the top of this page shows the latest update.</p>''')
+
+    _legal_page("privacy", "Privacy policy",
+        "Privacy Policy | How ClearLeads Collects and Uses Data",
+        "How ClearLeads collects, uses and protects personal data from website visitors, clients and B2B prospects, and how to exercise your rights or opt out at any time.",
+f'''<p>This policy explains how {b.biz("legal_name")} ("ClearLeads", "we", "us"), a sole proprietorship of {b.biz("proprietor")} in India, handles personal data. It covers visitors to clearleads.co, our clients, and the business contacts we reach on our clients' behalf.</p>
+
+<h2>1. Data we collect on this website</h2>
+<ul>
+<li><strong>Contact form:</strong> your name, work email, company and message. The form is processed by Web3Forms, which forwards it to us by email.</li>
+<li><strong>Call booking:</strong> when you book a call, Google Calendar appointment scheduling collects your name, email and chosen time, plus any answers you give.</li>
+<li><strong>Technical data:</strong> our host (GitHub Pages) and font provider (Google Fonts) receive standard request data such as your IP address and browser type when pages load.</li>
+<li>We do not currently use advertising or analytics cookies. If we add analytics later, we will update this policy and ask for consent where the law requires it.</li>
+</ul>
+
+<h2>2. Client data</h2>
+<p>When you work with us, we hold the contact, billing and project details needed to deliver the service, invoice you and meet our tax and legal record-keeping duties.</p>
+
+<h2>3. Business prospect data</h2>
+<p>To run campaigns and build lead lists, we process business contact details such as name, job title, company, work email and public profile links. This data comes from public sources, company websites and licensed data providers. We use it only for business-to-business outreach and deliverables relevant to a person's role. Anyone we contact can opt out at any time, by replying to our email or writing to us, and we will stop contacting them and add them to our suppression list.</p>
+
+<h2>4. Why we use data</h2>
+<ul>
+<li>To answer enquiries and book calls.</li>
+<li>To deliver services under our contracts with clients.</li>
+<li>For legitimate business-to-business interests, such as relevant outreach to professionals, with an easy opt-out.</li>
+<li>To meet legal, tax and accounting obligations.</li>
+</ul>
+
+<h2>5. Sharing</h2>
+<p>We do not sell data collected from visitors to this website. We share personal data only with service providers that help us run the business (for example email, calendar, form, payment and data verification providers), with clients as part of agreed deliverables, or where the law requires it. Some providers process data outside India, including in the US and EU.</p>
+
+<h2>6. Retention and security</h2>
+<p>We keep personal data only as long as needed for the purpose it was collected for, or as long as the law requires for tax and accounting records. Opt-out records are kept so we can keep honouring them. We protect data with access controls and reputable, secured providers.</p>
+
+<h2>7. Your rights</h2>
+<p>Depending on where you live, including under India's Digital Personal Data Protection Act 2023 and the UK and EU GDPR, you can ask to access, correct or delete your personal data, withdraw consent, or object to outreach. Email us at {b.biz("contact_email")} and we will respond within 30 days. You may also complain to your local data protection authority.</p>
+
+<h2>8. Children</h2>
+<p>Our services are for businesses. We do not knowingly collect data from anyone under 18.</p>
+
+<h2>9. Changes</h2>
+<p>We will post any change to this policy on this page with a new "last updated" date.</p>''')
+
+    _legal_page("refund-policy", "Refund and cancellation policy",
+        "Refund & Cancellation Policy | ClearLeads Services",
+        "How cancellations and refunds work for ClearLeads retainers, lead lists, data projects and setup work, including timelines and how to request a refund by email.",
+f'''<p>ClearLeads sells business services, not physical goods, so nothing is shipped. This policy explains when you can cancel and when you can get a refund. It is part of our <a href="terms.html">terms of service</a>.</p>
+
+<h2>1. Monthly retainers</h2>
+<ul>
+<li>Retainers (appointment setting, AI SDR, cold email, LinkedIn outreach and database reactivation) are billed monthly in advance.</li>
+<li>After any initial period stated in your proposal, you can cancel at any time by email before your next billing date. You will not be billed again, and work continues until the end of the month you have paid for.</li>
+<li>Fees for a billing month that has already started are not refundable, because the work for that month (list building, inbox management, writing and reply handling) begins immediately.</li>
+<li>If we cannot start your campaign within 14 days of payment for reasons on our side, you can cancel and get a full refund for that month.</li>
+</ul>
+
+<h2>2. Lead lists and data projects</h2>
+<ul>
+<li>One-off lead lists, data extraction and web scraping projects are delivered to the specification agreed in the proposal.</li>
+<li>If records fail the accuracy terms in your proposal (for example invalid or bounced emails), tell us within 14 days of delivery and we will replace those records free of charge.</li>
+<li>If we cannot deliver the agreed specification at all, we refund the undelivered part of the project fee.</li>
+<li>Delivered data cannot be returned, so completed and accepted deliveries are not refundable.</li>
+</ul>
+
+<h2>3. Outbound system setup</h2>
+<p>Setup fees cover domains, inboxes, tools and configuration bought or done for you. Once work has started, setup fees are not refundable, except for any part of the agreed work we fail to deliver.</p>
+
+<h2>4. How to request a refund</h2>
+<p>Email {b.biz("contact_email")} with your invoice number and the reason, within 14 days of the charge or delivery. We reply within 3 business days. Approved refunds are made to the original payment method within 7 to 10 business days. Bank or card processing times after that are outside our control.</p>''')
+
 def build_llms_full():
     """llms-full.txt: the readable text of every key page in one file, for AI assistants."""
     import re as _re, html as _html
@@ -1672,4 +1838,5 @@ def build():
     build_articles_buyer()
     build_meta_files()
     build_404()
+    build_legal()
     build_llms_full()

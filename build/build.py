@@ -5,7 +5,7 @@ import os, json, html, pathlib
 
 SITE = "https://clearleads.co"
 NAME = "ClearLeads"
-CSS_VER = "16"   # bump to bust the stylesheet cache on deploy
+CSS_VER = "17"   # bump to bust the stylesheet cache on deploy
 OUT = pathlib.Path(__file__).resolve().parents[1]
 BOOK = "contact.html"      # book-a-call conversion page
 
@@ -105,11 +105,14 @@ def footer(prefix=""):
       <div><h2 class="foot-h">Get started</h2><ul>
         <li><a href="{prefix}{BOOK}">Book a call</a></li>
         <li><a href="{prefix}results.html">How we report</a></li>
+        <li><a href="{prefix}terms.html">Terms of service</a></li>
+        <li><a href="{prefix}privacy.html">Privacy policy</a></li>
+        <li><a href="{prefix}refund-policy.html">Refund policy</a></li>
       </ul></div>
     </div>
     <div class="foot-bottom">
-      <span>© 2026 ClearLeads. All rights reserved.</span>
-      <span>clearleads.co · B2B Lead Generation Agency</span>
+      <span>© 2026 {biz("legal_name")}, a sole proprietorship of {biz("proprietor")} · GSTIN {biz("gstin")}</span>
+      <span class="foot-legal"><a href="{prefix}terms.html">Terms</a> · <a href="{prefix}privacy.html">Privacy</a> · <a href="{prefix}refund-policy.html">Refunds &amp; cancellation</a></span>
     </div>
   </div>
 </footer>'''
@@ -157,6 +160,28 @@ def strip_tags(s):
     return re.sub(r"<[^>]+>","",s).strip()
 
 EMAIL = "dinesh@clearleads.co"
+
+# ---- Legal / business details (shown in footer, contact and policy pages) ----
+# Fill these EXACTLY as on the GST certificate. Empty values render as a visible
+# [ADD ...] placeholder and the build warns, so nothing half-filled ships unnoticed.
+BUSINESS = {
+    "legal_name": "ClearLeads",      # trade / legal name on GST certificate, e.g. "ClearLeads"
+    "proprietor": "Gonti Dinesh",      # proprietor's full name
+    "gstin": "36DASPG3547P1ZW",           # 15-character GSTIN
+    "address": "1-11, Street No. 9, Magdi, Armur, Nizamabad, Telangana 503224, India",         # full address as on GST certificate
+    "contact_email": "dinesh@clearleads.co",   # public contact email, e.g. hello@clearleads.co
+    "phone": "",           # optional; leave "" to hide
+    "jurisdiction": "Nizamabad, Telangana",    # city for courts, e.g. "Hyderabad, Telangana"
+}
+MISSING = set()
+def biz(key, optional=False):
+    v = BUSINESS.get(key, "").strip()
+    if v:
+        return v
+    if optional:
+        return ""
+    MISSING.add(key)
+    return f'<mark class="ph">[ADD {key.replace("_", " ")}]</mark>'
 OG_IMAGE = f"{SITE}/assets/og-image.png"
 # Add real profile URLs here once they exist (LinkedIn, Clutch, G2…); they feed
 # Organization.sameAs, which search engines and LLMs use to confirm the entity.
@@ -171,7 +196,10 @@ ORG_SCHEMA = {
     "knowsAbout":["Agentic lead generation","B2B data services","B2B lead generation","Appointment setting","Outsourced SDR","AI SDR","Agentic AI for sales","Cold email outreach",
                   "Email deliverability","LinkedIn outreach","Sales prospecting","Lead list building",
                   "Data extraction","Web scraping","Database reactivation","Outbound sales"],
-    "contactPoint":{"@type":"ContactPoint","contactType":"sales",
+    "address":{"@type":"PostalAddress","streetAddress":"1-11, Street No. 9, Magdi","addressLocality":"Armur",
+               "addressRegion":"Telangana","postalCode":"503224","addressCountry":"IN"},
+    "email":EMAIL,
+    "contactPoint":{"@type":"ContactPoint","contactType":"sales","email":EMAIL,
                     "url":f"{SITE}/{BOOK}","availableLanguage":"English"},
     **({"sameAs":SAME_AS} if SAME_AS else {}),
 }
